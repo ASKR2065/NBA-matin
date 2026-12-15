@@ -251,6 +251,10 @@ def main():
     else:  # la nuit dernière = la date US d'hier
         day = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=14)).strftime("%Y%m%d")
     events = get(f"{API}/scoreboard?dates={day}")["events"]
+    if len(sys.argv) == 1 and not any(e["status"]["type"]["completed"] for e in events):
+        # nuit pas encore jouée (lancement manuel en journée) : on prend la veille
+        day = (dt.datetime.strptime(day, "%Y%m%d") - dt.timedelta(days=1)).strftime("%Y%m%d")
+        events = get(f"{API}/scoreboard?dates={day}")["events"]
     games = sorted((game(e) for e in events if e["status"]["type"]["completed"]), key=lambda g: -g["note"])
     data = dict(
         night=f"{day[:4]}-{day[4:6]}-{day[6:]}",
