@@ -270,7 +270,7 @@ addEventListener('hashchange', () => go(location.hash.slice(1)));
 go(location.hash.slice(1));
 
 if (window.DATA) render(window.DATA);
-else fetch('data.json').then(r => r.json()).then(render).catch(() => document.getElementById('matchs').innerHTML = '<p class="note">Données indisponibles.</p>');
+else fetch('data.json?t=' + Date.now(), {cache: 'no-store'}).then(r => r.json()).then(render).catch(() => document.getElementById('matchs').innerHTML = '<p class="note">Données indisponibles.</p>');
 }
 </script>
 </body>
