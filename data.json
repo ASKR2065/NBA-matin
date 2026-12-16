@@ -1,6 +1,6 @@
 {
  "night": "2026-12-15",
- "built": "2026-12-16T16:30Z",
+ "built": "2026-12-16T17:55Z",
  "games": [
   {
    "id": "401910115",
@@ -188,7 +188,7 @@
   {
    "title": "NBA Power Rankings: Every team's most impactful bench player",
    "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-   "date": "2026-12-16T13:25",
+   "date": "2026-12-16T16:40",
    "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
    "shams": false
   },
@@ -244,6 +244,18 @@
  ],
  "trashtalk": [
   {
+   "title": "Défenseur + meilleure progression de l’année 2027 : on vote ! Apéro TrashTalk",
+   "url": "https://trashtalk.co/2026/12/16/defenseur-meilleure-progression-de-lannee-2027-on-vote-apero-trashtalk/",
+   "text": "Wemby et qui ?Cet article \"Défenseur + meilleure progression de l’année 2027 : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 18:39:50 GMT"
+  },
+  {
+   "title": "Pari NBA MyBet : Giannis Antetokounmpo et Miami s’imposent à Memphis",
+   "url": "https://trashtalk.co/2026/12/16/pari-nba-mybet-giannis-antetokounmpo-et-miami-simposent-a-memphis/",
+   "text": "Pour la grosse soirée NBA de ce mercredi, on vous propose un Pari NBA MyBet, en nous focalisant sur le match Grizzlies – Heat.Cet article \"Pari NBA MyBet : Giannis Antetokounmpo et Miami s’imposent à Memphis\" est apparu ",
+   "date": "Wed, 16 Dec 2026 18:05:58 GMT"
+  },
+  {
    "title": "Les Nuggets, prêts à bousculer leur effectif ?",
    "url": "https://trashtalk.co/2026/12/16/les-nuggets-prets-a-bousculer-leur-effectif/",
    "text": "La fin de l’ère Jamal Murray ?Cet article \"Les Nuggets, prêts à bousculer leur effectif ?\" est apparu en premier sur TrashTalk.",
@@ -266,18 +278,6 @@
    "url": "https://trashtalk.co/2026/12/16/rookie-coach-de-lannee-2027-on-vote-apero-trashtalk-2/",
    "text": "On se fait un petit point dans les courses au ROY et au COY !Cet article \"Rookie + Coach de l’année 2027 : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 16 Dec 2026 09:23:31 GMT"
-  },
-  {
-   "title": "Victor Wembanyama marche sur l’eau depuis 10 matchs, quelqu’un peut-il seulement l’arrêter ?",
-   "url": "https://trashtalk.co/2026/12/16/victor-wembanyama-marche-sur-leau-depuis-10-matchs-quelquun-peut-il-seulement-larreter/",
-   "text": "Depuis 10 matchs, Victor Wembanyama est sur une autre planète.Cet article \"Victor Wembanyama marche sur l’eau depuis 10 matchs, quelqu’un peut-il seulement l’arrêter ?\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 16 Dec 2026 09:07:13 GMT"
-  },
-  {
-   "title": "Victor Wembanyama écœure les Cavs (117-113) : 30 points dans une 2e mi-temps de folie",
-   "url": "https://trashtalk.co/2026/12/16/victor-wembanyama-ecoeure-les-cavs-117-113-30-points-dans-une-2e-mi-temps-de-folie/",
-   "text": "Le monstre a encore frappé !Cet article \"Victor Wembanyama écœure les Cavs (117-113) : 30 points dans une 2e mi-temps de folie\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 16 Dec 2026 05:47:59 GMT"
   }
  ],
  "tonight": [
@@ -408,11 +408,9 @@
    "tv": [
     "DAZN IND"
    ],
-   "spread": "IND -3.5",
-   "score": 4.22,
-   "tags": [
-    "Serré"
-   ],
+   "spread": "IND -4.5",
+   "score": 4.02,
+   "tags": [],
    "level": 1
   },
   {
@@ -474,11 +472,9 @@
    "tv": [
     "DAZN (YES)"
    ],
-   "spread": "DAL -3.5",
-   "score": 4.19,
-   "tags": [
-    "Serré"
-   ],
+   "spread": "DAL -4.5",
+   "score": 3.99,
+   "tags": [],
    "level": 1
   },
   {
@@ -542,7 +538,7 @@
    "tv": [
     "KJZZ-TV"
    ],
-   "spread": "CHI -1.5",
+   "spread": "UTAH -1.5",
    "score": 4.02,
    "tags": [
     "Serré"
@@ -574,8 +570,8 @@
     "record": "18-9"
    },
    "tv": [],
-   "spread": "MIA -2.5",
-   "score": 5.19,
+   "spread": "MIA -1.5",
+   "score": 5.39,
    "tags": [
     "Choc",
     "Serré"
@@ -830,7 +826,7 @@
    {
     "title": "NBA Power Rankings: Every team's most impactful bench player",
     "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-    "date": "2026-12-16T13:25",
+    "date": "2026-12-16T16:40",
     "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
    },
    {
