@@ -135,6 +135,49 @@ def replay_link(away, home, day):
     return f"https://www.nba.com/games?date={day}", "day"  # 3) secours
 
 
+# ---------- Ce soir : la prochaine nuit ----------
+NATIONAL = re.compile(r"^(ESPN|ABC|TNT|NBC|Peacock|Prime Video|Amazon|NBA TV)$", re.I)
+
+
+def pct(rec):
+    try:
+        w, l = map(int, rec.split("-")[:2])
+        return w / max(1, w + l)
+    except Exception:
+        return 0.5
+
+
+def tonight(day):
+    events = get(f"{API}/scoreboard?dates={day}")["events"]
+    out = []
+    for e in events:
+        if e["status"]["type"]["state"] != "pre":
+            continue
+        c = e["competitions"][0]
+        teams = {}
+        for x in c["competitors"]:
+            t = team(x)
+            t["record"] = next((r.get("summary") for r in x.get("records", [])), "")
+            teams[x["homeAway"]] = t
+        tv = [n for b in c.get("broadcasts", []) for n in b.get("names", [])]
+        national = [n for n in tv if NATIONAL.match(n)]
+        spread = None
+        odds = (c.get("odds") or [{}])[0]
+        m = re.search(r"-?(\d+(?:\.\d+)?)", odds.get("details", "") or "")
+        if m:
+            spread = float(m.group(1))
+        pa, ph = pct(teams["away"]["record"]), pct(teams["home"]["record"])
+        fav = FAV in (teams["away"]["abbr"], teams["home"]["abbr"])
+        close = spread is not None and spread <= 3.5
+        clash = min(pa, ph) >= 0.6
+        score = (pa + ph) * 2 + (1 - min(spread if spread is not None else 8, 15) / 15) * 3 + bool(national) + fav * 2
+        tags = [t for t, ok in [("Choc", clash), ("Serré", close), ("Diffusé aux US", national), ("Mon équipe", fav)] if ok]
+        out.append(dict(date=e["date"], away=teams["away"], home=teams["home"], tv=national or tv[:1],
+                        spread=odds.get("details", ""), score=round(score, 2), tags=tags,
+                        level=3 if score >= 6 else 2 if score >= 4.5 else 1))
+    return sorted(out, key=lambda g: g["date"])
+
+
 # ---------- Actu ----------
 def transactions():
     d = get(f"{API}/transactions")
@@ -294,6 +337,7 @@ def main():
         shams=safe(lambda: bluesky("shamsbot.bsky.social"), []),
         espn=safe(espn_news, []),
         trashtalk=safe(lambda: rss("https://trashtalk.co/feed/"), []),
+        tonight=safe(lambda: tonight((dt.datetime.strptime(day, "%Y%m%d") + dt.timedelta(days=1)).strftime("%Y%m%d")), []),
         injuries=safe(long_injuries, []),
         fav=safe(favorite, None),
         analysts=analysts(),

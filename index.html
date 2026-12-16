@@ -65,6 +65,19 @@ section[data-tab]{display:none}section.on{display:block}
 .fav-inj p{margin:0;width:100%;font-size:14px;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;color:rgba(255,255,255,.8)}.fav-inj .cat{color:var(--fa)}
 .row.is-fav{border-color:var(--fa,#fdb927)}
 
+.sub{color:var(--dim);margin:-6px 0 0;font-size:15px}
+.pick{margin-top:14px;border-radius:22px;padding:16px;display:grid;gap:12px;background:linear-gradient(115deg,var(--a) 0 50%,var(--h) 50% 100%);position:relative;overflow:hidden}
+.pick::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.45)}.pick>*{position:relative;z-index:1}
+.pick .duel{grid-template-columns:56px 1fr 56px;text-align:center;margin:0}.pick .duel img,.pick .duel .ab{width:56px;height:56px}
+.pick .duel b{font-size:22px;margin:0}.when2{display:block;font-size:15px;color:rgba(255,255,255,.85)}
+.pick .play,.pick .badge{justify-self:start}
+.slot{font-size:22px;margin:22px 0 0;color:var(--wood)}
+.row.tn{grid-template-columns:auto 1fr}
+.lvl{display:inline-block;font:700 14px "Barlow Condensed",sans-serif;padding:2px 8px;border-radius:6px;margin-top:3px}
+.lvl.l3{background:var(--hot);color:#fff}.lvl.l2{background:#3a2a1c;color:var(--wood)}
+.rec{display:block;color:var(--dim);font-size:13px;margin-top:3px}
+body.safe .rec{display:none}
+
 /* Liste des autres matchs */
 .list{display:grid;gap:10px;margin-top:14px}
 .row{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 12px 12px 14px;display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;position:relative;overflow:hidden}
@@ -112,7 +125,7 @@ body:not(.safe) .veil{display:none}body.safe .spoil{display:none}
 [hidden]{display:none!important}
 
 /* Barre d'onglets iOS */
-nav{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);padding:6px var(--side) calc(6px + var(--bot));background:rgba(16,17,20,.86);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);z-index:9}
+nav{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);padding:6px var(--side) calc(6px + var(--bot));background:rgba(16,17,20,.86);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-top:1px solid var(--line);z-index:9}
 nav button{background:none;border:0;color:var(--dim);font:500 11px Inter,sans-serif;display:grid;justify-items:center;gap:3px;min-height:48px;cursor:pointer;padding:4px}
 nav svg{width:24px;height:24px}
 nav button[aria-selected=true]{color:var(--hot)}
@@ -125,6 +138,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--hot);outline-offset
   main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr) minmax(0,1fr);gap:28px;padding-bottom:48px;align-items:start}
   section[data-tab]{display:block}
   section h2:first-child{margin-top:14px}
+  #matchs,#soir{grid-column:1}#actu{grid-column:2;grid-row:1/span 2}#analyses{grid-column:3;grid-row:1/span 2}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -137,11 +151,13 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--hot);outline-offset
 </header>
 <main>
   <section data-tab="matchs" class="on" id="matchs"></section>
+  <section data-tab="soir" id="soir"></section>
   <section data-tab="actu" id="actu"></section>
   <section data-tab="analyses" id="analyses"></section>
 </main>
 <nav role="tablist">
   <button role="tab" data-go="matchs" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6c3.2 3 3.2 9.8 0 12.8M18.4 5.6c-3.2 3-3.2 9.8 0 12.8"/></svg>Matchs</button>
+  <button role="tab" data-go="soir" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>Ce soir</button>
   <button role="tab" data-go="actu" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Actu</button>
   <button role="tab" data-go="analyses" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V9M10 19V5M16 19v-7M21 19H3"/></svg>Analyses</button>
 </nav>
@@ -255,12 +271,38 @@ function render(D) {
   const FMT = {podcast: 'Podcast', video: 'Vidéo', article: 'Article'};
   document.getElementById('analyses').innerHTML = `
     <h2>Analyses US</h2>
-    ${chips('an-fmt', [['all', 'Tout'], ['podcast', 'Podcasts'], ['video', 'Vidéos'], ['article', 'Articles']])}
+    ${new Set(AN.map(a => a.fmt)).size > 1 ? chips('an-fmt', [['all', 'Tout'], ...[['podcast', 'Podcasts'], ['video', 'Vidéos'], ['article', 'Articles']].filter(([v]) => AN.some(a => a.fmt === v))]) : ''}
     ${chips('an-who', [['all', 'Tous'], ...[...new Set(AN.map(a => a.name))].map(n => [n, n])])}
     <div class="feed">${AN.map(a => `<a class="item" data-an-fmt="${esc(a.fmt)}" data-an-who="${esc(a.name)}" href="${url(a.url)}">
       <small><span class="cat">${FMT[a.fmt] || ''}</span> ${esc(a.name)} · ${esc(a.show)} · ${ago(a.date)}${a.dur ? ' · ' + esc(dur(a.dur)) : ''}</small>
       <b>${esc(a.title)}</b>${a.text ? `<p>${esc(a.text)}</p>` : ''}</a>`).join('')}</div>
     <p class="empty" hidden>Rien de neuf pour ce filtre.</p>`;
+  const T = D.tonight || [];
+  const hm = iso => new Intl.DateTimeFormat('fr-FR', {hour: 'numeric', minute: '2-digit', timeZone: 'Europe/Paris'}).format(new Date(iso)).replace(':', 'h');
+  const LVL = {3: 'À ne pas rater', 2: 'Belle affiche'};
+  const best = [...T].sort((a, b) => b.score - a.score)[0];
+  const tn = T[0] && new Date(T[0].date);
+  const day = o => new Intl.DateTimeFormat('fr-FR', {...o, timeZone: 'Europe/Paris'});
+  const slots = [...new Set(T.map(g => hm(g.date)))];
+  document.getElementById('soir').innerHTML = T.length ? `
+    <h2>Cette nuit</h2>
+    <p class="sub">${T.length} matchs, du ${esc(day({weekday: 'long', day: 'numeric'}).format(new Date(tn - 864e5)))} au ${esc(day({weekday: 'long', day: 'numeric', month: 'long'}).format(tn))} · heure de Paris</p>
+    <article class="pick" style="${col(best)}">
+      <span class="badge">Le match à suivre</span>
+      <div class="duel">${logo(best.away)}<div><b>${esc(best.away.name)} @ ${esc(best.home.name)}</b><span class="when2">${esc(hm(best.date))}${best.tv.length ? ' · ' + esc(best.tv[0]) : ''}</span></div>${logo(best.home)}</div>
+      ${best.tags.length ? `<div class="tags">${best.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>` : ''}
+      <a class="play" href="https://www.nba.com/games">${PLAY} En direct sur League Pass</a>
+    </article>
+    ${slots.map(sl => `<h3 class="slot">${esc(sl)}</h3><div class="list">${T.filter(g => hm(g.date) === sl).map(g => `
+      <article class="row tn${F && (g.away.abbr === F.abbr || g.home.abbr === F.abbr) ? ' is-fav' : ''}" style="${col(g)}">
+        <div class="logos">${logo(g.away)}${logo(g.home)}</div>
+        <div class="mid"><b>${esc(g.away.name)} @ ${esc(g.home.name)}</b>
+          ${LVL[g.level] ? `<span class="lvl l${g.level}">${LVL[g.level]}</span>` : ''}
+          <span class="rec">${esc(g.away.record)} · ${esc(g.home.record)}${g.spread ? ' · ' + esc(g.spread) : ''}</span>
+          ${g.tags.length ? `<div class="tags">${g.tags.map(t => `<span class="tag">${esc(t)}</span>`).join('')}</div>` : ''}</div>
+      </article>`).join('')}</div>`).join('')}`
+    : '<h2>Cette nuit</h2><p class="note">Pas de match NBA cette nuit.</p>';
+
   bindFilters();
   const un = document.getElementById('unveil');
   if (un) un.onclick = () => setSafe(false);
