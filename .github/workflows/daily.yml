@@ -1,7 +1,11 @@
 name: Données du matin
 on:
   schedule:
-    - cron: "17 5 * * *"   # vers 6h-7h à Paris
+    # GitHub retarde souvent les tâches programmées : plusieurs créneaux, le dernier résultat gagne
+    - cron: "7 4 * * *"
+    - cron: "37 5 * * *"
+    - cron: "7 7 * * *"
+    - cron: "37 9 * * *"
   workflow_dispatch:
 permissions:
   contents: write
