@@ -1,6 +1,6 @@
 {
  "night": "2026-12-15",
- "built": "2026-12-16T07:02Z",
+ "built": "2026-12-16T16:26Z",
  "games": [
   {
    "id": "401910115",
@@ -45,14 +45,14 @@
      "dur": 17
     },
     {
-     "title": "Wemby evades defender before draining the trey",
-     "url": "https://www.espn.com/video/clip/_/id/50794418/wemby-evades-defender-draining-trey",
-     "dur": 16
-    },
-    {
      "title": "Stephon Castle knocks down the step back 3-pointer",
      "url": "https://www.espn.com/video/clip/_/id/50794419/stephon-castle-knocks-step-back-3-pointer",
      "dur": 20
+    },
+    {
+     "title": "Jarrett Allen puts Wemby on a poster",
+     "url": "https://www.espn.com/video/clip/_/id/50794447/jarrett-allen-puts-wemby-poster",
+     "dur": 22
     }
    ],
    "perfs": [
@@ -158,6 +158,55 @@
  ],
  "espn": [
   {
+   "title": "Denver and Atlanta meet in non-conference matchup",
+   "text": "Atlanta Hawks (15-10, fourth in the Eastern Conference) vs. Denver Nuggets (13-10, seventh in the Western Conference)",
+   "date": "2026-12-16T16:07",
+   "url": "http://www.espn.com/nba/preview?gameId=401910132",
+   "shams": false
+  },
+  {
+   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+   "date": "2026-12-16T15:22",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "shams": false
+  },
+  {
+   "title": "Cleveland takes on Orlando on 4-game slide",
+   "text": "Cleveland Cavaliers (10-16, 11th in the Eastern Conference) vs. Orlando Magic (13-11, sixth in the Eastern Conference)",
+   "date": "2026-12-16T14:52",
+   "url": "http://www.espn.com/nba/preview?gameId=401910121",
+   "shams": false
+  },
+  {
+   "title": "Toronto takes on San Antonio, aims for 4th straight home win",
+   "text": "San Antonio Spurs (22-5, first in the Western Conference) vs. Toronto Raptors (10-15, eighth in the Eastern Conference)",
+   "date": "2026-12-16T14:46",
+   "url": "http://www.espn.com/nba/preview?gameId=401910123",
+   "shams": false
+  },
+  {
+   "title": "NBA Power Rankings: Every team's most impactful bench player",
+   "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
+   "date": "2026-12-16T13:25",
+   "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players",
+   "shams": false
+  },
+  {
+   "title": "Denver Nuggets vs. Portland Trail Blazers: Game Highlights",
+   "text": "Denver Nuggets vs. Portland Trail Blazers: Game Highlights",
+   "date": "2026-12-16T07:16",
+   "url": "https://www.espn.com/video/clip/_/id/50796351/game-highlights",
+   "shams": false
+  },
+  {
+   "title": "Nikola Jokic scores 30 points before getting ejected from Nuggets' 120-111 win over Trail Blazers",
+   "text": "— Nikola Jokic scored 30 points before he was ejected in the fourth quarter for an altercation with Portland guard Ja Morant, and the Denver Nuggets handed the Trail Blazers their fourth straight loss with a 120-111 victory Tuesday night.",
+   "date": "2026-12-16T07:14",
+   "url": "http://www.espn.com/nba/recap?gameId=401910116",
+   "shams": false
+  },
+  {
    "title": "Kendrick Perkins' one-on-one with LaMelo Ball",
    "text": "Kendrick Perkins' one-on-one with LaMelo Ball",
    "date": "2026-12-16T05:22",
@@ -167,7 +216,7 @@
   {
    "title": "Victor Wembanyama scores 15 of Spurs' last 16 points to close out Cavs",
    "text": "Victor Wembanyama scored 19 of his 39 points in the fourth quarter -- including 15 of the Spurs' final 16 -- to cap a 117-113 win over the Cavaliers.",
-   "date": "2026-12-16T05:09",
+   "date": "2026-12-16T12:10",
    "url": "https://www.espn.com/nba/story/_/id/50795586/victor-wembanyama-closes-cavaliers-19-fourth",
    "shams": false
   },
@@ -191,300 +240,302 @@
    "date": "2026-12-16T05:34",
    "url": "https://www.espn.com/nba/story/_/id/50795368/blazers-damian-lillard-says-blood-clot",
    "shams": false
-  },
-  {
-   "title": "Damian Lillard's second bout with blood clots: Answering the biggest questions",
-   "text": "Here's what our insiders are hearing about Lillard's condition, what it means for the Blazers and how it might impact the rest of the future Hall of Famer's career.",
-   "date": "2026-12-16T05:06",
-   "url": "https://www.espn.com/nba/story/_/id/50791892/damian-lillard-portland-trail-blazers-blood-clots-next",
-   "shams": false
-  },
-  {
-   "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
-   "text": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
-   "date": "2026-12-16T04:40",
-   "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge",
-   "shams": false
-  },
-  {
-   "title": "LaMelo Ball details 'easy' fit with surging Timberwolves",
-   "text": "LaMelo Ball called his transition to Minnesota \"very easy,\" in large part due to his relationship with \"long lost brother\" Anthony Edwards.",
-   "date": "2026-12-16T02:25",
-   "url": "https://www.espn.com/nba/story/_/id/50793912/lamelo-ball-details-easy-fit-surging-timberwolves",
-   "shams": false
-  },
-  {
-   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-   "date": "2026-12-15T21:29",
-   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
-   "shams": false
-  },
-  {
-   "title": "Sources: Nikola Jokic is Nuggets' only untouchable in trade talks",
-   "text": "Nikola Jokic is the Nuggets' only untouchable player in trade talks ahead of the Feb. 11 trade deadline as Denver searches for ways to improve its roster.",
-   "date": "2026-12-15T21:37",
-   "url": "https://www.espn.com/nba/story/_/id/50792077/sourcesjokic-nuggets-only-untouchable-trade-talks",
-   "shams": true
-  },
-  {
-   "title": "Shams Charania: There's a good chance it's the end of an era in Denver",
-   "text": "Shams Charania: There's a good chance it's the end of an era in Denver",
-   "date": "2026-12-15T21:38",
-   "url": "https://www.espn.com/video/clip/_/id/50791935/there-good-chance-end-era-denver",
-   "shams": true
-  },
-  {
-   "title": "Two Chilean men plead guilty to burglary of Burrow, Morant homes",
-   "text": "Two Chilean men have pleaded guilty to the 2024 home burglaries of Bengals QB Joe Burrow and ex-Grizzlies guard Ja Morant.",
-   "date": "2026-12-15T22:15",
-   "url": "https://www.espn.com/nfl/story/_/id/50791619/two-chilean-men-plead-guilty-burglary-burrow-morant-homes",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Les Nuggets, prêts à bousculer leur effectif ?",
+   "url": "https://trashtalk.co/2026/12/16/les-nuggets-prets-a-bousculer-leur-effectif/",
+   "text": "La fin de l’ère Jamal Murray ?Cet article \"Les Nuggets, prêts à bousculer leur effectif ?\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 16:09:08 GMT"
+  },
+  {
+   "title": "Damian Lillard : suspicion de nouveau caillot sanguin, colère du joueur… on fait le point",
+   "url": "https://trashtalk.co/2026/12/16/damian-lillard-suspicion-de-nouveau-caillot-sanguin-colere-du-joueur-on-fait-le-point/",
+   "text": "Dame n’est pas content du tout de la situation. Cet article \"Damian Lillard : suspicion de nouveau caillot sanguin, colère du joueur… on fait le point\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 11:27:37 GMT"
+  },
+  {
+   "title": "Nikola Jokic et Ja Morant s’embrouillent dans la victoire des Nuggets face aux Blazers",
+   "url": "https://trashtalk.co/2026/12/16/nikola-jokic-et-ja-morant-sembrouillent-dans-la-victoire-des-nuggets-face-aux-blazers/",
+   "text": "Ja Morant encore dans les embrouilles Cet article \"Nikola Jokic et Ja Morant s’embrouillent dans la victoire des Nuggets face aux Blazers\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 10:03:46 GMT"
+  },
+  {
+   "title": "Rookie + Coach de l’année 2027 : on vote ! Apéro TrashTalk",
+   "url": "https://trashtalk.co/2026/12/16/rookie-coach-de-lannee-2027-on-vote-apero-trashtalk-2/",
+   "text": "On se fait un petit point dans les courses au ROY et au COY !Cet article \"Rookie + Coach de l’année 2027 : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 09:23:31 GMT"
+  },
+  {
+   "title": "Victor Wembanyama marche sur l’eau depuis 10 matchs, quelqu’un peut-il seulement l’arrêter ?",
+   "url": "https://trashtalk.co/2026/12/16/victor-wembanyama-marche-sur-leau-depuis-10-matchs-quelquun-peut-il-seulement-larreter/",
+   "text": "Depuis 10 matchs, Victor Wembanyama est sur une autre planète.Cet article \"Victor Wembanyama marche sur l’eau depuis 10 matchs, quelqu’un peut-il seulement l’arrêter ?\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 16 Dec 2026 09:07:13 GMT"
+  },
   {
    "title": "Victor Wembanyama écœure les Cavs (117-113) : 30 points dans une 2e mi-temps de folie",
    "url": "https://trashtalk.co/2026/12/16/victor-wembanyama-ecoeure-les-cavs-117-113-30-points-dans-une-2e-mi-temps-de-folie/",
    "text": "Le monstre a encore frappé !Cet article \"Victor Wembanyama écœure les Cavs (117-113) : 30 points dans une 2e mi-temps de folie\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 16 Dec 2026 05:47:59 GMT"
-  },
-  {
-   "title": "Rookie + Coach de l’année 2027 : on vote ! Apéro TrashTalk",
-   "url": "https://trashtalk.co/2026/12/15/rookie-coach-de-lannee-2027-on-vote-apero-trashtalk/",
-   "text": "Qui aura le vote d’Alex et Bastien ?Cet article \"Rookie + Coach de l’année 2027 : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 15 Dec 2026 18:44:40 GMT"
-  },
-  {
-   "title": "Rising Stars 2027 : la NBA revient au match rookies contre sophomores",
-   "url": "https://trashtalk.co/2026/12/15/rising-stars-2027-la-nba-revient-au-match-rookies-contre-sophomores/",
-   "text": "retour du match rookies contre sophomoresCet article \"Rising Stars 2027 : la NBA revient au match rookies contre sophomores\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 15 Dec 2026 18:03:26 GMT"
-  },
-  {
-   "title": "Roman Domon, le Français qui cartonne en NCAA… et qui rêve de NBA",
-   "url": "https://trashtalk.co/2026/12/15/roman-domon-le-francais-qui-cartonne-en-ncaa-et-qui-reve-de-nba/",
-   "text": "Dans la liste des Français à suivre en vue de la prochaine Draft NBA, il y a Roman Domon. L’Amiénois (21 ans) cartonne avec Murray State !Cet article \"Roman Domon, le Français qui cartonne en NCAA… et qui rêve de NBA\" es",
-   "date": "Tue, 15 Dec 2026 17:47:17 GMT"
-  },
-  {
-   "title": "Programme EuroLeague : Paris reçoit l’Olympiakos, test XXL pour la Ville Lumière",
-   "url": "https://trashtalk.co/2026/12/15/programme-euroleague-paris-recoit-lolympiakos-test-xxl-pour-la-ville-lumiere/",
-   "text": "Paris face au leader !Cet article \"Programme EuroLeague : Paris reçoit l’Olympiakos, test XXL pour la Ville Lumière\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 15 Dec 2026 16:41:18 GMT"
-  },
-  {
-   "title": "Programme NBA : deux matchs seulement ce soir, mais y’a du Wemby au menu",
-   "url": "https://trashtalk.co/2026/12/15/programme-nba-deux-matchs-seulement-ce-soir-mais-ya-du-wemby-au-menu/",
-   "text": "Combien pour Wemby ce soir ? 40 ? 50 ?Cet article \"Programme NBA : deux matchs seulement ce soir, mais y’a du Wemby au menu\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 15 Dec 2026 16:35:43 GMT"
   }
  ],
  "injuries": [
   {
-   "player": "Luke Kennard",
-   "team": "Phoenix Suns",
+   "player": "Mouhamed Gueye",
+   "team": "Atlanta Hawks",
    "status": "Out",
-   "text": "Kennard (back soreness) is doubtful for Wednesday's game against the Pistons, per Kellan Olson of ArizonaSports.com.",
-   "date": "2026-12-16T06:04"
+   "text": "Atlanta recalled Gueye (foot) from the G League's College Park Skyhawks on Tuesday.",
+   "date": "2026-12-16T15:46",
+   "ret": "2027-01-07"
   },
   {
-   "player": "Day'Ron Sharpe",
-   "team": "Brooklyn Nets",
-   "status": "Day-To-Day",
-   "text": "Sharpe is probable to play Wednesday against the Mavs due to soreness in his left knee, Erik Slater of ClutchPoints.com reports.",
-   "date": "2026-12-15T23:58"
+   "player": "Noah Penda",
+   "team": "Orlando Magic",
+   "status": "Out",
+   "text": "Penda (hamstring) has been ruled out for Wednesday's game against Cleveland.",
+   "date": "2026-12-15T22:37",
+   "ret": "2027-01-06"
   },
   {
-   "player": "Dylan Harper",
+   "player": "Damian Lillard",
+   "team": "Portland Trail Blazers",
+   "status": "Out",
+   "text": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
+   "date": "2026-12-15T20:08",
+   "ret": "2027-01-02"
+  },
+  {
+   "player": "Jayden Quaintance",
    "team": "San Antonio Spurs",
    "status": "Out",
-   "text": "Harper (ankle) won't play in Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-15T23:38"
+   "text": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
+   "date": "2026-12-14T22:27",
+   "ret": "2027-01-01"
   },
   {
-   "player": "Alperen Sengun",
-   "team": "Houston Rockets",
-   "status": "Day-To-Day",
-   "text": "Sengun (illness) is questionable to play in Wednesday's game against the Bucks.",
-   "date": "2026-12-15T23:21"
-  },
-  {
-   "player": "Karim Lopez",
-   "team": "Memphis Grizzlies",
+   "player": "Nae'Qwan Tomlin",
+   "team": "Cleveland Cavaliers",
    "status": "Out",
-   "text": "Lopez (hamstring) has been ruled out for Wednesday's game against the Heat.",
-   "date": "2026-12-15T23:20"
+   "text": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
+   "date": "2026-12-14T22:05",
+   "ret": "2027-01-06"
   },
   {
-   "player": "Isaiah Hartenstein",
-   "team": "Oklahoma City Thunder",
-   "status": "Day-To-Day",
-   "text": "Hartenstein (back) is listed as questionable for Wednesday's game against the Kings.",
-   "date": "2026-12-15T23:18"
-  },
-  {
-   "player": "Karlo Matkovic",
-   "team": "New Orleans Pelicans",
+   "player": "De'Aaron Fox",
+   "team": "San Antonio Spurs",
    "status": "Out",
-   "text": "Matkovic (Achilles) won't play in Wednesday's game against the Knicks.",
-   "date": "2026-12-15T23:14"
-  },
-  {
-   "player": "Terrence Shannon Jr.",
-   "team": "Minnesota Timberwolves",
-   "status": "Day-To-Day",
-   "text": "Shannon (wrist) is questionable for Wednesday's meeting with the Lakers.",
-   "date": "2026-12-15T23:12"
-  },
-  {
-   "player": "Bennedict Mathurin",
-   "team": "New Orleans Pelicans",
-   "status": "Out",
-   "text": "Mathurin (foot) has been ruled out for Wednesday's game against the Knicks.",
-   "date": "2026-12-15T23:11"
-  },
-  {
-   "player": "Jaylen Clark",
-   "team": "Minnesota Timberwolves",
-   "status": "Out",
-   "text": "Clark (hamstring) is questionable to play Wednesday against the Lakers.",
-   "date": "2026-12-15T23:10"
-  },
-  {
-   "player": "Bronny James",
-   "team": "Los Angeles Lakers",
-   "status": "Out",
-   "text": "James (illness) is out for Wednesday's game in Minnesota.",
-   "date": "2026-12-15T23:09"
-  },
-  {
-   "player": "Luka Doncic",
-   "team": "Los Angeles Lakers",
-   "status": "Day-To-Day",
-   "text": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
-   "date": "2026-12-15T23:08"
+   "text": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
+   "date": "2026-12-14T17:28",
+   "ret": "2027-01-06"
   }
  ],
+ "fav": {
+  "abbr": "LAL",
+  "name": "Los Angeles Lakers",
+  "short": "Lakers",
+  "color": "#552583",
+  "alt": "#fdb927",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+  "next": [
+   {
+    "date": "2026-12-17T02:30Z",
+    "home": false,
+    "opp": "Minnesota Timberwolves",
+    "opp_abbr": "MIN",
+    "tv": [
+     "ESPN",
+     "Spectrum Sports Net"
+    ]
+   },
+   {
+    "date": "2026-12-19T01:00Z",
+    "home": false,
+    "opp": "Minnesota Timberwolves",
+    "opp_abbr": "MIN",
+    "tv": [
+     "Spectrum Sports Net",
+     "Spectrum Sports Net +"
+    ]
+   },
+   {
+    "date": "2026-12-20T02:00Z",
+    "home": false,
+    "opp": "Denver Nuggets",
+    "opp_abbr": "DEN",
+    "tv": [
+     "NBA TV",
+     "Spectrum Sports Net"
+    ]
+   }
+  ],
+  "roster": [
+   "Cameron Carr",
+   "Carson Cooper",
+   "Luka Doncic",
+   "Quentin Grimes",
+   "Jaden Hardy",
+   "Bronny James",
+   "Arthur Kaluma",
+   "Walker Kessler",
+   "Jake LaRavia",
+   "Kevon Looney",
+   "Sandro Mamukelashvili",
+   "Chris Manon",
+   "AK Okereke",
+   "Austin Reaves",
+   "Collin Sexton",
+   "Adou Thiero",
+   "Matisse Thybulle",
+   "Jarred Vanderbilt",
+   "Ziaire Williams"
+  ],
+  "news": [
+   {
+    "title": "NBA Power Rankings: Every team's most impactful bench player",
+    "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
+    "date": "2026-12-16T13:25",
+    "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
+   },
+   {
+    "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
+    "text": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
+    "date": "2026-12-16T15:45",
+    "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
+   },
+   {
+    "title": "NBA trade deadline: Every player who can and cannot be dealt",
+    "text": "With NBA trade season underway, here's a look at every player who can and cannot be moved.",
+    "date": "2026-12-15T23:12",
+    "url": "https://www.espn.com/nba/story/_/id/50790895/trade-deadline-players-eligible-30-teams"
+   },
+   {
+    "title": "Lakers say they intend to hold Charter Communications to contract",
+    "text": "The Lakers told Charter Communications that its plan \"to broadcast games and collect revenue from those broadcasts while stopping all payments amounts to theft.\"",
+    "date": "2026-12-15T20:08",
+    "url": "https://www.espn.com/nba/story/_/id/50790760/lakers-intend-hold-charter-communications-contract"
+   },
+   {
+    "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+    "text": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+    "date": "2026-12-15T22:42",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
+   },
+   {
+    "title": "McDaniels and the Timberwolves host conference foe Los Angeles",
+    "text": "Los Angeles Lakers (19-6, second in the Western Conference) vs. Minnesota Timberwolves (20-7, third in the Western Conference)",
+    "date": "2026-12-15T07:03",
+    "url": "http://www.espn.com/nba/preview?gameId=401910129"
+   },
+   {
+    "title": "Austin Reaves scores 31, Lakers hold off Pelicans 111-103 without Luka Doncic",
+    "text": "— Austin Reaves had 31 points and 10 assists, Quentin Grimes added 19 points and the Los Angeles Lakers overcame Luka Doncic's latest injury absence for a 111-103 victory over the New Orleans Pelicans on Monday night.",
+    "date": "2026-12-15T05:44",
+    "url": "http://www.espn.com/nba/recap?gameId=401910114"
+   },
+   {
+    "title": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
+    "text": "New Orleans Pelicans vs. Los Angeles Lakers: Game Highlights",
+    "date": "2026-12-15T05:43",
+    "url": "https://www.espn.com/video/clip/_/id/50786711/game-highlights"
+   }
+  ],
+  "injuries": [
+   {
+    "player": "Bronny James",
+    "team": "Los Angeles Lakers",
+    "status": "Out",
+    "text": "James (illness) is out for Wednesday's game in Minnesota.",
+    "date": "2026-12-15T23:09",
+    "ret": "2026-12-18"
+   },
+   {
+    "player": "Luka Doncic",
+    "team": "Los Angeles Lakers",
+    "status": "Day-To-Day",
+    "text": "Doncic (calf) is questionable for Wednesday's game in Minnesota.",
+    "date": "2026-12-15T23:08",
+    "ret": "2026-12-16"
+   }
+  ]
+ },
  "analysts": [
   {
-   "title": "7 in 76 (Western Conference 12.15.26) + Monday Daily Duncs (12/14/26)",
-   "url": "https://www.siriusxm.com",
-   "date": "2026-12-16T00:12",
-   "text": "Nate and Danny finish their tour of the West. Houston: Alperen Şengün and the league’s top offense. ⁠ Full Daily Duncs with links ⁠⁠ James Harden Los Angeles Lakers Trey Murphy III Michael Porter Jr. Nets-Pelicans trade Western Conference K",
-   "dur": "00:13:49",
-   "name": "Nate Duncan",
-   "show": "Dunc'd On",
-   "fmt": "podcast",
+   "title": "How Miami Figured It Out",
+   "url": "https://www.youtube.com/shorts/wheQ2U6Alp8",
+   "date": "2026-12-15T22:38",
+   "text": "I said it was only a matter of time until the Miami Heat had the best or second best record in the East. They're 17-8 and second in the East now.\n\n#Shorts #NBA #Heat #MiamiHeat",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
    "themes": [
-    "Contrats",
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "The Spurs' Biggest Threat",
+   "url": "https://www.youtube.com/shorts/bnoluypwENc",
+   "date": "2026-12-15T12:55",
+   "text": "Minnesota's just growing guys on trees to continue winning games without Anthony Edwards. If Ant comes back and he's healthy for the remainder of the year, they're the number one threat in the West to the San Antonio Spurs.\n\n#Shorts #NBA #T",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "What's Wrong With Maxey?",
+   "url": "https://www.youtube.com/shorts/-MaGf849RhY",
+   "date": "2026-12-15T02:29",
+   "text": "Scary times for the Sixers. 4 losses in a row. LeBron looks extremely old. Jaylen Brown is out. Joel Embiid can't move anymore.\n\nBut most concerning of all? The supposed best player Tyrese Maxey has fallen off a cliff. If he can't get back ",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
     "Data"
    ]
   },
   {
-   "title": "Headline Monday! Which Three Teams Are Rising, and Which Are Falling? Plus, Fake Donovan Mitchell Trades.",
-   "url": "",
-   "date": "2026-12-14T18:49",
-   "text": "Zach is joined by Rob Mahoney for Headline Monday. They react to all the latest injuries and the Celtics winning the NBA Emirates Cup. Then they dive into the teams that are rising. Could the Heat win the East? To conclude, the guys discuss",
-   "dur": "5313",
-   "name": "Zach Lowe",
-   "show": "The Zach Lowe Show",
-   "fmt": "podcast",
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
    "themes": [
-    "Tactique"
-   ]
-  },
-  {
-   "title": "Drama Brewing With Pelicans? + Celtics Expose Spurs’ Flaws & Concern For Cavs | Hoop Collective",
-   "url": "",
-   "date": "2026-12-14T10:00",
-   "text": "Brian Windhorst is joined by ESPN's Tim MacMahon to break down an interesting trade between the Nets & Pelicans centered around Michael Porter Jr. and Trey Murphy III. Then, we tackle the Celtics big NBA Cup victory including if some of the",
-   "dur": "3429",
-   "name": "Brian Windhorst",
-   "show": "The Hoop Collective",
-   "fmt": "podcast",
-   "themes": [
-    "Coulisses"
-   ]
-  },
-  {
-   "title": "8 in 84 (Western Conference 12.14.26)",
-   "url": "https://www.siriusxm.com",
-   "date": "2026-12-14T07:18",
-   "text": "Nate and Danny go deep on eight Western Conference teams, starting with what changes for Golden State when Stephen Curry is on the floor. We break down Cedric Coward’s rise in Memphis, what Dallas can get out of its shooting and transition ",
-   "dur": "01:24:25",
-   "name": "Nate Duncan",
-   "show": "Dunc'd On",
-   "fmt": "podcast",
-   "themes": [
-    "Contrats",
+    "Tactique",
     "Data"
    ]
   },
   {
-   "title": "Previewing NBA Trade Season: AD Trade Market & Major Moves To Watch + Big Expansion Update ",
-   "url": "",
-   "date": "2026-12-11T10:00",
-   "text": "Brian Windhorst is joined by ESPN's Tim MacMahon to preview the teams you should be watching out for ahead of the start of trade season next week including the state of Anthony Davis’ trade market and other major moves to monitor. Finally, ",
-   "dur": "3940",
-   "name": "Brian Windhorst",
-   "show": "The Hoop Collective",
-   "fmt": "podcast",
+   "title": "The NBA tightened its rules…and it’s glorious",
+   "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
+   "date": "2026-11-01T18:57",
+   "text": "Use our code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
    "themes": [
-    "Coulisses"
-   ]
-  },
-  {
-   "title": "Biggest NBA Stories … So Far. Plus, Best Teams For AD, and Rough All-NBA Teams.",
-   "url": "",
-   "date": "2026-12-10T17:18",
-   "text": "Zach is joined by Howard Beck to talk about the biggest story lines that have happened so far in the NBA. They give their thoughts on the latest expansion news. And a lot of Anthony Davis rumors have been floating around—what are the best t",
-   "dur": "6028",
-   "name": "Zach Lowe",
-   "show": "The Zach Lowe Show",
-   "fmt": "podcast",
-   "themes": [
-    "Tactique"
-   ]
-  },
-  {
-   "title": "What’s Going On With Jokić? Plus VanVleet, Trae, and NBA News",
-   "url": "https://www.siriusxm.com",
-   "date": "2026-12-10T06:36",
-   "text": "Dan Feldman joins me to talk about what the NBA can do about gambling, what Anthony Davis’s contract means for his trade market, and the latest on Seattle and Las Vegas expansion. We catch up on Steph Curry, Tyrese Haliburton, Kawhi Leonard",
-   "dur": "01:15:01",
-   "name": "Nate Duncan",
-   "show": "Dunc'd On",
-   "fmt": "podcast",
-   "themes": [
-    "Contrats",
+    "Tactique",
     "Data"
-   ]
-  },
-  {
-   "title": "Wemby Out To Prove A Point - NBA Cup Semifinals Reaction + Top 25 Players Under 25 Breakdown ",
-   "url": "",
-   "date": "2026-12-09T10:30",
-   "text": "Brian Windhorst is joined by ESPN's Tim MacMahon to react to the NBA Cup Semifinals including why Victor Wembanyama’s revenge tour continues for the Spurs and how the Celtics were out to prove a point against the Hawks. Then, we react to th",
-   "dur": "3233",
-   "name": "Brian Windhorst",
-   "show": "The Hoop Collective",
-   "fmt": "podcast",
-   "themes": [
-    "Coulisses"
-   ]
-  },
-  {
-   "title": "The Wide-Open East! Plus, Spurs or the Field, the Knicks’ Struggles, and More!",
-   "url": "",
-   "date": "2026-12-07T18:00",
-   "text": "Zach is joined by Mo Dakhil to run through the wide-open Eastern Conference and determine who has a chance to win it. They break down the 76ers, discuss the surging Magic, and reveal whether it’s safe to continue to trust the Knicks or Cava",
-   "dur": "5570",
-   "name": "Zach Lowe",
-   "show": "The Zach Lowe Show",
-   "fmt": "podcast",
-   "themes": [
-    "Tactique"
    ]
   }
  ]

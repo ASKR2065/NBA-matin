@@ -180,34 +180,64 @@ def rss(url, n=6):
     return out[:n]
 
 
-def injuries(hours=36):
+LONG = re.compile(r"season|indefinitely|surgery|several weeks|multiple weeks|months", re.I)
+
+
+def long_injuries(team_abbr=None, hours=72, min_days=14):
+    """Blessures d'au moins deux semaines. Sans équipe : seulement les nouvelles (mises à jour récentes)."""
     d = get(f"{API}/injuries")
-    lim = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    now = dt.datetime.now(dt.timezone.utc)
     out = []
     for t in d.get("injuries", []):
         for i in t.get("injuries", []):
+            abbr = i["athlete"].get("team", {}).get("abbreviation") or ""
+            if team_abbr and team_abbr not in (abbr, "") and team_abbr.lower() not in t.get("displayName", "").lower():
+                continue
             when = dt.datetime.fromisoformat(i.get("date", "1970-01-01T00:00Z").replace("Z", "+00:00"))
-            if when >= lim:
+            if not team_abbr and when < now - dt.timedelta(hours=hours):
+                continue
+            ret = (i.get("details") or {}).get("returnDate")
+            days = (dt.date.fromisoformat(ret) - now.date()).days if ret else None
+            if min_days == 0 or (days is not None and days >= min_days) or LONG.search(i.get("shortComment", "")):
                 out.append(dict(player=i["athlete"]["displayName"], team=t.get("displayName", ""),
                                 status=i.get("status", ""), text=i.get("shortComment", ""),
-                                date=i.get("date", "")[:16]))
-    return sorted(out, key=lambda x: x["date"], reverse=True)[:12]
+                                date=i.get("date", "")[:16], ret=ret or ""))
+    return sorted(out, key=lambda x: x["date"], reverse=True)
+
+
+# ---------- Équipe favorite ----------
+FAV = "LAL"  # Lakers
+
+
+def favorite():
+    base = f"{API}/teams/{FAV.lower()}"
+    t = get(base)["team"]
+    now = dt.datetime.now(dt.timezone.utc)
+    nxt = []
+    for e in get(f"{base}/schedule").get("events", []):
+        when = dt.datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+        if when > now and len(nxt) < 3:
+            c = e["competitions"][0]
+            opp = next(x for x in c["competitors"] if x["team"]["abbreviation"] != t["abbreviation"])
+            nxt.append(dict(date=e["date"], home=opp["homeAway"] == "away", opp=opp["team"]["displayName"],
+                            opp_abbr=opp["team"]["abbreviation"],
+                            tv=[b.get("media", {}).get("shortName", "") for b in c.get("broadcasts", [])][:2]))
+    roster = [a["displayName"] for a in get(f"{base}/roster").get("athletes", [])]
+    news = [dict(title=a["headline"], text=a.get("description", ""), date=a.get("published", "")[:16],
+                 url=a.get("links", {}).get("web", {}).get("href", ""))
+            for a in safe(lambda: get(f"{API}/news?team={t['id']}&limit=8")["articles"], [])]
+    return dict(abbr=t["abbreviation"], name=t["displayName"], short=t["shortDisplayName"],
+                color="#" + t.get("color", "552583"), alt="#" + t.get("alternateColor", "fdb927"),
+                logo=next((l["href"] for l in t.get("logos", [])), ""), next=nxt, roster=roster, news=news,
+                injuries=safe(lambda: long_injuries(t["abbreviation"], min_days=0), []))  # toutes, pour son équipe
 
 
 # Analystes : flux gratuits (podcasts RSS, YouTube, Substack)
 ANALYSTS = [
-    dict(name="Zach Lowe", show="The Zach Lowe Show", fmt="podcast", themes=["Tactique"],
-         feed="https://feeds.megaphone.fm/zach-lowe"),
     dict(name="Kevin O'Connor", show="The Kevin O'Connor Show", fmt="video", themes=["Jeunes", "Transferts"],
          feed="https://www.youtube.com/feeds/videos.xml?channel_id=UCEjQ_ehQdvbYHYUNAVzC5vA"),
     dict(name="Thinking Basketball", show="Ben Taylor", fmt="video", themes=["Tactique", "Data"],
          feed="https://www.youtube.com/feeds/videos.xml?channel_id=UC3HPbvB6f58X_7SMIp6OPYw"),
-    dict(name="Brian Windhorst", show="The Hoop Collective", fmt="podcast", themes=["Coulisses"],
-         feed="https://feeds.megaphone.fm/ESP4033296397"),
-    dict(name="Nate Duncan", show="Dunc'd On", fmt="podcast", themes=["Contrats", "Data"],
-         feed="https://feeds.simplecast.com/JGGpY1xu"),
-    dict(name="Marc Stein", show="The Stein Line", fmt="article", themes=["Transferts", "Coulisses"],
-         feed="https://marcstein.substack.com/feed"),
 ]
 ATOM = "{http://www.w3.org/2005/Atom}"
 MEDIA = "{http://search.yahoo.com/mrss/}"
@@ -264,7 +294,8 @@ def main():
         shams=safe(lambda: bluesky("shamsbot.bsky.social"), []),
         espn=safe(espn_news, []),
         trashtalk=safe(lambda: rss("https://trashtalk.co/feed/"), []),
-        injuries=safe(injuries, []),
+        injuries=safe(long_injuries, []),
+        fav=safe(favorite, None),
         analysts=analysts(),
     )
     json.dump(data, open("data.json", "w"), ensure_ascii=False, indent=1)

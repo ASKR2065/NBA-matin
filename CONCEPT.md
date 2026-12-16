@@ -138,3 +138,14 @@ iPhone : Safari → Partager → « Sur l'écran d'accueil »
 7. Les résumés et traductions par Claude : oui ou non (clé API Anthropic, quelques centimes par jour).
 8. Les équipes et joueurs favoris.
 9. Le replay « full possession » par défaut : envoyer un lien partagé depuis l'app NBA.
+
+## Décisions du 16/12
+- Onglet Vidéos supprimé (remplaçant à choisir).
+- Pas de résumés ni de traductions par Claude.
+- Pas de replay « full possession » par défaut : le lien `?watch` suffit.
+- Blessures du fil Actu : seulement les absences de 2 semaines ou plus (date de retour ESPN, ou mention « season », « surgery »…).
+- Analystes : Kevin O'Connor et Thinking Basketball pour commencer.
+- Équipe favorite : Lakers (`FAV` dans build.py). Elle apporte :
+  - un bloc en tête de l'onglet Matchs : son match de la nuit sans spoiler, le prochain match à l'heure de Paris, l'infirmerie complète ;
+  - un filtre « Lakers » dans l'onglet Actu (news ESPN de l'équipe + articles qui citent l'équipe ou un joueur de l'effectif).
+- En mode sans spoiler, les titres qui donnent un score ou un résultat (« 111-103 », « beat », « highlights »…) sont masqués dans le fil Actu.
