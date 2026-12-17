@@ -1,6 +1,6 @@
 {
  "night": "2026-12-16",
- "built": "2026-12-17T14:15Z",
+ "built": "2026-12-17T16:00Z",
  "games": [
   {
    "id": "401910126",
@@ -819,9 +819,23 @@
  ],
  "espn": [
   {
+   "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
+   "text": "The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond.",
+   "date": "2026-12-17T15:33",
+   "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension",
+   "shams": false
+  },
+  {
+   "title": "Fantasy basketball: How to find streamers worthy of a permanent roster spots",
+   "text": "Jim McCormick looks at players who are worthy of shedding the \"streamer\" label in fantasy basketball.",
+   "date": "2026-12-17T13:58",
+   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50802613/fantasy-basketball-streamers-worth-keeping",
+   "shams": false
+  },
+  {
    "title": "The Jeff Teague experience: From NBA All-Star to podcast star to coach",
    "text": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
-   "date": "2026-12-17T13:59",
+   "date": "2026-12-17T14:33",
    "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
    "shams": false
   },
@@ -886,20 +900,6 @@
    "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
    "date": "2026-12-17T09:53",
    "url": "http://www.espn.com/nba/preview?gameId=401910142",
-   "shams": false
-  },
-  {
-   "title": "Pistons take on the Cavaliers on 3-game losing streak",
-   "text": "Cleveland Cavaliers (11-16, 10th in the Eastern Conference) vs. Detroit Pistons (15-11, fifth in the Eastern Conference)",
-   "date": "2026-12-17T09:53",
-   "url": "http://www.espn.com/nba/preview?gameId=401910138",
-   "shams": false
-  },
-  {
-   "title": "Philadelphia takes on Dallas, looks to stop 4-game slide",
-   "text": "Dallas Mavericks (15-10, sixth in the Western Conference) vs. Philadelphia 76ers (18-9, second in the Eastern Conference)",
-   "date": "2026-12-17T09:52",
-   "url": "http://www.espn.com/nba/preview?gameId=401910131",
    "shams": false
   }
  ],
@@ -1212,19 +1212,19 @@
   ],
   "injuries": [
    {
-    "player": "Cameron Carr",
+    "player": "Bronny James",
     "team": "Los Angeles Lakers",
-    "status": "Out",
-    "text": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-    "date": "2026-12-17T00:48",
+    "status": "Day-To-Day",
+    "text": "James (illness) is out for Wednesday's game in Minnesota.",
+    "date": "2026-12-17T15:00",
     "ret": "2026-12-18"
    },
    {
-    "player": "Bronny James",
+    "player": "Cameron Carr",
     "team": "Los Angeles Lakers",
-    "status": "Out",
-    "text": "James (illness) is out for Wednesday's game in Minnesota.",
-    "date": "2026-12-15T23:09",
+    "status": "Day-To-Day",
+    "text": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
+    "date": "2026-12-17T15:00",
     "ret": "2026-12-18"
    }
   ]
