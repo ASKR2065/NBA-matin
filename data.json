@@ -1,6 +1,6 @@
 {
  "night": "2026-12-16",
- "built": "2026-12-17T11:52Z",
+ "built": "2026-12-17T14:15Z",
  "games": [
   {
    "id": "401910126",
@@ -819,6 +819,27 @@
  ],
  "espn": [
   {
+   "title": "The Jeff Teague experience: From NBA All-Star to podcast star to coach",
+   "text": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
+   "date": "2026-12-17T13:59",
+   "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+   "shams": false
+  },
+  {
+   "title": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
+   "text": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
+   "date": "2026-12-17T10:32",
+   "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "shams": false
+  },
+  {
+   "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
+   "text": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
+   "date": "2026-12-17T11:33",
+   "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "shams": false
+  },
+  {
    "title": "Portland takes on Indiana on 4-game losing streak",
    "text": "Portland Trail Blazers (15-11, eighth in the Western Conference) vs. Indiana Pacers (11-15, ninth in the Eastern Conference)",
    "date": "2026-12-17T10:05",
@@ -880,30 +901,15 @@
    "date": "2026-12-17T09:52",
    "url": "http://www.espn.com/nba/preview?gameId=401910131",
    "shams": false
-  },
-  {
-   "title": "Memphis plays Houston, aims for 4th straight win",
-   "text": "Houston Rockets (20-7, third in the Western Conference) vs. Memphis Grizzlies (19-9, fifth in the Western Conference)",
-   "date": "2026-12-17T09:52",
-   "url": "http://www.espn.com/nba/preview?gameId=401910140",
-   "shams": false
-  },
-  {
-   "title": "San Antonio plays Chicago, looks for 7th straight home win",
-   "text": "Chicago Bulls (11-15, eighth in the Eastern Conference) vs. San Antonio Spurs (23-5, first in the Western Conference)",
-   "date": "2026-12-17T09:49",
-   "url": "http://www.espn.com/nba/preview?gameId=401910144",
-   "shams": false
-  },
-  {
-   "title": "Orlando takes road win streak into matchup with Brooklyn",
-   "text": "Orlando Magic (13-12, seventh in the Eastern Conference) vs. Brooklyn Nets (9-17, 12th in the Eastern Conference)",
-   "date": "2026-12-17T09:48",
-   "url": "http://www.espn.com/nba/preview?gameId=401910137",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Victor Wembanyama : « J’aime bien Toronto, c’est un public différent »",
+   "url": "https://trashtalk.co/2026/12/17/victor-wembanyama-jaime-bien-toronto-cest-un-public-different/",
+   "text": "C’est que d’l’amour entre Wemby et Toronto.Cet article \"Victor Wembanyama : « J’aime bien Toronto, c’est un public différent »\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 14:07:49 GMT"
+  },
   {
    "title": "« Un potentiel à la Kawhi Leonard » : Cedric Coward marque les esprits en NBA",
    "url": "https://trashtalk.co/2026/12/17/un-potentiel-a-la-kawhi-leonard-cedric-coward-marque-les-esprits-en-nba/",
@@ -933,12 +939,6 @@
    "url": "https://trashtalk.co/2026/12/17/aaron-gordon-la-merveilleuse-histoire-de-mr-nugget/",
    "text": "À Denver, le diamant brut est devenu pépite d’orCet article \"Aaron Gordon : la merveilleuse histoire de Mr Nugget\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 17 Dec 2026 10:35:46 GMT"
-  },
-  {
-   "title": "Scottie Barnes blessé au genou face aux Spurs : plus de peur que de mal ?",
-   "url": "https://trashtalk.co/2026/12/17/scottie-barnes-blesse-au-genou-face-aux-spurs-plus-de-peur-que-de-mal/",
-   "text": "Pas de gros bobo en apparence, ouf.Cet article \"Scottie Barnes blessé au genou face aux Spurs : plus de peur que de mal ?\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 10:32:38 GMT"
   }
  ],
  "tonight": [
@@ -1003,8 +1003,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "PHI -8.5",
-   "score": 4.83,
+   "spread": "PHI -7.5",
+   "score": 5.03,
    "tags": [
     "Choc",
     "Diffusé aux US"
