@@ -1,6 +1,6 @@
 {
  "night": "2026-12-16",
- "built": "2026-12-17T06:05Z",
+ "built": "2026-12-17T10:54Z",
  "games": [
   {
    "id": "401910126",
@@ -481,8 +481,13 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/phx-vs-det-0022600370?watch",
    "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50805051/game-highlights",
+   "highlights": null,
    "clips": [
+    {
+     "title": "Devin Booker puts up 40 as Suns cruise past Pistons",
+     "url": "https://www.espn.com/video/clip/_/id/50804997/devin-booker-puts-40-suns-cruise-pistons",
+     "dur": 99
+    },
     {
      "title": "Devin Booker with the and-1 bucket",
      "url": "https://www.espn.com/video/clip/_/id/50803831/devin-booker-1-bucket",
@@ -497,11 +502,6 @@
      "title": "Ronald Holland II skies for big flush",
      "url": "https://www.espn.com/video/clip/_/id/50804081/ronald-holland-ii-skies-big-flush",
      "dur": 26
-    },
-    {
-     "title": "Miles Bridges elevates for slam dunk",
-     "url": "https://www.espn.com/video/clip/_/id/50804194/miles-bridges-elevates-slam-dunk",
-     "dur": 15
     }
    ],
    "perfs": [
@@ -513,7 +513,7 @@
      "line": "40 pts · 4 reb · 4 ast",
      "pts": 40,
      "weight": 40,
-     "clip": "https://www.espn.com/video/clip/_/id/50803831/devin-booker-1-bucket",
+     "clip": "https://www.espn.com/video/clip/_/id/50804997/devin-booker-puts-40-suns-cruise-pistons",
      "yt": "https://www.youtube.com/results?search_query=Devin+Booker+highlights+Suns+vs+Pistons"
     }
    ]
@@ -819,126 +819,126 @@
  ],
  "espn": [
   {
-   "title": "Luka: I have good memories of playing in Minnesota",
-   "text": "Luka: I have good memories of playing in Minnesota",
-   "date": "2026-12-17T05:56",
-   "url": "https://www.espn.com/video/clip/_/id/50806765/good-memories-playing-minnesota",
+   "title": "Portland takes on Indiana on 4-game losing streak",
+   "text": "Portland Trail Blazers (15-11, eighth in the Western Conference) vs. Indiana Pacers (11-15, ninth in the Eastern Conference)",
+   "date": "2026-12-17T10:05",
+   "url": "http://www.espn.com/nba/preview?gameId=401910130",
    "shams": false
   },
   {
-   "title": "Lakers hold off Timberwolves 121-118 with Luka Doncic's 42 points and tough late defense",
-   "text": "— Luka Doncic returned from injury with a 31-point first quarter, the most in team history, and led the ",
-   "date": "2026-12-17T05:33",
-   "url": "http://www.espn.com/nba/recap?gameId=401910129",
+   "title": "Phoenix visits Milwaukee following Booker's 40-point showing",
+   "text": "Phoenix Suns (12-14, 11th in the Western Conference) vs. Milwaukee Bucks (5-23, 15th in the Eastern Conference)",
+   "date": "2026-12-17T10:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910141",
    "shams": false
   },
   {
-   "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "text": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "date": "2026-12-17T05:22",
-   "url": "https://www.espn.com/video/clip/_/id/50806591/game-highlights",
+   "title": "Wizards take on the Knicks on 3-game losing streak",
+   "text": "New York Knicks (15-12, sixth in the Eastern Conference) vs. Washington Wizards (9-18, 13th in the Eastern Conference)",
+   "date": "2026-12-17T09:54",
+   "url": "http://www.espn.com/nba/preview?gameId=401910135",
    "shams": false
   },
   {
-   "title": "2026-27 NBA trade grades: Aaron Gordon, Michael Porter Jr. and more deals",
-   "text": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones Jr. and Dunn.",
-   "date": "2026-12-17T05:32",
-   "url": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+   "title": "Utah takes on Boston, seeks to end 3-game slide",
+   "text": "Utah Jazz (7-21, 13th in the Western Conference) vs. Boston Celtics (19-8, first in the Eastern Conference)",
+   "date": "2026-12-17T09:54",
+   "url": "http://www.espn.com/nba/preview?gameId=401910136",
    "shams": false
   },
   {
-   "title": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
-   "text": "Milwaukee Bucks vs. Houston Rockets: Game Highlights",
-   "date": "2026-12-17T04:22",
-   "url": "https://www.espn.com/video/clip/_/id/50806066/game-highlights",
+   "title": "Oklahoma City faces Charlotte on 3-game win streak",
+   "text": "Oklahoma City Thunder (14-12, ninth in the Western Conference) vs. Charlotte Hornets (8-17, 14th in the Eastern Conference)",
+   "date": "2026-12-17T09:54",
+   "url": "http://www.espn.com/nba/preview?gameId=401910133",
    "shams": false
   },
   {
-   "title": "Rockets beat Bucks 122-111 to bounce back after losing 2 straight games",
-   "text": "— Kevin Durant scored 21 points in 29 minutes, and the Houston Rockets easily avoided a third straight loss by beating the Milwaukee Bucks 122-111 on Wednesday night.",
-   "date": "2026-12-17T04:31",
-   "url": "http://www.espn.com/nba/recap?gameId=401910128",
+   "title": "Sacramento faces New Orleans on 5-game road slide",
+   "text": "Sacramento Kings (3-22, 15th in the Western Conference) vs. New Orleans Pelicans (8-20, 12th in the Western Conference)",
+   "date": "2026-12-17T09:53",
+   "url": "http://www.espn.com/nba/preview?gameId=401910143",
    "shams": false
   },
   {
-   "title": "Jalen Brunson's 25 points and clutch play lift the Knicks over the Pelicans 114-113",
-   "text": "— Jalen Brunson scored five of his 25 points in the final 1:08, and the New York Knicks outlasted the New Orleans Pelicans 114-113 on Wednesday night.",
-   "date": "2026-12-17T05:01",
-   "url": "http://www.espn.com/nba/recap?gameId=401910126",
+   "title": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
+   "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
+   "date": "2026-12-17T09:53",
+   "url": "http://www.espn.com/nba/preview?gameId=401910142",
    "shams": false
   },
   {
-   "title": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
-   "text": "New York Knicks vs. New Orleans Pelicans: Game Highlights",
-   "date": "2026-12-17T04:10",
-   "url": "https://www.espn.com/video/clip/_/id/50806042/game-highlights",
+   "title": "Pistons take on the Cavaliers on 3-game losing streak",
+   "text": "Cleveland Cavaliers (11-16, 10th in the Eastern Conference) vs. Detroit Pistons (15-11, fifth in the Eastern Conference)",
+   "date": "2026-12-17T09:53",
+   "url": "http://www.espn.com/nba/preview?gameId=401910138",
    "shams": false
   },
   {
-   "title": "Matas Buzelis scores 19 and reserves help Bulls to biggest win since 2023, 131-96 over Jazz",
-   "text": "— Matas Buzelis scored 19 points and reserve Buddy Hield added 16 as the Chicago Bulls got 62 points from their bench and routed the Utah Jazz 131-96 on Wednesday night for their biggest win in nearly four years.",
-   "date": "2026-12-17T03:51",
-   "url": "http://www.espn.com/nba/recap?gameId=401910124",
+   "title": "Philadelphia takes on Dallas, looks to stop 4-game slide",
+   "text": "Dallas Mavericks (15-10, sixth in the Western Conference) vs. Philadelphia 76ers (18-9, second in the Eastern Conference)",
+   "date": "2026-12-17T09:52",
+   "url": "http://www.espn.com/nba/preview?gameId=401910131",
    "shams": false
   },
   {
-   "title": "Coward scores 27 points to help the Grizzlies beat the Heat 113-106",
-   "text": "— Cedric Coward scored 17 of his 27 points in the fourth quarter and the Memphis Grizzlies beat the Miami Heat 113-106 on Wednesday night for their fourth victory in five games.",
-   "date": "2026-12-17T03:48",
-   "url": "http://www.espn.com/nba/recap?gameId=401910125",
+   "title": "Memphis plays Houston, aims for 4th straight win",
+   "text": "Houston Rockets (20-7, third in the Western Conference) vs. Memphis Grizzlies (19-9, fifth in the Western Conference)",
+   "date": "2026-12-17T09:52",
+   "url": "http://www.espn.com/nba/preview?gameId=401910140",
    "shams": false
   },
   {
-   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-   "date": "2026-12-17T04:33",
-   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "title": "San Antonio plays Chicago, looks for 7th straight home win",
+   "text": "Chicago Bulls (11-15, eighth in the Eastern Conference) vs. San Antonio Spurs (23-5, first in the Western Conference)",
+   "date": "2026-12-17T09:49",
+   "url": "http://www.espn.com/nba/preview?gameId=401910144",
    "shams": false
   },
   {
-   "title": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
-   "text": "Miami Heat vs. Memphis Grizzlies: Game Highlights",
-   "date": "2026-12-17T03:49",
-   "url": "https://www.espn.com/video/clip/_/id/50805886/game-highlights",
+   "title": "Orlando takes road win streak into matchup with Brooklyn",
+   "text": "Orlando Magic (13-12, seventh in the Eastern Conference) vs. Brooklyn Nets (9-17, 12th in the Eastern Conference)",
+   "date": "2026-12-17T09:48",
+   "url": "http://www.espn.com/nba/preview?gameId=401910137",
    "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Transfert NBA : les Nuggets envoient Aaron Gordon aux Clippers, Rui Hachimura à Denver !",
-   "url": "https://trashtalk.co/2026/12/17/transfert-nba-les-nuggets-envoient-aaron-gordon-aux-clippers-rui-hachimura-a-denver/",
-   "text": "La fin d’une ère à Denver !Cet article \"Transfert NBA : les Nuggets envoient Aaron Gordon aux Clippers, Rui Hachimura à Denver !\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 05:55:18 GMT"
+   "title": "Joan Beringer, Noa Essengue, Kyrie Irving : le point sur les blessures en NBA",
+   "url": "https://trashtalk.co/2026/12/17/joan-beringer-noa-essengue-kyrie-irving-le-point-sur-les-blessures-en-nba/",
+   "text": "Deux Français à l’infirmerie…Cet article \"Joan Beringer, Noa Essengue, Kyrie Irving : le point sur les blessures en NBA\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 11:29:00 GMT"
   },
   {
-   "title": "Les Spurs d’un Victor Wembanyama en quasi triple-double s’imposent à Toronto (93-106)",
-   "url": "https://trashtalk.co/2026/12/17/les-spurs-dun-victor-wembanyama-en-quasi-triple-double-simposent-a-toronto-93-106/",
-   "text": "Journée normale au boulot hein. Cet article \"Les Spurs d’un Victor Wembanyama en quasi triple-double s’imposent à Toronto (93-106)\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 05:14:12 GMT"
+   "title": "Cooper Flagg encore monstrueux cette nuit : 20 ans dans quatre jours…",
+   "url": "https://trashtalk.co/2026/12/17/cooper-flagg-encore-monstrueux-cette-nuit-20-ans-dans-quatre-jours/",
+   "text": "Même pas vingt piges et des stats de DARON.Cet article \"Cooper Flagg encore monstrueux cette nuit : 20 ans dans quatre jours…\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 10:54:47 GMT"
   },
   {
-   "title": "Programme NBA : encore une masterclass de Victor Wembanyama ce soir ?",
-   "url": "https://trashtalk.co/2026/12/16/programme-nba-encore-une-masterclass-de-victor-wembanyama-ce-soir/",
-   "text": "Wemby en 40-10-10 ? Cet article \"Programme NBA : encore une masterclass de Victor Wembanyama ce soir ?\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 16 Dec 2026 19:24:50 GMT"
+   "title": "Nouvelles franchises NBA à Las Vegas et Seattle : les futurs propriétaires sont connus !",
+   "url": "https://trashtalk.co/2026/12/17/nouvelles-franchises-nba-a-las-vegas-et-seattle-les-futurs-proprietaires-sont-connus/",
+   "text": "L’expansion de la NBA se précise : les nouvelles franchises de Las Vegas et Seattle connaissent désormais leurs futurs propriétaires.Cet article \"Nouvelles franchises NBA à Las Vegas et Seattle : les futurs propriétaires",
+   "date": "Thu, 17 Dec 2026 10:48:26 GMT"
   },
   {
-   "title": "Défenseur + meilleure progression de l’année 2027 : on vote ! Apéro TrashTalk",
-   "url": "https://trashtalk.co/2026/12/16/defenseur-meilleure-progression-de-lannee-2027-on-vote-apero-trashtalk/",
-   "text": "Wemby et qui ?Cet article \"Défenseur + meilleure progression de l’année 2027 : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 16 Dec 2026 18:39:50 GMT"
+   "title": "Aaron Gordon : la merveilleuse histoire de Mr Nugget",
+   "url": "https://trashtalk.co/2026/12/17/aaron-gordon-la-merveilleuse-histoire-de-mr-nugget/",
+   "text": "À Denver, le diamant brut est devenu pépite d’orCet article \"Aaron Gordon : la merveilleuse histoire de Mr Nugget\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 10:35:46 GMT"
   },
   {
-   "title": "Pari NBA MyBet : Giannis Antetokounmpo et Miami s’imposent à Memphis",
-   "url": "https://trashtalk.co/2026/12/16/pari-nba-mybet-giannis-antetokounmpo-et-miami-simposent-a-memphis/",
-   "text": "Pour la grosse soirée NBA de ce mercredi, on vous propose un Pari NBA MyBet, en nous focalisant sur le match Grizzlies – Heat.Cet article \"Pari NBA MyBet : Giannis Antetokounmpo et Miami s’imposent à Memphis\" est apparu ",
-   "date": "Wed, 16 Dec 2026 18:05:58 GMT"
+   "title": "Scottie Barnes blessé au genou face aux Spurs : plus de peur que de mal ?",
+   "url": "https://trashtalk.co/2026/12/17/scottie-barnes-blesse-au-genou-face-aux-spurs-plus-de-peur-que-de-mal/",
+   "text": "Pas de gros bobo en apparence, ouf.Cet article \"Scottie Barnes blessé au genou face aux Spurs : plus de peur que de mal ?\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 10:32:38 GMT"
   },
   {
-   "title": "Les Nuggets, prêts à bousculer leur effectif ?",
-   "url": "https://trashtalk.co/2026/12/16/les-nuggets-prets-a-bousculer-leur-effectif/",
-   "text": "La fin de l’ère Jamal Murray ?Cet article \"Les Nuggets, prêts à bousculer leur effectif ?\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 16 Dec 2026 16:09:08 GMT"
+   "title": "Encore une blessure pour Tyrese Haliburton…",
+   "url": "https://trashtalk.co/2026/12/17/encore-une-blessure-pour-tyrese-haliburton/",
+   "text": "Décidément, ça veut pas…Cet article \"Encore une blessure pour Tyrese Haliburton…\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 10:05:12 GMT"
   }
  ],
  "tonight": [
@@ -969,8 +969,8 @@
    "tv": [
     "BlazerVision"
    ],
-   "spread": "POR -1.5",
-   "score": 4.7,
+   "spread": "POR -2.5",
+   "score": 4.5,
    "tags": [
     "Serré"
    ],
@@ -1003,8 +1003,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "PHI -8.5",
-   "score": 4.83,
+   "spread": "PHI -7.5",
+   "score": 5.03,
    "tags": [
     "Choc",
     "Diffusé aux US"
@@ -1036,8 +1036,8 @@
     "record": "14-10"
    },
    "tv": [],
-   "spread": "DEN -5.5",
-   "score": 4.27,
+   "spread": "DEN -4.5",
+   "score": 4.47,
    "tags": [],
    "level": 1
   }
@@ -1162,6 +1162,12 @@
   ],
   "news": [
    {
+    "title": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
+    "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
+    "date": "2026-12-17T09:53",
+    "url": "http://www.espn.com/nba/preview?gameId=401910142"
+   },
+   {
     "title": "Luka: I have good memories of playing in Minnesota",
     "text": "Luka: I have good memories of playing in Minnesota",
     "date": "2026-12-17T05:56",
@@ -1182,7 +1188,7 @@
    {
     "title": "Luka Doncic returns to Lakers with 31-point first quarter vs. Timberwolves",
     "text": "Luka Doncic had a historic return to the Lakers lineup Wednesday, personally outscoring the Timberwolves 31-30 in the first quarter.",
-    "date": "2026-12-17T05:44",
+    "date": "2026-12-17T08:10",
     "url": "https://www.espn.com/nba/story/_/id/50805800/lakers-luka-doncic-scores-31-points-first-quarter-vs-timberwolves"
    },
    {
@@ -1202,12 +1208,6 @@
     "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
     "date": "2026-12-16T16:40",
     "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
-   },
-   {
-    "title": "DOJ: Damon Jones sold injury info from Ty Lue without Clippers coach's knowledge",
-    "text": "Former NBA assistant coach Damon Jones obtained injury information from Clippers head coach Ty Lue and sold it, without Lue's knowledge, to gamblers, according to a court document.",
-    "date": "2026-12-16T19:51",
-    "url": "https://www.espn.com/nba/story/_/id/50794684/dojjones-sold-injury-info-lue-knowledge"
    }
   ],
   "injuries": [
@@ -1267,6 +1267,45 @@
    "themes": [
     "Jeunes",
     "Transferts"
+   ]
+  },
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "The NBA tightened its rules…and it’s glorious",
+   "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
+   "date": "2026-11-01T18:57",
+   "text": "Use our code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
    ]
   }
  ]
