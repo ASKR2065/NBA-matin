@@ -1,275 +1,9 @@
 {
- "night": "2026-12-16",
- "built": "2026-12-17T16:00Z",
+ "night": "2026-12-17",
+ "built": "2026-12-18T05:46Z",
  "games": [
   {
-   "id": "401910126",
-   "away": {
-    "abbr": "NY",
-    "name": "Knicks",
-    "full": "New York Knicks",
-    "city": "New York",
-    "color": "#1d428a",
-    "alt": "#f58426",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "score": 114
-   },
-   "home": {
-    "abbr": "NO",
-    "name": "Pelicans",
-    "full": "New Orleans Pelicans",
-    "city": "New Orleans",
-    "color": "#0a2240",
-    "alt": "#b4975a",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-    "score": 113
-   },
-   "note": 31.9,
-   "stars": 5,
-   "tags": [
-    "Remontée",
-    "Fin serrée"
-   ],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/nyk-vs-nop-0022600377?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Josh Hart gets the and-1 to fall",
-     "url": "https://www.espn.com/video/clip/_/id/50804351/josh-hart-gets-1-fall",
-     "dur": 16
-    },
-    {
-     "title": "Yves Missi gets up for the rejection",
-     "url": "https://www.espn.com/video/clip/_/id/50804387/yves-missi-gets-rejection",
-     "dur": 14
-    },
-    {
-     "title": "Landry Shamet shows off the range on triple",
-     "url": "https://www.espn.com/video/clip/_/id/50804467/landry-shamet-shows-range-triple",
-     "dur": 17
-    },
-    {
-     "title": "Zion Williamson gets up for the beautiful slam",
-     "url": "https://www.espn.com/video/clip/_/id/50804786/zion-williamson-gets-beautiful-slam",
-     "dur": 12
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910129",
-   "away": {
-    "abbr": "LAL",
-    "name": "Lakers",
-    "full": "Los Angeles Lakers",
-    "city": "Los Angeles",
-    "color": "#552583",
-    "alt": "#fdb927",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-    "score": 121
-   },
-   "home": {
-    "abbr": "MIN",
-    "name": "Timberwolves",
-    "full": "Minnesota Timberwolves",
-    "city": "Minnesota",
-    "color": "#266092",
-    "alt": "#79bc43",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-    "score": 118
-   },
-   "note": 30.6,
-   "stars": 5,
-   "tags": [
-    "Fin serrée",
-    "Perf XXL"
-   ],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/lal-vs-min-0022600380?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Luka cashes a deep step-back 3 for the Lakers",
-     "url": "https://www.espn.com/video/clip/_/id/50805397/luka-cashes-deep-step-back-3-lakers",
-     "dur": 16
-    },
-    {
-     "title": "Luka drains a triple on the wing for the Lakers",
-     "url": "https://www.espn.com/video/clip/_/id/50805434/luka-drains-triple-wing-lakers",
-     "dur": 16
-    },
-    {
-     "title": "Luka splashes tough pull-up trey for the Lakers",
-     "url": "https://www.espn.com/video/clip/_/id/50805469/luka-splashes-tough-pull-trey-lakers",
-     "dur": 15
-    },
-    {
-     "title": "Luka dials up yet another 3 from distance for the Lakers",
-     "url": "https://www.espn.com/video/clip/_/id/50805500/luka-dials-yet-another-3-distance-lakers",
-     "dur": 16
-    }
-   ],
-   "perfs": [
-    {
-     "player": "Luka Doncic",
-     "last": "Doncic",
-     "team": "LAL",
-     "kind": "40 points",
-     "line": "42 pts · 4 reb · 4 ast",
-     "pts": 42,
-     "weight": 42,
-     "clip": null,
-     "yt": "https://www.youtube.com/results?search_query=Luka+Doncic+highlights+Lakers+vs+Timberwolves"
-    },
-    {
-     "player": "Austin Reaves",
-     "last": "Reaves",
-     "team": "LAL",
-     "kind": "Grosse soirée",
-     "line": "35 pts · 10 reb · 4 ast",
-     "pts": 35,
-     "weight": 35,
-     "clip": "https://www.espn.com/video/clip/_/id/50806089/austin-reaves-drains-trey-own-lakers",
-     "yt": "https://www.youtube.com/results?search_query=Austin+Reaves+highlights+Lakers+vs+Timberwolves"
-    }
-   ]
-  },
-  {
-   "id": "401910125",
-   "away": {
-    "abbr": "MIA",
-    "name": "Heat",
-    "full": "Miami Heat",
-    "city": "Miami",
-    "color": "#98002e",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "score": 106
-   },
-   "home": {
-    "abbr": "MEM",
-    "name": "Grizzlies",
-    "full": "Memphis Grizzlies",
-    "city": "Memphis",
-    "color": "#5d76a9",
-    "alt": "#12173f",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-    "score": 113
-   },
-   "note": 25.0,
-   "stars": 4,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/mia-vs-mem-0022600376?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Jaylen Wells gets the basket plus the foul",
-     "url": "https://www.espn.com/video/clip/_/id/50804550/jaylen-wells-gets-basket-plus-foul",
-     "dur": 21
-    },
-    {
-     "title": "Giannis Antetokounmpo connects on alley-oop jam",
-     "url": "https://www.espn.com/video/clip/_/id/50805060/giannis-antetokounmpo-connects-alley-oop-jam",
-     "dur": 23
-    },
-    {
-     "title": "Isaiah Stewart gets the hoop and the harm",
-     "url": "https://www.espn.com/video/clip/_/id/50805234/isaiah-stewart-gets-hoop-harm",
-     "dur": 23
-    },
-    {
-     "title": "Cedric Coward somehow gets the and-1 to fall",
-     "url": "https://www.espn.com/video/clip/_/id/50805316/cedric-coward-somehow-gets-1-fall",
-     "dur": 20
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910117",
-   "away": {
-    "abbr": "WSH",
-    "name": "Wizards",
-    "full": "Washington Wizards",
-    "city": "Washington",
-    "color": "#e31837",
-    "alt": "#002b5c",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "score": 114
-   },
-   "home": {
-    "abbr": "BOS",
-    "name": "Celtics",
-    "full": "Boston Celtics",
-    "city": "Boston",
-    "color": "#008348",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-    "score": 119
-   },
-   "note": 20.6,
-   "stars": 3,
-   "tags": [
-    "Fin serrée"
-   ],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/was-vs-bos-0022600368?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Celtics take down Wizards for 7th straight win",
-     "url": "https://www.espn.com/video/clip/_/id/50805272/celtics-take-wizards-7th-straight-win",
-     "dur": 74
-    },
-    {
-     "title": "Alex Sarr fights off defender for and-1",
-     "url": "https://www.espn.com/video/clip/_/id/50803858/alex-sarr-fights-defender-1",
-     "dur": 24
-    },
-    {
-     "title": "Scheierman's impressive steal leads to a Tatum trey for Boston",
-     "url": "https://www.espn.com/video/clip/_/id/50803938/scheierman-impressive-steal-leads-tatum-trey-boston",
-     "dur": 23
-    },
-    {
-     "title": "Trae Young makes fancy floater with left hand",
-     "url": "https://www.espn.com/video/clip/_/id/50803949/trae-young-makes-fancy-floater-left-hand",
-     "dur": 23
-    }
-   ],
-   "perfs": [
-    {
-     "player": "Anthony Davis",
-     "last": "Davis",
-     "team": "WSH",
-     "kind": "Grosse soirée",
-     "line": "31 pts · 19 reb · 3 ast",
-     "pts": 31,
-     "weight": 31,
-     "clip": null,
-     "yt": "https://www.youtube.com/results?search_query=Anthony+Davis+highlights+Wizards+vs+Celtics"
-    },
-    {
-     "player": "Jayson Tatum",
-     "last": "Tatum",
-     "team": "BOS",
-     "kind": "Grosse soirée",
-     "line": "36 pts · 7 reb · 6 ast",
-     "pts": 36,
-     "weight": 36,
-     "clip": "https://www.espn.com/video/clip/_/id/50803938/scheierman-impressive-steal-leads-tatum-trey-boston",
-     "yt": "https://www.youtube.com/results?search_query=Jayson+Tatum+highlights+Wizards+vs+Celtics"
-    }
-   ]
-  },
-  {
-   "id": "401910122",
+   "id": "401910131",
    "away": {
     "abbr": "DAL",
     "name": "Mavericks",
@@ -278,45 +12,48 @@
     "color": "#0064b1",
     "alt": "#bbc4ca",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-    "score": 124
+    "score": 108
    },
    "home": {
-    "abbr": "BKN",
-    "name": "Nets",
-    "full": "Brooklyn Nets",
-    "city": "Brooklyn",
-    "color": "#000000",
-    "alt": "#ffffff",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "score": 118
+    "abbr": "PHI",
+    "name": "76ers",
+    "full": "Philadelphia 76ers",
+    "city": "Philadelphia",
+    "color": "#1d428a",
+    "alt": "#e01234",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "score": 111
    },
-   "note": 17.8,
-   "stars": 3,
-   "tags": [],
+   "note": 26.5,
+   "stars": 4,
+   "tags": [
+    "Fin serrée",
+    "Perf XXL"
+   ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/dal-vs-bkn-0022600373?watch",
+   "replay": "https://www.nba.com/game/dal-vs-phi-0022600382?watch",
    "replay_kind": "game",
-   "highlights": null,
+   "highlights": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
    "clips": [
     {
-     "title": "Cooper Flagg throws down alley-oop dunk on the fast break for the Mavs",
-     "url": "https://www.espn.com/video/clip/_/id/50804083/cooper-flagg-throws-alley-oop-dunk-fast-break-mavs",
-     "dur": 18
-    },
-    {
-     "title": "Cooper Flagg rocks the rim with powerful slam dunk",
-     "url": "https://www.espn.com/video/clip/_/id/50804180/cooper-flagg-rocks-rim-powerful-slam-dunk",
-     "dur": 18
-    },
-    {
-     "title": "Julius Randle drills 3 vs. Dallas Mavericks",
-     "url": "https://www.espn.com/video/clip/_/id/50804189/julius-randle-drills-3-vs-dallas-mavericks",
+     "title": "VJ Edgecombe skies for big slam dunk",
+     "url": "https://www.espn.com/video/clip/_/id/50813372/vj-edgecombe-skies-big-slam-dunk",
      "dur": 15
     },
     {
-     "title": "Mikel Brown Jr. buries 3-pointer against Dallas Mavericks",
-     "url": "https://www.espn.com/video/clip/_/id/50804300/mikel-brown-jr-buries-3-pointer-dallas-mavericks",
+     "title": "VJ Edgecombe gets up for alley-oop jam vs. Dallas Mavericks",
+     "url": "https://www.espn.com/video/clip/_/id/50813381/vj-edgecombe-gets-alley-oop-jam-vs-dallas-mavericks",
      "dur": 19
+    },
+    {
+     "title": "VJ Edgecombe throws down big dunk vs. Dallas Mavericks",
+     "url": "https://www.espn.com/video/clip/_/id/50813402/vj-edgecombe-throws-big-dunk-vs-dallas-mavericks",
+     "dur": 21
+    },
+    {
+     "title": "LeBron James rocks the rim with dunk",
+     "url": "https://www.espn.com/video/clip/_/id/50813414/lebron-james-rocks-rim-dunk",
+     "dur": 20
     }
    ],
    "perfs": [
@@ -324,317 +61,81 @@
      "player": "Cooper Flagg",
      "last": "Flagg",
      "team": "DAL",
-     "kind": "Grosse soirée",
-     "line": "35 pts · 7 reb · 13 ast",
-     "pts": 35,
-     "weight": 35,
-     "clip": "https://www.espn.com/video/clip/_/id/50804083/cooper-flagg-throws-alley-oop-dunk-fast-break-mavs",
-     "yt": "https://www.youtube.com/results?search_query=Cooper+Flagg+highlights+Mavericks+vs+Nets"
+     "kind": "Triple-double",
+     "line": "19 pts · 13 reb · 13 ast",
+     "pts": 19,
+     "weight": 34,
+     "clip": null,
+     "yt": "https://www.youtube.com/results?search_query=Cooper+Flagg+highlights+Mavericks+vs+76ers"
     }
    ]
   },
   {
-   "id": "401910118",
+   "id": "401910132",
    "away": {
-    "abbr": "LAC",
-    "name": "Clippers",
-    "full": "LA Clippers",
-    "city": "LA",
-    "color": "#12173f",
-    "alt": "#c8102e",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "score": 86
+    "abbr": "ATL",
+    "name": "Hawks",
+    "full": "Atlanta Hawks",
+    "city": "Atlanta",
+    "color": "#c8102e",
+    "alt": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "score": 122
    },
    "home": {
-    "abbr": "CHA",
-    "name": "Hornets",
-    "full": "Charlotte Hornets",
-    "city": "Charlotte",
-    "color": "#008ca8",
-    "alt": "#1d1060",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "score": 109
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "full": "Denver Nuggets",
+    "city": "Denver",
+    "color": "#0e2240",
+    "alt": "#fec524",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "score": 115
    },
-   "note": 13.8,
-   "stars": 2,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/lac-vs-cha-0022600369?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Ryan Kalkbrenner skies for big flush",
-     "url": "https://www.espn.com/video/clip/_/id/50803966/ryan-kalkbrenner-skies-big-flush",
-     "dur": 21
-    },
-    {
-     "title": "Brandon Ingram with the and-1 bucket",
-     "url": "https://www.espn.com/video/clip/_/id/50804174/brandon-ingram-1-bucket",
-     "dur": 13
-    },
-    {
-     "title": "Brandon Ingram gets the basket plus the foul",
-     "url": "https://www.espn.com/video/clip/_/id/50804466/brandon-ingram-gets-basket-plus-foul",
-     "dur": 25
-    },
-    {
-     "title": "Brook Lopez drains 3 vs. Charlotte Hornets",
-     "url": "https://www.espn.com/video/clip/_/id/50804580/brook-lopez-drains-3-vs-charlotte-hornets",
-     "dur": 16
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910123",
-   "away": {
-    "abbr": "SA",
-    "name": "Spurs",
-    "full": "San Antonio Spurs",
-    "city": "San Antonio",
-    "color": "#000000",
-    "alt": "#c4ced4",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
-    "score": 106
-   },
-   "home": {
-    "abbr": "TOR",
-    "name": "Raptors",
-    "full": "Toronto Raptors",
-    "city": "Toronto",
-    "color": "#d91244",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "score": 93
-   },
-   "note": 13.4,
-   "stars": 2,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/sas-vs-tor-0022600374?watch",
-   "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50805391/game-highlights",
-   "clips": [
-    {
-     "title": "RJ Barrett rocks the rim with slam",
-     "url": "https://www.espn.com/video/clip/_/id/50804130/rj-barrett-rocks-rim-slam",
-     "dur": 15
-    },
-    {
-     "title": "Scottie Barnes elevates for jam",
-     "url": "https://www.espn.com/video/clip/_/id/50804315/scottie-barnes-elevates-jam",
-     "dur": 18
-    },
-    {
-     "title": "Victor Wembanyama elevates for the big-time block",
-     "url": "https://www.espn.com/video/clip/_/id/50804352/victor-wembanyama-elevates-big-block",
-     "dur": 16
-    },
-    {
-     "title": "Wemby rises up for back-to-back rejections for Spurs",
-     "url": "https://www.espn.com/video/clip/_/id/50804353/wemby-rises-back-back-rejections-spurs",
-     "dur": 20
-    }
-   ],
-   "perfs": [
-    {
-     "player": "Victor Wembanyama",
-     "last": "Wembanyama",
-     "team": "SA",
-     "kind": "Grosse soirée",
-     "line": "26 pts · 16 reb · 3 ast · 8 ctr",
-     "pts": 26,
-     "weight": 26,
-     "clip": "https://www.espn.com/video/clip/_/id/50804352/victor-wembanyama-elevates-big-block",
-     "yt": "https://www.youtube.com/results?search_query=Victor+Wembanyama+highlights+Spurs+vs+Raptors"
-    }
-   ]
-  },
-  {
-   "id": "401910119",
-   "away": {
-    "abbr": "PHX",
-    "name": "Suns",
-    "full": "Phoenix Suns",
-    "city": "Phoenix",
-    "color": "#29127a",
-    "alt": "#e56020",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "score": 120
-   },
-   "home": {
-    "abbr": "DET",
-    "name": "Pistons",
-    "full": "Detroit Pistons",
-    "city": "Detroit",
-    "color": "#1d428a",
-    "alt": "#c8102e",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-    "score": 108
-   },
-   "note": 13.3,
-   "stars": 2,
+   "note": 20.6,
+   "stars": 3,
    "tags": [
-    "Perf XXL"
+    "Remontée"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/phx-vs-det-0022600370?watch",
+   "replay": "https://www.nba.com/game/atl-vs-den-0022600383?watch",
    "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
-     "title": "Devin Booker puts up 40 as Suns cruise past Pistons",
-     "url": "https://www.espn.com/video/clip/_/id/50804997/devin-booker-puts-40-suns-cruise-pistons",
-     "dur": 99
+     "title": "Trevon Brazile rocks the rim with dunk",
+     "url": "https://www.espn.com/video/clip/_/id/50814490/trevon-brazile-rocks-rim-dunk",
+     "dur": 22
     },
     {
-     "title": "Devin Booker with the and-1 bucket",
-     "url": "https://www.espn.com/video/clip/_/id/50803831/devin-booker-1-bucket",
-     "dur": 16
+     "title": "Trevon Brazile with the massive block at the rim",
+     "url": "https://www.espn.com/video/clip/_/id/50814508/trevon-brazile-massive-block-rim",
+     "dur": 12
     },
     {
-     "title": "Khaman Maluach takes flight for alley-oop dunk",
-     "url": "https://www.espn.com/video/clip/_/id/50803862/khaman-maluach-takes-flight-alley-oop-dunk",
-     "dur": 27
-    },
-    {
-     "title": "Ronald Holland II skies for big flush",
-     "url": "https://www.espn.com/video/clip/_/id/50804081/ronald-holland-ii-skies-big-flush",
-     "dur": 26
-    }
-   ],
-   "perfs": [
-    {
-     "player": "Devin Booker",
-     "last": "Booker",
-     "team": "PHX",
-     "kind": "40 points",
-     "line": "40 pts · 4 reb · 4 ast",
-     "pts": 40,
-     "weight": 40,
-     "clip": "https://www.espn.com/video/clip/_/id/50804997/devin-booker-puts-40-suns-cruise-pistons",
-     "yt": "https://www.youtube.com/results?search_query=Devin+Booker+highlights+Suns+vs+Pistons"
-    }
-   ]
-  },
-  {
-   "id": "401910124",
-   "away": {
-    "abbr": "UTAH",
-    "name": "Jazz",
-    "full": "Utah Jazz",
-    "city": "Utah",
-    "color": "#4e008e",
-    "alt": "#79a3dc",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "score": 96
-   },
-   "home": {
-    "abbr": "CHI",
-    "name": "Bulls",
-    "full": "Chicago Bulls",
-    "city": "Chicago",
-    "color": "#ce1141",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-    "score": 131
-   },
-   "note": 7.8,
-   "stars": 1,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/uta-vs-chi-0022600375?watch",
-   "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50805857/game-highlights",
-   "clips": [
-    {
-     "title": "Ace Bailey gets up for the beautiful slam",
-     "url": "https://www.espn.com/video/clip/_/id/50804386/ace-bailey-gets-beautiful-slam",
-     "dur": 17
-    },
-    {
-     "title": "Matas Buzelis rocks the rim with dunk",
-     "url": "https://www.espn.com/video/clip/_/id/50804419/matas-buzelis-rocks-rim-dunk",
-     "dur": 19
-    },
-    {
-     "title": "Ace Bailey throws down big flush vs. Chicago Bulls",
-     "url": "https://www.espn.com/video/clip/_/id/50805162/ace-bailey-throws-big-flush-vs-chicago-bulls",
-     "dur": 17
-    },
-    {
-     "title": "Matas Buzelis with the massive stuff at the rim",
-     "url": "https://www.espn.com/video/clip/_/id/50805386/matas-buzelis-massive-stuff-rim",
-     "dur": 15
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910121",
-   "away": {
-    "abbr": "CLE",
-    "name": "Cavaliers",
-    "full": "Cleveland Cavaliers",
-    "city": "Cleveland",
-    "color": "#860038",
-    "alt": "#bc945c",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "score": 130
-   },
-   "home": {
-    "abbr": "ORL",
-    "name": "Magic",
-    "full": "Orlando Magic",
-    "city": "Orlando",
-    "color": "#0150b5",
-    "alt": "#9ca0a3",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-    "score": 112
-   },
-   "note": 7.3,
-   "stars": 1,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/cle-vs-orl-0022600372?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "James Harden gets the and-1 to fall",
-     "url": "https://www.espn.com/video/clip/_/id/50803878/james-harden-gets-1-fall",
-     "dur": 24
-    },
-    {
-     "title": "Jarrett Allen connects on alley-oop",
-     "url": "https://www.espn.com/video/clip/_/id/50803942/jarrett-allen-connects-alley-oop",
+     "title": "DeMar DeRozan fights off defender for and-1",
+     "url": "https://www.espn.com/video/clip/_/id/50814641/demar-derozan-fights-defender-1",
      "dur": 20
     },
     {
-     "title": "Evan Mobley throws down powerful flush vs. Orlando Magic",
-     "url": "https://www.espn.com/video/clip/_/id/50803953/evan-mobley-throws-powerful-flush-vs-orlando-magic",
-     "dur": 23
-    },
-    {
-     "title": "Donovan Mitchell somehow gets the and-1 to fall",
-     "url": "https://www.espn.com/video/clip/_/id/50804146/donovan-mitchell-somehow-gets-1-fall",
-     "dur": 26
+     "title": "Trevon Brazile elevates for alley-oop jam",
+     "url": "https://www.espn.com/video/clip/_/id/50815134/trevon-brazile-elevates-alley-oop-jam",
+     "dur": 20
     }
    ],
    "perfs": []
   },
   {
-   "id": "401910120",
+   "id": "401910130",
    "away": {
-    "abbr": "GS",
-    "name": "Warriors",
-    "full": "Golden State Warriors",
-    "city": "Golden State",
-    "color": "#fdb927",
-    "alt": "#1d428a",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-    "score": 106
+    "abbr": "POR",
+    "name": "Trail Blazers",
+    "full": "Portland Trail Blazers",
+    "city": "Portland",
+    "color": "#e03a3e",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "score": 108
    },
    "home": {
     "abbr": "IND",
@@ -644,148 +145,59 @@
     "color": "#0c2340",
     "alt": "#ffd520",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-    "score": 129
+    "score": 100
    },
-   "note": 7.2,
-   "stars": 1,
+   "note": 12.4,
+   "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/gsw-vs-ind-0022600371?watch",
-   "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50805052/game-highlights",
-   "clips": [
-    {
-     "title": "Pascal Siakam gets up for the rejection",
-     "url": "https://www.espn.com/video/clip/_/id/50804236/pascal-siakam-gets-rejection",
-     "dur": 15
-    },
-    {
-     "title": "Kelly Oubre Jr. fights off defender for and-1",
-     "url": "https://www.espn.com/video/clip/_/id/50804561/kelly-oubre-jr-fights-defender-1",
-     "dur": 21
-    },
-    {
-     "title": "Jalen Slawson's swat leads to a showtime slam by Obi Toppin",
-     "url": "https://www.espn.com/video/clip/_/id/50804867/jalen-slawson-swat-leads-show-slam-obi-toppin",
-     "dur": 17
-    },
-    {
-     "title": "Tyrese Haliburton exits with a sore left leg",
-     "url": "https://www.espn.com/video/clip/_/id/50804999/tyrese-haliburton-exits-sore-left-leg",
-     "dur": 34
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910127",
-   "away": {
-    "abbr": "SAC",
-    "name": "Kings",
-    "full": "Sacramento Kings",
-    "city": "Sacramento",
-    "color": "#5a2d81",
-    "alt": "#6a7a82",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-    "score": 102
-   },
-   "home": {
-    "abbr": "OKC",
-    "name": "Thunder",
-    "full": "Oklahoma City Thunder",
-    "city": "Oklahoma City",
-    "color": "#007ac1",
-    "alt": "#ef3b24",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-    "score": 113
-   },
-   "note": 6.1,
-   "stars": 1,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/sac-vs-okc-0022600378?watch",
+   "replay": "https://www.nba.com/game/por-vs-ind-0022600381?watch",
    "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
-     "title": "Aday Mara gets up for alley-oop vs. Sacramento Kings",
-     "url": "https://www.espn.com/video/clip/_/id/50804612/aday-mara-gets-alley-oop-vs-sacramento-kings",
-     "dur": 16
-    },
-    {
-     "title": "Ajay Mitchell gets the basket plus the foul",
-     "url": "https://www.espn.com/video/clip/_/id/50804785/ajay-mitchell-gets-basket-plus-foul",
-     "dur": 20
-    },
-    {
-     "title": "Shai Gilgeous-Alexander fights off defender for and-1",
-     "url": "https://www.espn.com/video/clip/_/id/50804828/shai-gilgeous-alexander-fights-defender-1",
-     "dur": 25
-    },
-    {
-     "title": "Aday Mara elevates for alley-oop jam",
-     "url": "https://www.espn.com/video/clip/_/id/50805067/aday-mara-elevates-alley-oop-jam",
-     "dur": 13
-    }
-   ],
-   "perfs": []
-  },
-  {
-   "id": "401910128",
-   "away": {
-    "abbr": "MIL",
-    "name": "Bucks",
-    "full": "Milwaukee Bucks",
-    "city": "Milwaukee",
-    "color": "#00471b",
-    "alt": "#eee1c6",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-    "score": 111
-   },
-   "home": {
-    "abbr": "HOU",
-    "name": "Rockets",
-    "full": "Houston Rockets",
-    "city": "Houston",
-    "color": "#ce0e2d",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-    "score": 122
-   },
-   "note": 1.3,
-   "stars": 1,
-   "tags": [],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/mil-vs-hou-0022600379?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Amen Thompson slams it home with authority",
-     "url": "https://www.espn.com/video/clip/_/id/50804658/amen-thompson-slams-home-authority",
+     "title": "Robert Williams III takes flight for alley-oop slam",
+     "url": "https://www.espn.com/video/clip/_/id/50813410/robert-williams-iii-takes-flight-alley-oop-slam",
      "dur": 19
     },
     {
-     "title": "Kevin Durant elevates for alley-oop slam",
-     "url": "https://www.espn.com/video/clip/_/id/50804669/kevin-durant-elevates-alley-oop-slam",
-     "dur": 16
+     "title": "Ja Morant throws down big slam vs. Indiana Pacers",
+     "url": "https://www.espn.com/video/clip/_/id/50814205/ja-morant-throws-big-slam-vs-indiana-pacers",
+     "dur": 28
     },
     {
-     "title": "Jabari Smith Jr. elevates for the big-time swat",
-     "url": "https://www.espn.com/video/clip/_/id/50804703/jabari-smith-jr-elevates-big-swat",
-     "dur": 35
-    },
-    {
-     "title": "Jabari Smith Jr. elevates for jam.",
-     "url": "https://www.espn.com/video/clip/_/id/50804757/jabari-smith-jr-elevates-jam",
+     "title": "Robert Williams III connects on alley-oop jam",
+     "url": "https://www.espn.com/video/clip/_/id/50814223/robert-williams-iii-connects-alley-oop-jam",
      "dur": 22
     }
    ],
    "perfs": []
   }
  ],
- "moves": [],
+ "moves": [
+  {
+   "date": "2026-12-17",
+   "team": "DEN",
+   "text": "Acquired G Kriss Dunn and Fs Rui Hachimura and Derrick Jones Jr. from the L.A. Clippers in exchange for Fs Aaron Gordon and Zeke Nnaji and draft consideration.",
+   "heavy": true
+  }
+ ],
  "shams": [
+  {
+   "text": "Reporting for NBA Today on Toronto Raptors star Kawhi Leonard sidelined for at least 8 to 10 weeks after surgery Thursday:",
+   "date": "2026-12-17T20:06",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4vc2qtnpd22"
+  },
+  {
+   "text": "Leonard had ramped up through his rehab from persistent knee swelling all the way to five-on-five scrimmages in hopes of a return soon, but dealt with increased discomfort and swelling that led to the decision for surgery.",
+   "date": "2026-12-17T19:19",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4v7eqamij2y"
+  },
+  {
+   "text": "Toronto's Kawhi Leonard underwent an arthroscopic procedure on his left knee and is expected to be re-evaluated in two months, sources tell ESPN. Leonard has been out since Oct. 23 after playing two games to start the season.",
+   "date": "2026-12-17T19:18",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4v73ec5vr2u"
+  },
   {
    "text": "Reporting for ESPN NBA Countdown halftime on the Denver Nuggets reshuffling the roster around Nikola Jokic -- trading Aaron Gordon to the LA Clippers:",
    "date": "2026-12-17T04:07",
@@ -800,110 +212,107 @@
    "text": "BREAKING: The Denver Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick via Cleveland and one second-round pick to the Los Angeles Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn, sources tell ESPN.",
    "date": "2026-12-17T03:16",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4tjltzde52x"
-  },
-  {
-   "text": "Joining ESPN NBA Countdown for the latest on Anthony Davis and the Wizards:",
-   "date": "2026-12-17T00:08",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4t6vgkkly2g"
-  },
-  {
-   "text": "Just in on NBA Today -- the NBA is set to award new Las Vegas and Seattle expansion teams for valuation totals of $18.5 billion:",
-   "date": "2026-12-16T21:42",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4swubkubz2a"
-  },
-  {
-   "text": "Joining NBA Today to discuss the Denver Nuggets trade deadline outlook -- with one untouchable, Nikola Jokic:",
-   "date": "2026-12-15T20:45",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n4qdbkl7rx2h"
   }
  ],
  "espn": [
   {
-   "title": "'Foundational part of the team's success': Celtics re-sign Brad Stevens",
-   "text": "The Celtics have re-signed president of basketball operations Brad Stevens to a multiyear extension, continuing his ties to the franchise for a 15th season and beyond.",
-   "date": "2026-12-17T15:33",
-   "url": "https://www.espn.com/nba/story/_/id/50809331/celtics-re-sign-brad-stevens-multiyear-extension",
+   "title": "Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
+   "text": "— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 on Thursday night.",
+   "date": "2026-12-18T04:53",
+   "url": "http://www.espn.com/nba/recap?gameId=401910132",
    "shams": false
   },
   {
-   "title": "Fantasy basketball: How to find streamers worthy of a permanent roster spots",
-   "text": "Jim McCormick looks at players who are worthy of shedding the \"streamer\" label in fantasy basketball.",
-   "date": "2026-12-17T13:58",
-   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50802613/fantasy-basketball-streamers-worth-keeping",
+   "title": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+   "text": "Atlanta Hawks vs. Denver Nuggets: Game Highlights",
+   "date": "2026-12-18T04:39",
+   "url": "https://www.espn.com/video/clip/_/id/50815512/game-highlights",
    "shams": false
   },
   {
-   "title": "The Jeff Teague experience: From NBA All-Star to podcast star to coach",
-   "text": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
-   "date": "2026-12-17T14:33",
-   "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
+   "title": "Kelly Oubre Jr. scores 33 as Haliburton leaves early and Pacers rout short-handed Warriors 129-106",
+   "text": "— Kelly Oubre Jr. scored a season-high 33 points and was 8 for 12 on 3-pointers, Tyrese Haliburton added 13 points and six assists before...",
+   "date": "2026-12-18T04:31",
+   "url": "http://www.espn.com/nba/recap?gameId=401910120",
    "shams": false
   },
   {
-   "title": "2027 NBA draft rankings: Updated list of top 100 prospects, led by Tyran Stokes",
-   "text": "Jeremy Woo ranks the top 100 prospects in the 2027 draft class. Which players moved up or got bumped down?",
-   "date": "2026-12-17T10:32",
-   "url": "https://www.espn.com/nba/story/_/id/50379717/2027-nba-draft-rankings-top-100-prospects",
+   "title": "Trail Blazers beat the Pacers 108-100 to end a 4-game losing streak",
+   "text": "— Ja Morant had 21 points and 13 assists, Deni Avdija added 22 points and 10 rebounds and the Portland Trail Blazers beat the Indiana Pacers 108-100 on Thursday night to end a four-game losing streak.",
+   "date": "2026-12-18T02:55",
+   "url": "http://www.espn.com/nba/recap?gameId=401910130",
    "shams": false
   },
   {
-   "title": "How Kawhi Leonard and the NBA iced out Steve Ballmer and the Clippers",
-   "text": "The secretly negotiated agreement not only blindsided the Clippers but eliminated Steve Ballmer's best line of defense, effectively ending the NBA's yearlong investigation once and for all.",
-   "date": "2026-12-17T11:33",
-   "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
+   "title": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+   "text": "Portland Trail Blazers vs. Indiana Pacers: Game Highlights",
+   "date": "2026-12-18T02:45",
+   "url": "https://www.espn.com/video/clip/_/id/50814666/game-highlights",
    "shams": false
   },
   {
-   "title": "Portland takes on Indiana on 4-game losing streak",
-   "text": "Portland Trail Blazers (15-11, eighth in the Western Conference) vs. Indiana Pacers (11-15, ninth in the Eastern Conference)",
-   "date": "2026-12-17T10:05",
-   "url": "http://www.espn.com/nba/preview?gameId=401910130",
+   "title": "Maxey scores 31, Embiid 30 as 76ers top Mavs 111-108, spoil Cooper Flagg's 1st career triple-double",
+   "text": "— Tyrese Maxey scored 31 points, Joel Embiid had 30 and the Philadelphia 76ers spoiled Cooper Flagg's first career triple-double with a 111-108 win over the Dallas Mavericks on Thursday night that snapped a four-game losing streak.",
+   "date": "2026-12-18T02:41",
+   "url": "http://www.espn.com/nba/recap?gameId=401910131",
    "shams": false
   },
   {
-   "title": "Phoenix visits Milwaukee following Booker's 40-point showing",
-   "text": "Phoenix Suns (12-14, 11th in the Western Conference) vs. Milwaukee Bucks (5-23, 15th in the Eastern Conference)",
-   "date": "2026-12-17T10:04",
-   "url": "http://www.espn.com/nba/preview?gameId=401910141",
+   "title": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+   "text": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
+   "date": "2026-12-18T02:48",
+   "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
    "shams": false
   },
   {
-   "title": "Wizards take on the Knicks on 3-game losing streak",
-   "text": "New York Knicks (15-12, sixth in the Eastern Conference) vs. Washington Wizards (9-18, 13th in the Eastern Conference)",
-   "date": "2026-12-17T09:54",
-   "url": "http://www.espn.com/nba/preview?gameId=401910135",
+   "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
+   "text": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
+   "date": "2026-12-18T02:24",
+   "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
    "shams": false
   },
   {
-   "title": "Utah takes on Boston, seeks to end 3-game slide",
-   "text": "Utah Jazz (7-21, 13th in the Western Conference) vs. Boston Celtics (19-8, first in the Eastern Conference)",
-   "date": "2026-12-17T09:54",
-   "url": "http://www.espn.com/nba/preview?gameId=401910136",
+   "title": "NBA to hold preseason games in Doha amid Europe league ambitions",
+   "text": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league.",
+   "date": "2026-12-18T02:08",
+   "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
    "shams": false
   },
   {
-   "title": "Oklahoma City faces Charlotte on 3-game win streak",
-   "text": "Oklahoma City Thunder (14-12, ninth in the Western Conference) vs. Charlotte Hornets (8-17, 14th in the Eastern Conference)",
-   "date": "2026-12-17T09:54",
-   "url": "http://www.espn.com/nba/preview?gameId=401910133",
+   "title": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+   "text": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
+   "date": "2026-12-17T22:40",
+   "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
    "shams": false
   },
   {
-   "title": "Sacramento faces New Orleans on 5-game road slide",
-   "text": "Sacramento Kings (3-22, 15th in the Western Conference) vs. New Orleans Pelicans (8-20, 12th in the Western Conference)",
-   "date": "2026-12-17T09:53",
-   "url": "http://www.espn.com/nba/preview?gameId=401910143",
+   "title": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
+   "text": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
+   "date": "2026-12-17T22:38",
+   "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
    "shams": false
   },
   {
-   "title": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
-   "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
-   "date": "2026-12-17T09:53",
-   "url": "http://www.espn.com/nba/preview?gameId=401910142",
-   "shams": false
+   "title": "Sources: NBA proposes part of expansion draft structure",
+   "text": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
+   "date": "2026-12-18T03:53",
+   "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
+   "shams": true
   }
  ],
  "trashtalk": [
+  {
+   "title": "Programme NBA : nuit tranquille à venir, parfois ça fait pas de mal",
+   "url": "https://trashtalk.co/2026/12/17/programme-nba-nuit-tranquille-a-venir-parfois-ca-fait-pas-de-mal/",
+   "text": "Les plus téméraires vont s’y coller, les autres préféreront dormir un peu.Cet article \"Programme NBA : nuit tranquille à venir, parfois ça fait pas de mal\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 18:31:58 GMT"
+  },
+  {
+   "title": "Transfert NBA : le trade Nuggets – Clippers, on réagit à chaud ! Apéro TrashTalk",
+   "url": "https://trashtalk.co/2026/12/17/transfert-nba-le-trade-nuggets-clippers-on-reagit-a-chaud-apero-trashtalk/",
+   "text": "Et on démarre une autre histoire !Cet article \"Transfert NBA : le trade Nuggets – Clippers, on réagit à chaud ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 17 Dec 2026 18:27:04 GMT"
+  },
   {
    "title": "Victor Wembanyama : « J’aime bien Toronto, c’est un public différent »",
    "url": "https://trashtalk.co/2026/12/17/victor-wembanyama-jaime-bien-toronto-cest-un-public-different/",
@@ -927,122 +336,414 @@
    "url": "https://trashtalk.co/2026/12/17/cooper-flagg-encore-monstrueux-cette-nuit-20-ans-dans-quatre-jours/",
    "text": "Même pas vingt piges et des stats de DARON.Cet article \"Cooper Flagg encore monstrueux cette nuit : 20 ans dans quatre jours…\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 17 Dec 2026 10:54:47 GMT"
-  },
-  {
-   "title": "Nouvelles franchises NBA à Las Vegas et Seattle : les futurs propriétaires sont connus !",
-   "url": "https://trashtalk.co/2026/12/17/nouvelles-franchises-nba-a-las-vegas-et-seattle-les-futurs-proprietaires-sont-connus/",
-   "text": "L’expansion de la NBA se précise : les nouvelles franchises de Las Vegas et Seattle connaissent désormais leurs futurs propriétaires.Cet article \"Nouvelles franchises NBA à Las Vegas et Seattle : les futurs propriétaires",
-   "date": "Thu, 17 Dec 2026 10:48:26 GMT"
-  },
-  {
-   "title": "Aaron Gordon : la merveilleuse histoire de Mr Nugget",
-   "url": "https://trashtalk.co/2026/12/17/aaron-gordon-la-merveilleuse-histoire-de-mr-nugget/",
-   "text": "À Denver, le diamant brut est devenu pépite d’orCet article \"Aaron Gordon : la merveilleuse histoire de Mr Nugget\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 10:35:46 GMT"
   }
  ],
  "tonight": [
   {
-   "date": "2026-12-18T00:00Z",
+   "date": "2026-12-19T00:00Z",
    "away": {
-    "abbr": "POR",
-    "name": "Trail Blazers",
-    "full": "Portland Trail Blazers",
-    "city": "Portland",
-    "color": "#e03a3e",
+    "abbr": "OKC",
+    "name": "Thunder",
+    "full": "Oklahoma City Thunder",
+    "city": "Oklahoma City",
+    "color": "#007ac1",
+    "alt": "#ef3b24",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "score": 0,
+    "record": "14-12"
+   },
+   "home": {
+    "abbr": "CHA",
+    "name": "Hornets",
+    "full": "Charlotte Hornets",
+    "city": "Charlotte",
+    "color": "#008ca8",
+    "alt": "#1d1060",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+    "score": 0,
+    "record": "8-17"
+   },
+   "tv": [
+    "KSBI"
+   ],
+   "spread": "OKC -4.5",
+   "score": 3.82,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T00:00Z",
+   "away": {
+    "abbr": "NY",
+    "name": "Knicks",
+    "full": "New York Knicks",
+    "city": "New York",
+    "color": "#1d428a",
+    "alt": "#f58426",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "score": 0,
+    "record": "15-12"
+   },
+   "home": {
+    "abbr": "WSH",
+    "name": "Wizards",
+    "full": "Washington Wizards",
+    "city": "Washington",
+    "color": "#e31837",
+    "alt": "#002b5c",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "score": 0,
+    "record": "9-18"
+   },
+   "tv": [
+    "MNMT"
+   ],
+   "spread": "NY -6.5",
+   "score": 3.48,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T00:00Z",
+   "away": {
+    "abbr": "GS",
+    "name": "Warriors",
+    "full": "Golden State Warriors",
+    "city": "Golden State",
+    "color": "#fdb927",
+    "alt": "#1d428a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "score": 0,
+    "record": "14-12"
+   },
+   "home": {
+    "abbr": "TOR",
+    "name": "Raptors",
+    "full": "Toronto Raptors",
+    "city": "Toronto",
+    "color": "#d91244",
     "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "score": 0,
+    "record": "10-16"
+   },
+   "tv": [
+    "Prime Video"
+   ],
+   "spread": "TOR -1.5",
+   "score": 5.55,
+   "tags": [
+    "Serré",
+    "Diffusé aux US"
+   ],
+   "level": 2
+  },
+  {
+   "date": "2026-12-19T00:30Z",
+   "away": {
+    "abbr": "UTAH",
+    "name": "Jazz",
+    "full": "Utah Jazz",
+    "city": "Utah",
+    "color": "#4e008e",
+    "alt": "#79a3dc",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "score": 0,
+    "record": "7-21"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Celtics",
+    "full": "Boston Celtics",
+    "city": "Boston",
+    "color": "#008348",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "score": 0,
+    "record": "19-8"
+   },
+   "tv": [
+    "KJZZ-TV"
+   ],
+   "spread": "BOS -13.5",
+   "score": 2.21,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T00:30Z",
+   "away": {
+    "abbr": "ORL",
+    "name": "Magic",
+    "full": "Orlando Magic",
+    "city": "Orlando",
+    "color": "#0150b5",
+    "alt": "#9ca0a3",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
+    "score": 0,
+    "record": "13-12"
+   },
+   "home": {
+    "abbr": "BKN",
+    "name": "Nets",
+    "full": "Brooklyn Nets",
+    "city": "Brooklyn",
+    "color": "#000000",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+    "score": 0,
+    "record": "9-17"
+   },
+   "tv": [
+    "DAZN (YES)"
+   ],
+   "spread": "ORL -2.5",
+   "score": 4.23,
+   "tags": [
+    "Serré"
+   ],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T00:30Z",
+   "away": {
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "full": "Cleveland Cavaliers",
+    "city": "Cleveland",
+    "color": "#860038",
+    "alt": "#bc945c",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "score": 0,
+    "record": "11-16"
+   },
+   "home": {
+    "abbr": "DET",
+    "name": "Pistons",
+    "full": "Detroit Pistons",
+    "city": "Detroit",
+    "color": "#1d428a",
+    "alt": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
     "score": 0,
     "record": "15-11"
    },
-   "home": {
-    "abbr": "IND",
-    "name": "Pacers",
-    "full": "Indiana Pacers",
-    "city": "Indiana",
-    "color": "#0c2340",
-    "alt": "#ffd520",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-    "score": 0,
-    "record": "11-15"
-   },
-   "tv": [
-    "BlazerVision"
-   ],
-   "spread": "POR -2.5",
-   "score": 4.5,
+   "tv": [],
+   "spread": "DET -1.5",
+   "score": 4.67,
    "tags": [
     "Serré"
    ],
    "level": 2
   },
   {
-   "date": "2026-12-18T00:00Z",
+   "date": "2026-12-19T01:00Z",
    "away": {
-    "abbr": "DAL",
-    "name": "Mavericks",
-    "full": "Dallas Mavericks",
-    "city": "Dallas",
-    "color": "#0064b1",
-    "alt": "#bbc4ca",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "full": "LA Clippers",
+    "city": "LA",
+    "color": "#12173f",
+    "alt": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
     "score": 0,
-    "record": "15-10"
+    "record": "5-20"
    },
    "home": {
-    "abbr": "PHI",
-    "name": "76ers",
-    "full": "Philadelphia 76ers",
-    "city": "Philadelphia",
-    "color": "#1d428a",
-    "alt": "#e01234",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "abbr": "MIA",
+    "name": "Heat",
+    "full": "Miami Heat",
+    "city": "Miami",
+    "color": "#98002e",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
     "score": 0,
-    "record": "18-9"
+    "record": "17-9"
    },
    "tv": [
-    "NBA TV"
+    "ClipperVision"
    ],
-   "spread": "PHI -7.5",
-   "score": 5.03,
+   "spread": "MIA -10.5",
+   "score": 2.61,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "away": {
+    "abbr": "HOU",
+    "name": "Rockets",
+    "full": "Houston Rockets",
+    "city": "Houston",
+    "color": "#ce0e2d",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "score": 0,
+    "record": "20-7"
+   },
+   "home": {
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "full": "Memphis Grizzlies",
+    "city": "Memphis",
+    "color": "#5d76a9",
+    "alt": "#12173f",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "score": 0,
+    "record": "19-9"
+   },
+   "tv": [
+    "DAZN MEM"
+   ],
+   "spread": "HOU -4.5",
+   "score": 4.94,
    "tags": [
-    "Choc",
-    "Diffusé aux US"
+    "Choc"
    ],
    "level": 2
   },
   {
-   "date": "2026-12-18T02:00Z",
+   "date": "2026-12-19T01:00Z",
    "away": {
-    "abbr": "ATL",
-    "name": "Hawks",
-    "full": "Atlanta Hawks",
-    "city": "Atlanta",
-    "color": "#c8102e",
-    "alt": "#fdb927",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
+    "abbr": "PHX",
+    "name": "Suns",
+    "full": "Phoenix Suns",
+    "city": "Phoenix",
+    "color": "#29127a",
+    "alt": "#e56020",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
     "score": 0,
-    "record": "15-10"
+    "record": "12-14"
    },
    "home": {
-    "abbr": "DEN",
-    "name": "Nuggets",
-    "full": "Denver Nuggets",
-    "city": "Denver",
-    "color": "#0e2240",
-    "alt": "#fec524",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "abbr": "MIL",
+    "name": "Bucks",
+    "full": "Milwaukee Bucks",
+    "city": "Milwaukee",
+    "color": "#00471b",
+    "alt": "#eee1c6",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
     "score": 0,
-    "record": "14-10"
+    "record": "5-23"
    },
-   "tv": [],
-   "spread": "DEN -4.5",
-   "score": 4.47,
+   "tv": [
+    "Suns Live"
+   ],
+   "spread": "PHX -7.5",
+   "score": 2.78,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "away": {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "full": "Los Angeles Lakers",
+    "city": "Los Angeles",
+    "color": "#552583",
+    "alt": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "score": 0,
+    "record": "20-6"
+   },
+   "home": {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "full": "Minnesota Timberwolves",
+    "city": "Minnesota",
+    "color": "#266092",
+    "alt": "#79bc43",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "score": 0,
+    "record": "20-8"
+   },
+   "tv": [
+    "Spectrum Sports Net"
+   ],
+   "spread": "MIN -2.5",
+   "score": 7.47,
+   "tags": [
+    "Choc",
+    "Serré",
+    "Mon équipe"
+   ],
+   "level": 3
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "away": {
+    "abbr": "SAC",
+    "name": "Kings",
+    "full": "Sacramento Kings",
+    "city": "Sacramento",
+    "color": "#5a2d81",
+    "alt": "#6a7a82",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "score": 0,
+    "record": "3-22"
+   },
+   "home": {
+    "abbr": "NO",
+    "name": "Pelicans",
+    "full": "New Orleans Pelicans",
+    "city": "New Orleans",
+    "color": "#0a2240",
+    "alt": "#b4975a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+    "score": 0,
+    "record": "8-20"
+   },
+   "tv": [
+    "GCSEN"
+   ],
+   "spread": "NO -8.5",
+   "score": 2.11,
+   "tags": [],
+   "level": 1
+  },
+  {
+   "date": "2026-12-19T01:00Z",
+   "away": {
+    "abbr": "CHI",
+    "name": "Bulls",
+    "full": "Chicago Bulls",
+    "city": "Chicago",
+    "color": "#ce1141",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "score": 0,
+    "record": "11-15"
+   },
+   "home": {
+    "abbr": "SA",
+    "name": "Spurs",
+    "full": "San Antonio Spurs",
+    "city": "San Antonio",
+    "color": "#000000",
+    "alt": "#c4ced4",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "score": 0,
+    "record": "23-5"
+   },
+   "tv": [
+    "DAZN SAS"
+   ],
+   "spread": "SA -13.5",
+   "score": 2.79,
    "tags": [],
    "level": 1
   }
  ],
  "injuries": [
+  {
+   "player": "Kawhi Leonard",
+   "team": "Toronto Raptors",
+   "status": "Out",
+   "text": "Leonard (knee) will be sidelined until at least the All-Star break after undergoing arthroscopic surgery to address swelling, NBA reporter Marc Stein reports.",
+   "date": "2026-12-17T19:26",
+   "ret": "2027-02-26"
+  },
   {
    "player": "Caleb Wilson",
    "team": "Chicago Bulls",
@@ -1074,30 +775,6 @@
    "text": "Lillard (calf) is under review by the NBA's fitness-to-play panel over the possibility of a new blood clot in the same calf he dealt with in 2025 and is awaiting clearance, per Shams Charania of ESPN.",
    "date": "2026-12-15T20:08",
    "ret": "2027-01-02"
-  },
-  {
-   "player": "Jayden Quaintance",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "text": "Quaintance (knee) has been ruled out for Tuesday's game against the Cavaliers, Matt Guzman of SI.com reports.",
-   "date": "2026-12-14T22:27",
-   "ret": "2027-01-01"
-  },
-  {
-   "player": "Nae'Qwan Tomlin",
-   "team": "Cleveland Cavaliers",
-   "status": "Out",
-   "text": "Tomlin (back) has been ruled out for Tuesday's game against the Spurs.",
-   "date": "2026-12-14T22:05",
-   "ret": "2027-01-06"
-  },
-  {
-   "player": "De'Aaron Fox",
-   "team": "San Antonio Spurs",
-   "status": "Out",
-   "text": "Fox is expected to miss several weeks due to a right hamstring strain, Shams Charania of ESPN reports.",
-   "date": "2026-12-14T17:28",
-   "ret": "2027-01-06"
   }
  ],
  "fav": {
@@ -1194,7 +871,7 @@
    {
     "title": "Which NBA father-son duos have the most points?",
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-    "date": "2026-12-17T03:35",
+    "date": "2026-12-18T03:05",
     "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
    },
    {
@@ -1212,55 +889,55 @@
   ],
   "injuries": [
    {
-    "player": "Bronny James",
+    "player": "Luka Doncic",
     "team": "Los Angeles Lakers",
     "status": "Day-To-Day",
-    "text": "James (illness) is out for Wednesday's game in Minnesota.",
-    "date": "2026-12-17T15:00",
+    "text": "Doncic (right calf contusion) is questionable for Friday's game against Minnesota, per Thuc Nhi Nguyen of the Los Angeles Times.",
+    "date": "2026-12-17T23:10",
     "ret": "2026-12-18"
    },
    {
-    "player": "Cameron Carr",
+    "player": "Bronny James",
     "team": "Los Angeles Lakers",
-    "status": "Day-To-Day",
-    "text": "Carr (illness) won't play in Wednesday's game against the Timberwolves.",
-    "date": "2026-12-17T15:00",
-    "ret": "2026-12-18"
+    "status": "Out",
+    "text": "James (illness) is listed as out for Friday's game in Minnesota.",
+    "date": "2026-12-17T23:06",
+    "ret": "2026-12-19"
    }
   ]
  },
  "analysts": [
   {
+   "title": "Why Teams Double Jokic",
+   "url": "https://www.youtube.com/shorts/bIeLC94CLco",
+   "date": "2026-12-18T04:27",
+   "text": "The last four years, the Nuggets were a +10 net with just Jokic out there, no Jamal Murray. This year, they're a -16.5. #Shorts #NBA #Nuggets #DenverNuggets #NikolaJokic #KOCShow",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Cedric Coward: Kawhi Flashes?",
+   "url": "https://www.youtube.com/shorts/ElOOJwxMbYM",
+   "date": "2026-12-17T21:26",
+   "text": "Cedric Coward has superstar potential. It’s right there in front of us. What a stud. As Bobby Marks said: Coward is only going to get better.\n\n#NBA #Grizzlies #CedricCoward #Shorts",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
    "title": "Clippers/Nuggets Trade Reaction",
    "url": "https://www.youtube.com/shorts/z8BnL1lryvU",
    "date": "2026-12-17T05:11",
    "text": "WOW! I think this is a necessary risk for the Nuggets. It hurts, but Aaron Gordon has stunk for a full year. Dunn can do the Bruce Brown type of thing, DJJ brings so much versatility, and Rui can shine in a Gordon-esque role. Gotta do it. N",
-   "name": "Kevin O'Connor",
-   "show": "The Kevin O'Connor Show",
-   "fmt": "video",
-   "themes": [
-    "Jeunes",
-    "Transferts"
-   ]
-  },
-  {
-   "title": "Why the Nuggets Had to Trade Aaron Gordon to the Clippers",
-   "url": "https://www.youtube.com/watch?v=BYxBOpYkwVU",
-   "date": "2026-12-17T03:59",
-   "text": "WOW! I think this is a necessary risk for the Nuggets. It hurts, but Aaron Gordon has stunk for a full year. Dunn can do the Bruce Brown type of thing, DJJ brings so much versatility, and Rui can shine in a Gordon-esque role. Gotta do it.\n\n",
-   "name": "Kevin O'Connor",
-   "show": "The Kevin O'Connor Show",
-   "fmt": "video",
-   "themes": [
-    "Jeunes",
-    "Transferts"
-   ]
-  },
-  {
-   "title": "How Miami Figured It Out",
-   "url": "https://www.youtube.com/shorts/wheQ2U6Alp8",
-   "date": "2026-12-15T22:38",
-   "text": "I said it was only a matter of time until the Miami Heat had the best or second best record in the East. They're 17-8 and second in the East now.\n\n#Shorts #NBA #Heat #MiamiHeat",
    "name": "Kevin O'Connor",
    "show": "The Kevin O'Connor Show",
    "fmt": "video",
