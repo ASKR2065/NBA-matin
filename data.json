@@ -1,6 +1,6 @@
 {
  "night": "2026-12-17",
- "built": "2026-12-18T05:46Z",
+ "built": "2026-12-18T10:27Z",
  "games": [
   {
    "id": "401910131",
@@ -216,6 +216,13 @@
  ],
  "espn": [
   {
+   "title": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+   "text": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
+   "date": "2026-12-18T06:17",
+   "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
+   "shams": false
+  },
+  {
    "title": "Alexander-Walker scores 32, Hawks rally to beat Nuggets 122-115",
    "text": "— Nickeil Alexander-Walker scored 32 points, rookie Kingston Flemings had 19 points, and the Atlanta Hawks rallied from a 19-point deficit to beat the short-handed Denver Nuggets 122-115 on Thursday night.",
    "date": "2026-12-18T04:53",
@@ -260,7 +267,7 @@
   {
    "title": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
    "text": "Dallas Mavericks vs. Philadelphia 76ers: Game Highlights",
-   "date": "2026-12-18T02:48",
+   "date": "2026-12-18T06:11",
    "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
    "shams": false
   },
@@ -291,16 +298,21 @@
    "date": "2026-12-17T22:38",
    "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
    "shams": false
-  },
-  {
-   "title": "Sources: NBA proposes part of expansion draft structure",
-   "text": "Under a new proposal, NBA teams would be able to offer three second-round draft picks to protect their entire roster from an expansion draft, sources told ESPN.",
-   "date": "2026-12-18T03:53",
-   "url": "https://www.espn.com/nba/story/_/id/50812002/sources-nba-proposes-part-expansion-draft-structure",
-   "shams": true
   }
  ],
  "trashtalk": [
+  {
+   "title": "Kawhi Leonard absent au moins deux mois supplémentaires !",
+   "url": "https://trashtalk.co/2026/12/18/kawhi-leonard-absent-au-moins-deux-mois-supplementaires/",
+   "text": "Quel enfer…Cet article \"Kawhi Leonard absent au moins deux mois supplémentaires !\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 18 Dec 2026 11:08:44 GMT"
+  },
+  {
+   "title": "Résumé NBA de la nuit : les Sixers se relancent, face aux Mavericks",
+   "url": "https://trashtalk.co/2026/12/18/resume-nba-de-la-nuit-les-sixers-se-relancent-face-aux-mavericks/",
+   "text": "Enfin, une victoire !Cet article \"Résumé NBA de la nuit : les Sixers se relancent, face aux Mavericks\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 18 Dec 2026 09:59:48 GMT"
+  },
   {
    "title": "Programme NBA : nuit tranquille à venir, parfois ça fait pas de mal",
    "url": "https://trashtalk.co/2026/12/17/programme-nba-nuit-tranquille-a-venir-parfois-ca-fait-pas-de-mal/",
@@ -324,18 +336,6 @@
    "url": "https://trashtalk.co/2026/12/17/un-potentiel-a-la-kawhi-leonard-cedric-coward-marque-les-esprits-en-nba/",
    "text": "Après avoir planté 44 points contre les Warriors, Cedric Coward en a ajouté 27 hier contre Miami, dont 17 rien que dans le quatrième quart.Cet article \"« Un potentiel à la Kawhi Leonard » : Cedric Coward marque les espri",
    "date": "Thu, 17 Dec 2026 12:21:44 GMT"
-  },
-  {
-   "title": "Joan Beringer, Noa Essengue, Kyrie Irving : le point sur les blessures en NBA",
-   "url": "https://trashtalk.co/2026/12/17/joan-beringer-noa-essengue-kyrie-irving-le-point-sur-les-blessures-en-nba/",
-   "text": "Deux Français à l’infirmerie…Cet article \"Joan Beringer, Noa Essengue, Kyrie Irving : le point sur les blessures en NBA\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 11:29:00 GMT"
-  },
-  {
-   "title": "Cooper Flagg encore monstrueux cette nuit : 20 ans dans quatre jours…",
-   "url": "https://trashtalk.co/2026/12/17/cooper-flagg-encore-monstrueux-cette-nuit-20-ans-dans-quatre-jours/",
-   "text": "Même pas vingt piges et des stats de DARON.Cet article \"Cooper Flagg encore monstrueux cette nuit : 20 ans dans quatre jours…\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 17 Dec 2026 10:54:47 GMT"
   }
  ],
  "tonight": [
@@ -398,8 +398,8 @@
    "tv": [
     "MNMT"
    ],
-   "spread": "NY -6.5",
-   "score": 3.48,
+   "spread": "NY -7.5",
+   "score": 3.28,
    "tags": [],
    "level": 1
   },
@@ -465,8 +465,8 @@
    "tv": [
     "KJZZ-TV"
    ],
-   "spread": "BOS -13.5",
-   "score": 2.21,
+   "spread": "BOS -12.5",
+   "score": 2.41,
    "tags": [],
    "level": 1
   },
@@ -497,8 +497,8 @@
    "tv": [
     "DAZN (YES)"
    ],
-   "spread": "ORL -2.5",
-   "score": 4.23,
+   "spread": "ORL -3.5",
+   "score": 4.03,
    "tags": [
     "Serré"
    ],
@@ -629,8 +629,8 @@
    "tv": [
     "Suns Live"
    ],
-   "spread": "PHX -7.5",
-   "score": 2.78,
+   "spread": "PHX -6.5",
+   "score": 2.98,
    "tags": [],
    "level": 1
   },
@@ -729,8 +729,8 @@
    "tv": [
     "DAZN SAS"
    ],
-   "spread": "SA -13.5",
-   "score": 2.79,
+   "spread": "SA -12.5",
+   "score": 2.99,
    "tags": [],
    "level": 1
   }
