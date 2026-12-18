@@ -1,6 +1,6 @@
 {
  "night": "2026-12-17",
- "built": "2026-12-18T11:34Z",
+ "built": "2026-12-18T13:47Z",
  "games": [
   {
    "id": "401910131",
@@ -33,7 +33,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/dal-vs-phi-0022600382?watch",
    "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
+   "highlights": null,
    "clips": [
     {
      "title": "VJ Edgecombe skies for big slam dunk",
@@ -65,7 +65,7 @@
      "line": "19 pts · 13 reb · 13 ast",
      "pts": 19,
      "weight": 34,
-     "clip": null,
+     "clip": "https://www.espn.com/video/clip/_/id/50813975/cooper-flagg-gets-alley-oop-jam-lebron-responds-immediately-1",
      "yt": "https://www.youtube.com/results?search_query=Cooper+Flagg+highlights+Mavericks+vs+76ers"
     }
    ]
@@ -216,6 +216,27 @@
  ],
  "espn": [
   {
+   "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+   "text": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+   "date": "2026-12-18T12:42",
+   "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+   "shams": false
+  },
+  {
+   "title": "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
+   "text": "Brian Windhorst and Tim MacMahon canvass the league on Aaron Gordon trade aftermath and Cleveland's options before the deadline.",
+   "date": "2026-12-18T12:51",
+   "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
+   "shams": false
+  },
+  {
+   "title": "Why Luka Doncic's dominance is historic -- but dangerous",
+   "text": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
+   "date": "2026-12-18T11:56",
+   "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage",
+   "shams": false
+  },
+  {
    "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
    "text": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
    "date": "2026-12-18T11:00",
@@ -277,30 +298,15 @@
    "date": "2026-12-18T06:11",
    "url": "https://www.espn.com/video/clip/_/id/50814632/game-highlights",
    "shams": false
-  },
-  {
-   "title": "Nuggets' David Adelman feels sting of trading away 'friend' Aaron Gordon",
-   "text": "Nuggets coach David Adelman was still a little shaken a day after Aaron Gordon, who helped Denver win its first and only NBA title, was traded to the LA Clippers on Wednesday night.",
-   "date": "2026-12-18T02:24",
-   "url": "https://www.espn.com/nba/story/_/id/50814303/nuggets-david-adelman-feels-sting-trading-away-aaron-gordon",
-   "shams": false
-  },
-  {
-   "title": "NBA to hold preseason games in Doha amid Europe league ambitions",
-   "text": "The NBA has announced plans to hold an annual preseason game in Doha as part of a collaboration with Qatar Sports Investments that could have a wider impact on a proposed European league.",
-   "date": "2026-12-18T02:08",
-   "url": "https://www.espn.com/nba/story/_/id/50813789/nba-hold-preseason-games-doha-amid-europe-league-ambitions",
-   "shams": false
-  },
-  {
-   "title": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-   "text": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
-   "date": "2026-12-17T22:40",
-   "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Le MVP de la saison NBA 2027 + le 6ème homme de l’année : on vote ! Apéro TrashTalk",
+   "url": "https://trashtalk.co/2026/12/18/le-mvp-de-la-saison-nba-2027-le-6eme-homme-de-lannee-on-vote-apero-trashtalk/",
+   "text": "FAUT QU’ON EN PARLE ! Cet article \"Le MVP de la saison NBA 2027 + le 6ème homme de l’année : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 18 Dec 2026 14:28:21 GMT"
+  },
   {
    "title": "Kawhi Leonard absent au moins deux mois supplémentaires !",
    "url": "https://trashtalk.co/2026/12/18/kawhi-leonard-absent-au-moins-deux-mois-supplementaires/",
@@ -330,12 +336,6 @@
    "url": "https://trashtalk.co/2026/12/17/victor-wembanyama-jaime-bien-toronto-cest-un-public-different/",
    "text": "C’est que d’l’amour entre Wemby et Toronto.Cet article \"Victor Wembanyama : « J’aime bien Toronto, c’est un public différent »\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 17 Dec 2026 14:07:49 GMT"
-  },
-  {
-   "title": "« Un potentiel à la Kawhi Leonard » : Cedric Coward marque les esprits en NBA",
-   "url": "https://trashtalk.co/2026/12/17/un-potentiel-a-la-kawhi-leonard-cedric-coward-marque-les-esprits-en-nba/",
-   "text": "Après avoir planté 44 points contre les Warriors, Cedric Coward en a ajouté 27 hier contre Miami, dont 17 rien que dans le quatrième quart.Cet article \"« Un potentiel à la Kawhi Leonard » : Cedric Coward marque les espri",
-   "date": "Thu, 17 Dec 2026 12:21:44 GMT"
   }
  ],
  "tonight": [
@@ -497,11 +497,9 @@
    "tv": [
     "DAZN (YES)"
    ],
-   "spread": "ORL -3.5",
-   "score": 4.03,
-   "tags": [
-    "Serré"
-   ],
+   "spread": "ORL -4.5",
+   "score": 3.83,
+   "tags": [],
    "level": 1
   },
   {
@@ -563,8 +561,8 @@
    "tv": [
     "ClipperVision"
    ],
-   "spread": "MIA -10.5",
-   "score": 2.61,
+   "spread": "MIA -11.5",
+   "score": 2.41,
    "tags": [],
    "level": 1
   },
@@ -729,8 +727,8 @@
    "tv": [
     "DAZN SAS"
    ],
-   "spread": "SA -12.5",
-   "score": 2.99,
+   "spread": "SA -13.5",
+   "score": 2.79,
    "tags": [],
    "level": 1
   }
@@ -839,6 +837,18 @@
   ],
   "news": [
    {
+    "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+    "text": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+    "date": "2026-12-18T12:42",
+    "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
+   },
+   {
+    "title": "Why Luka Doncic's dominance is historic -- but dangerous",
+    "text": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
+    "date": "2026-12-18T11:56",
+    "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage"
+   },
+   {
     "title": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
     "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
     "date": "2026-12-17T09:53",
@@ -873,18 +883,6 @@
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
     "date": "2026-12-18T03:05",
     "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
-   },
-   {
-    "title": "Lakers upgrade Luka Doncic to available vs. Timberwolves",
-    "text": "Lakers upgrade Luka Doncic to available vs. Timberwolves on Wednesday after two-game absence because of calf bruise.",
-    "date": "2026-12-17T01:42",
-    "url": "https://www.espn.com/nba/story/_/id/50804058/lakers-upgrade-luka-doncic-available-2-game-absence"
-   },
-   {
-    "title": "NBA Power Rankings: Every team's most impactful bench player",
-    "text": "Our NBA insiders crown the most important reserves on every roster in a season where depth is paramount.",
-    "date": "2026-12-16T16:40",
-    "url": "https://www.espn.com/nba/story/_/id/50790752/power-rankings-week-8-best-bench-players"
    }
   ],
   "injuries": [
