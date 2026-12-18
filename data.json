@@ -1,6 +1,6 @@
 {
  "night": "2026-12-17",
- "built": "2026-12-18T10:27Z",
+ "built": "2026-12-18T11:34Z",
  "games": [
   {
    "id": "401910131",
@@ -216,9 +216,16 @@
  ],
  "espn": [
   {
-   "title": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers' win",
+   "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+   "text": "Wagner's Seattle runs with former NBA stars Isaiah Thomas and Jamal Crawford helped keep him in shape for his opportunity in Detroit.",
+   "date": "2026-12-18T11:00",
+   "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball",
+   "shams": false
+  },
+  {
+   "title": "Joel Embiid shines with 30, declares 'I'm not getting traded' after Sixers win",
    "text": "Sixers star Joel Embiid shrugged off reports that he might be traded and scored 30 points in Thursday's 111-108 win over the Mavericks.",
-   "date": "2026-12-18T06:17",
+   "date": "2026-12-18T11:20",
    "url": "https://www.espn.com/nba/story/_/id/50816045/joel-embiid-declares-not-getting-traded-sixers-win",
    "shams": false
   },
@@ -290,13 +297,6 @@
    "text": "How NBA expansion teams Las Vegas and Seattle will build their rosters",
    "date": "2026-12-17T22:40",
    "url": "https://www.espn.com/video/clip/_/id/50812658/how-nba-expansion-teams-las-vegas-seattle-build-their-rosters",
-   "shams": false
-  },
-  {
-   "title": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-   "text": "Baxter Holmes details Kawhi Leonard's deal with the NBA that blindsided the Clippers",
-   "date": "2026-12-17T22:38",
-   "url": "https://www.espn.com/video/clip/_/id/50812648/baxter-holmes-details-kawhi-leonard-deal-nba-blindsided-clippers",
    "shams": false
   }
  ],
