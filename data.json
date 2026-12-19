@@ -1,6 +1,6 @@
 {
  "night": "2026-12-18",
- "built": "2026-12-19T10:58Z",
+ "built": "2026-12-19T13:09Z",
  "games": [
   {
    "id": "401910137",
@@ -31,8 +31,8 @@
     "Perf XXL"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/orl-vs-bkn-0022600388?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -96,8 +96,8 @@
    "stars": 5,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/gsw-vs-tor-0022600390?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -149,8 +149,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/sac-vs-nop-0022600394?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -205,8 +205,8 @@
     "Perf XXL"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/lal-vs-min-0022600393?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50823739/game-highlights",
    "clips": [
     {
@@ -284,8 +284,8 @@
     "Perf XXL"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/chi-vs-sas-0022600395?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50823655/game-highlights",
    "clips": [
     {
@@ -349,8 +349,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/nyk-vs-was-0022600386?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -404,8 +404,8 @@
     "Remontée"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/okc-vs-cha-0022600384?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -457,8 +457,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/cle-vs-det-0022600389?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -510,9 +510,9 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/lac-vs-mia-0022600385?watch",
-   "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50824436/game-highlights",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
+   "highlights": "https://www.espn.com/video/clip/_/id/50824280/game-highlights",
    "clips": [
     {
      "title": "Isaiah Jackson rocks the rim with powerful dunk",
@@ -563,8 +563,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/phx-vs-mil-0022600392?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -616,8 +616,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/hou-vs-mem-0022600391?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -669,8 +669,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/uta-vs-bos-0022600387?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-18",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50823309/game-highlights",
    "clips": [
     {
@@ -751,6 +751,13 @@
  ],
  "espn": [
   {
+   "title": "Naz Reid, 26 games into Hornets tenure, wants to stay in Charlotte",
+   "text": "Naz Reid has been at the center of rampant trade speculation in the past week, but the Hornets' veteran forward says he would prefer to stay in Charlotte.",
+   "date": "2026-12-19T13:06",
+   "url": "https://www.espn.com/nba/story/_/id/50825914/naz-reid-wants-stay-hornets",
+   "shams": false
+  },
+  {
    "title": "Cleveland plays Utah on 5-game home skid",
    "text": "Utah Jazz (7-22, 13th in the Western Conference) vs. Cleveland Cavaliers (11-17, 11th in the Eastern Conference)",
    "date": "2026-12-19T07:19",
@@ -826,16 +833,21 @@
    "date": "2026-12-19T07:19",
    "url": "http://www.espn.com/nba/preview?gameId=401910145",
    "shams": false
-  },
-  {
-   "title": "Boston faces Detroit, aims for 10th straight win",
-   "text": "Detroit Pistons (16-11, fifth in the Eastern Conference) vs. Boston Celtics (20-8, first in the Eastern Conference)",
-   "date": "2026-12-19T07:19",
-   "url": "http://www.espn.com/nba/preview?gameId=401910156",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Luka Doncic n’a pas peur de le dire : il « veut vraiment » le MVP",
+   "url": "https://trashtalk.co/2026/12/19/luka-doncic-na-pas-peur-de-le-dire-il-veut-vraiment-le-mvp/",
+   "text": "Dans un monde où Victor Wembanyama n’existe pas, Luka Doncic serait seul en tête de la Course au MVP aujourd’hui.Cet article \"Luka Doncic n’a pas peur de le dire : il « veut vraiment » le MVP\" est apparu en premier sur T",
+   "date": "Sat, 19 Dec 2026 12:41:18 GMT"
+  },
+  {
+   "title": "Aaron Gordon portera le numéro 32 aux Clippers, en hommage à son frère décédé",
+   "url": "https://trashtalk.co/2026/12/19/aaron-gordon-portera-le-numero-32-aux-clippers-en-hommage-a-son-frere-decede/",
+   "text": "Transféré aux Clippers, Aaron Gordon gardera son numéro 32, même si celui-ci doit un jour être retiré en l’honneur de Blake Griffin. Explications.Cet article \"Aaron Gordon portera le numéro 32 aux Clippers, en hommage à ",
+   "date": "Sat, 19 Dec 2026 12:06:24 GMT"
+  },
   {
    "title": "Victor Wembanyama pense que les Spurs ont « sous-estimé » les Bulls",
    "url": "https://trashtalk.co/2026/12/19/victor-wembanyama-pense-que-les-spurs-ont-sous-estime-les-bulls/",
@@ -859,18 +871,6 @@
    "url": "https://trashtalk.co/2026/12/19/tyrese-haliburton-devrait-etre-absent-plusieurs-semaines/",
    "text": "Touché aux ischiojambiers, Tyrese Haliburton restera éloigné des parquets NBA pour une période prolongée. Dur, très dur.Cet article \"Tyrese Haliburton devrait être absent plusieurs semaines…\" est apparu en premier sur Tr",
    "date": "Sat, 19 Dec 2026 08:17:10 GMT"
-  },
-  {
-   "title": "Ajay Mitchell blessé au genou, la saison de l’enfer continue à OKC…",
-   "url": "https://trashtalk.co/2026/12/19/ajay-mitchell-blesse-au-genou-la-saison-de-lenfer-continue-a-okc/",
-   "text": "Déjà décimé par de gros pépins physiques cette saison, le Thunder a perdu Ajay Mitchell cette nuit, évacué du terrain.Cet article \"Ajay Mitchell blessé au genou, la saison de l’enfer continue à OKC…\" est apparu en premie",
-   "date": "Sat, 19 Dec 2026 07:51:56 GMT"
-  },
-  {
-   "title": "La nuit des Français en NBA : Victor Wembanyama et les Spurs tombent face aux Bulls",
-   "url": "https://trashtalk.co/2026/12/19/la-nuit-des-francais-en-nba-victor-wembanyama-et-les-spurs-tombent-face-aux-bulls/",
-   "text": "Déception Texane !Cet article \"La nuit des Français en NBA : Victor Wembanyama et les Spurs tombent face aux Bulls\" est apparu en premier sur TrashTalk.",
-   "date": "Sat, 19 Dec 2026 05:21:59 GMT"
   }
  ],
  "tonight": [
@@ -965,8 +965,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DAL -6.5",
-   "score": 3.74,
+   "spread": "DAL -5.5",
+   "score": 3.94,
    "tags": [],
    "level": 1
   },
