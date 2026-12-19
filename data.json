@@ -1,6 +1,6 @@
 {
  "night": "2026-12-18",
- "built": "2026-12-19T05:46Z",
+ "built": "2026-12-19T09:58Z",
  "games": [
   {
    "id": "401910137",
@@ -751,91 +751,115 @@
  ],
  "espn": [
   {
-   "title": "Giddey's triple-double leads Bulls past Spurs",
-   "text": "The Bulls earn a narrow victory over Victor Wembanyama's Spurs on the back of a strong performance from Josh Giddey.",
-   "date": "2026-12-19T05:19",
-   "url": "https://www.espn.com/video/clip/_/id/50824606/giddey-triple-double-leads-bulls-spurs",
+   "title": "Cleveland plays Utah on 5-game home skid",
+   "text": "Utah Jazz (7-22, 13th in the Western Conference) vs. Cleveland Cavaliers (11-17, 11th in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910152",
    "shams": false
   },
   {
-   "title": "LA Clippers vs. Miami Heat: Game Highlights",
-   "text": "LA Clippers vs. Miami Heat: Game Highlights",
-   "date": "2026-12-19T04:50",
-   "url": "https://www.espn.com/video/clip/_/id/50824436/game-highlights",
+   "title": "Golden State plays Milwaukee, aims to stop road slide",
+   "text": "Golden State Warriors (14-13, 10th in the Western Conference) vs. Milwaukee Bucks (5-24, 15th in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910157",
    "shams": false
   },
   {
-   "title": "Chicago Bulls vs. San Antonio Spurs: Game Highlights",
-   "text": "Chicago Bulls vs. San Antonio Spurs: Game Highlights",
-   "date": "2026-12-19T04:42",
-   "url": "https://www.espn.com/video/clip/_/id/50824370/game-highlights",
+   "title": "Orlando visits Atlanta after Suggs' 45-point showing",
+   "text": "Orlando Magic (14-12, sixth in the Eastern Conference) vs. Atlanta Hawks (16-10, fourth in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910146",
    "shams": false
   },
   {
-   "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "text": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "date": "2026-12-19T04:41",
-   "url": "https://www.espn.com/video/clip/_/id/50824369/game-highlights",
+   "title": "Los Angeles plays Indiana, aims to break home losing streak",
+   "text": "Indiana Pacers (11-16, 10th in the Eastern Conference) vs. Los Angeles Clippers (5-21, 14th in the Western Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910158",
    "shams": false
   },
   {
-   "title": "Which NBA players have the most triple-doubles of all time?",
-   "text": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-   "date": "2026-12-19T04:38",
-   "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+   "title": "Toronto and Houston set for cross-conference contest",
+   "text": "Houston Rockets (21-7, third in the Western Conference) vs. Toronto Raptors (11-16, ninth in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910150",
    "shams": false
   },
   {
-   "title": "LA Clippers vs. Miami Heat: Game Highlights",
-   "text": "LA Clippers vs. Miami Heat: Game Highlights",
-   "date": "2026-12-19T04:40",
-   "url": "https://www.espn.com/video/clip/_/id/50824280/game-highlights",
+   "title": "Brooklyn plays Washington, looks to stop home slide",
+   "text": "Washington Wizards (10-18, 12th in the Eastern Conference) vs. Brooklyn Nets (9-18, 14th in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910149",
    "shams": false
   },
   {
-   "title": "Lakers' Matisse Thybulle misses second half vs. Wolves with right knee contusion",
-   "text": "Lakers forward Matisse Thybulle suffered a right knee contusion and missed the second half in Friday's win over the Wolves.",
-   "date": "2026-12-19T04:23",
-   "url": "https://www.espn.com/nba/story/_/id/50824076/lakers-matisse-thybulle-injures-knee-win-timberwolves",
+   "title": "Doncic leads Los Angeles against Denver after 42-point showing",
+   "text": "Los Angeles Lakers (21-6, second in the Western Conference) vs. Denver Nuggets (14-11, eighth in the Western Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910148",
    "shams": false
   },
   {
-   "title": "Achiuwa, Sabonis double-doubles power the Kings to a 123-112 win over the Pelicans",
-   "text": "— Domantas Sabonis had 22 point and 18 rebounds, and Precious Achiuwa added 21 points and 11 boards as the Sacramento Kings beat the New Orleans Pelicans 123-112 on Friday night.",
-   "date": "2026-12-19T04:00",
-   "url": "http://www.espn.com/nba/recap?gameId=401910143",
+   "title": "Chicago takes on Dallas, seeks 5th straight road win",
+   "text": "Chicago Bulls (12-15, eighth in the Eastern Conference) vs. Dallas Mavericks (15-11, seventh in the Western Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910147",
    "shams": false
   },
   {
-   "title": "Powell's 24 points helps Bulls hold off Wembanyama, Harper for 111-107 victory to snap Spurs' streak",
-   "text": "— Norman Powell scored 24 points including Chicago's final six as the Bulls held on to beat San Antonio 111-107 on Friday and snap the Spurs' six-game win streak.",
-   "date": "2026-12-19T03:59",
-   "url": "http://www.espn.com/nba/recap?gameId=401910144",
+   "title": "Miami faces Sacramento, aims for 12th straight home win",
+   "text": "Sacramento Kings (4-22, 15th in the Western Conference) vs. Miami Heat (18-9, third in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910153",
    "shams": false
   },
   {
-   "title": "Pistons snap 3-game skid with 118-109 win over Cavaliers",
-   "text": "— Ausar Thompson had 18 points and 13 rebounds and the Detroit Pistons beat the Cleveland Cavaliers 118-109 Friday night.",
-   "date": "2026-12-19T03:53",
-   "url": "http://www.espn.com/nba/recap?gameId=401910138",
+   "title": "Pelicans face the Spurs on 3-game slide",
+   "text": "San Antonio Spurs (23-6, first in the Western Conference) vs. New Orleans Pelicans (8-21, 12th in the Western Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910155",
    "shams": false
   },
   {
-   "title": "Golden State Warriors vs. Toronto Raptors: Game Highlights",
-   "text": "Golden State Warriors vs. Toronto Raptors: Game Highlights",
-   "date": "2026-12-19T03:53",
-   "url": "https://www.espn.com/video/clip/_/id/50823741/game-highlights",
+   "title": "Charlotte faces Portland, seeks 4th straight home win",
+   "text": "Portland Trail Blazers (16-11, sixth in the Western Conference) vs. Charlotte Hornets (9-17, 13th in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910145",
    "shams": false
   },
   {
-   "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "text": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-   "date": "2026-12-19T04:28",
-   "url": "https://www.espn.com/video/clip/_/id/50823739/game-highlights",
+   "title": "Boston faces Detroit, aims for 10th straight win",
+   "text": "Detroit Pistons (16-11, fifth in the Eastern Conference) vs. Boston Celtics (20-8, first in the Eastern Conference)",
+   "date": "2026-12-19T07:19",
+   "url": "http://www.espn.com/nba/preview?gameId=401910156",
    "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "All-Star ? Pour Luka Doncic, Austin Reaves est carrément un joueur All-NBA !",
+   "url": "https://trashtalk.co/2026/12/19/all-star-pour-luka-doncic-austin-reaves-est-carrement-un-joueur-all-nba/",
+   "text": "Luka Doncic et Austin Reaves ont encore fait un énorme chantier cette nuit à Minnesota. Le premier a tenu à rendre hommage au second.Cet article \"All-Star ? Pour Luka Doncic, Austin Reaves est carrément un joueur All-NBA",
+   "date": "Sat, 19 Dec 2026 10:00:20 GMT"
+  },
+  {
+   "title": "[highlights] L’énorme coup de chaud de Jalen Suggs (45 points) !",
+   "url": "https://trashtalk.co/2026/12/19/highlights-lenorme-coup-de-chaud-de-jalen-suggs-45-points/",
+   "text": "Malgré les absences de Wagner et Banchero, le Magic continue de gagner des matchs. Et c’est notamment grâce à Jalen Suggs.Cet article \"[highlights] L’énorme coup de chaud de Jalen Suggs (45 points) !\" est apparu en premi",
+   "date": "Sat, 19 Dec 2026 08:48:50 GMT"
+  },
+  {
+   "title": "Tyrese Haliburton devrait être absent plusieurs semaines…",
+   "url": "https://trashtalk.co/2026/12/19/tyrese-haliburton-devrait-etre-absent-plusieurs-semaines/",
+   "text": "Touché aux ischiojambiers, Tyrese Haliburton restera éloigné des parquets NBA pour une période prolongée. Dur, très dur.Cet article \"Tyrese Haliburton devrait être absent plusieurs semaines…\" est apparu en premier sur Tr",
+   "date": "Sat, 19 Dec 2026 08:17:10 GMT"
+  },
+  {
+   "title": "Ajay Mitchell blessé au genou, la saison de l’enfer continue à OKC…",
+   "url": "https://trashtalk.co/2026/12/19/ajay-mitchell-blesse-au-genou-la-saison-de-lenfer-continue-a-okc/",
+   "text": "Déjà décimé par de gros pépins physiques cette saison, le Thunder a perdu Ajay Mitchell cette nuit, évacué du terrain.Cet article \"Ajay Mitchell blessé au genou, la saison de l’enfer continue à OKC…\" est apparu en premie",
+   "date": "Sat, 19 Dec 2026 07:51:56 GMT"
+  },
   {
    "title": "La nuit des Français en NBA : Victor Wembanyama et les Spurs tombent face aux Bulls",
    "url": "https://trashtalk.co/2026/12/19/la-nuit-des-francais-en-nba-victor-wembanyama-et-les-spurs-tombent-face-aux-bulls/",
@@ -847,30 +871,6 @@
    "url": "https://trashtalk.co/2026/12/19/resume-nba-de-la-nuit-luka-doncic-et-austin-reaves-en-feu-face-aux-wolves/",
    "text": "Deux frères, deux fauves !Cet article \"Résumé NBA de la nuit : Luka Doncic et Austin Reaves en feu face aux Wolves\" est apparu en premier sur TrashTalk.",
    "date": "Sat, 19 Dec 2026 05:03:17 GMT"
-  },
-  {
-   "title": "Programme NBA : les Lakers et les Wolves remettent le couvert",
-   "url": "https://trashtalk.co/2026/12/18/programme-nba-les-lakers-et-les-wolves-remettent-le-couvert/",
-   "text": "Du lourd ce soir !Cet article \"Programme NBA : les Lakers et les Wolves remettent le couvert\" est apparu en premier sur TrashTalk.",
-   "date": "Fri, 18 Dec 2026 18:35:00 GMT"
-  },
-  {
-   "title": "Joel Embiid (Sixers) coupe court aux rumeurs : « Je ne vais pas être transféré »",
-   "url": "https://trashtalk.co/2026/12/18/joel-embiid-sixers-coupe-court-aux-rumeurs-je-ne-vais-pas-etre-transfere/",
-   "text": "Embiid ne veut pas partir. Cet article \"Joel Embiid (Sixers) coupe court aux rumeurs : « Je ne vais pas être transféré »\" est apparu en premier sur TrashTalk.",
-   "date": "Fri, 18 Dec 2026 15:51:19 GMT"
-  },
-  {
-   "title": "Le MVP de la saison NBA 2027 + le 6ème homme de l’année : on vote ! Apéro TrashTalk",
-   "url": "https://trashtalk.co/2026/12/18/le-mvp-de-la-saison-nba-2027-le-6eme-homme-de-lannee-on-vote-apero-trashtalk/",
-   "text": "FAUT QU’ON EN PARLE ! Cet article \"Le MVP de la saison NBA 2027 + le 6ème homme de l’année : on vote ! Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
-   "date": "Fri, 18 Dec 2026 14:28:21 GMT"
-  },
-  {
-   "title": "Kawhi Leonard absent au moins deux mois supplémentaires !",
-   "url": "https://trashtalk.co/2026/12/18/kawhi-leonard-absent-au-moins-deux-mois-supplementaires/",
-   "text": "Quel enfer…Cet article \"Kawhi Leonard absent au moins deux mois supplémentaires !\" est apparu en premier sur TrashTalk.",
-   "date": "Fri, 18 Dec 2026 11:08:44 GMT"
   }
  ],
  "tonight": [
@@ -1102,6 +1102,12 @@
   ],
   "news": [
    {
+    "title": "Doncic leads Los Angeles against Denver after 42-point showing",
+    "text": "Los Angeles Lakers (21-6, second in the Western Conference) vs. Denver Nuggets (14-11, eighth in the Western Conference)",
+    "date": "2026-12-19T07:19",
+    "url": "http://www.espn.com/nba/preview?gameId=401910148"
+   },
+   {
     "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
     "text": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
     "date": "2026-12-19T04:41",
@@ -1142,12 +1148,6 @@
     "text": "The Lakers' star is averaging 36, 7 and 8, with the third-highest usage rate in NBA history. Even if Doncic can successfully sustain playing this way ... should the Lakers even want him to?",
     "date": "2026-12-18T11:56",
     "url": "https://www.espn.com/nba/story/_/id/50810263/los-angeles-lakers-luka-doncic-nba-usage"
-   },
-   {
-    "title": "Minnesota hosts Los Angeles after Doncic's 42-point showing",
-    "text": "Los Angeles Lakers (20-6, second in the Western Conference) vs. Minnesota Timberwolves (20-8, fourth in the Western Conference)",
-    "date": "2026-12-17T09:53",
-    "url": "http://www.espn.com/nba/preview?gameId=401910142"
    }
   ],
   "injuries": [
@@ -1169,5 +1169,84 @@
    }
   ]
  },
- "analysts": []
+ "analysts": [
+  {
+   "title": "Indiana's Trade Dilemma",
+   "url": "https://www.youtube.com/shorts/N_a4NbVxaxM",
+   "date": "2026-12-18T14:20",
+   "text": "Indiana's trade dilemma, per Bobby Marks: \"They can kind of go one or two ways. They can be a buyer to try to add, or maybe they're taking a step back just based on where they are in the standings.\" #Shorts #NBA #Pacers #IndianaPacers #KOCS",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Why Teams Double Jokic",
+   "url": "https://www.youtube.com/shorts/bIeLC94CLco",
+   "date": "2026-12-18T04:27",
+   "text": "The last four years, the Nuggets were a +10 net with just Jokic out there, no Jamal Murray. This year, they're a -16.5. #Shorts #NBA #Nuggets #DenverNuggets #NikolaJokic #KOCShow",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Cedric Coward: Kawhi Flashes?",
+   "url": "https://www.youtube.com/shorts/ElOOJwxMbYM",
+   "date": "2026-12-17T21:26",
+   "text": "Cedric Coward has superstar potential. It’s right there in front of us. What a stud. As Bobby Marks said: Coward is only going to get better.\n\n#NBA #Grizzlies #CedricCoward #Shorts",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "The NBA tightened its rules…and it’s glorious",
+   "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
+   "date": "2026-11-01T18:57",
+   "text": "Use our code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  }
+ ]
 }
