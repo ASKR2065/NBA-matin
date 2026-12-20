@@ -1,6 +1,6 @@
 {
  "night": "2026-12-19",
- "built": "2026-12-20T13:13Z",
+ "built": "2026-12-20T15:25Z",
  "games": [
   {
    "id": "401910145",
@@ -350,7 +350,7 @@
   {
    "title": "What's next for the Bucks after the NBA found them guilty of cap circumvention?",
    "text": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
-   "date": "2026-12-20T03:44",
+   "date": "2026-12-20T14:58",
    "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
    "shams": false
   },
@@ -363,6 +363,18 @@
   }
  ],
  "trashtalk": [
+  {
+   "title": "Pari NBA : un combiné Rockets – Jayson Tatum pour une cote à 2,15",
+   "url": "https://trashtalk.co/2026/12/20/pari-nba-un-combine-rockets-jayson-tatum-pour-une-cote-a-215/",
+   "text": "Pari NBA : pour ce nouveau dimanche de saison régulière, on mise sur les Rockets (vs Raptors) et sur Jayson Tatum.Cet article \"Pari NBA : un combiné Rockets – Jayson Tatum pour une cote à 2,15\" est apparu en premier sur ",
+   "date": "Sun, 20 Dec 2026 14:37:30 GMT"
+  },
+  {
+   "title": "Programme NBA : les Celtics accueillent les Pistons (2h)",
+   "url": "https://trashtalk.co/2026/12/20/programme-nba-les-celtics-accueillent-les-pistons-2h/",
+   "text": "Un hôte sur neuf victoires consécutivesCet article \"Programme NBA : les Celtics accueillent les Pistons (2h)\" est apparu en premier sur TrashTalk.",
+   "date": "Sun, 20 Dec 2026 14:24:27 GMT"
+  },
   {
    "title": "Les Bucks lourdement sanctionnés par la NBA dans l’affaire Gary Trent Jr. !",
    "url": "https://trashtalk.co/2026/12/20/les-bucks-lourdement-sanctionnes-par-la-nba-dans-laffaire-gary-trent-jr/",
@@ -386,18 +398,6 @@
    "url": "https://trashtalk.co/2026/12/19/programme-nba-les-nuggets-accueillent-les-lakers/",
    "text": "Petite nuit en perspective !Cet article \"Programme NBA : les Nuggets accueillent les Lakers\" est apparu en premier sur TrashTalk.",
    "date": "Sat, 19 Dec 2026 17:22:23 GMT"
-  },
-  {
-   "title": "Luka Doncic n’a pas peur de le dire : il « veut vraiment » le MVP",
-   "url": "https://trashtalk.co/2026/12/19/luka-doncic-na-pas-peur-de-le-dire-il-veut-vraiment-le-mvp/",
-   "text": "Dans un monde où Victor Wembanyama n’existe pas, Luka Doncic serait seul en tête de la Course au MVP aujourd’hui.Cet article \"Luka Doncic n’a pas peur de le dire : il « veut vraiment » le MVP\" est apparu en premier sur T",
-   "date": "Sat, 19 Dec 2026 12:41:18 GMT"
-  },
-  {
-   "title": "Aaron Gordon portera le numéro 32 aux Clippers, en hommage à son frère décédé",
-   "url": "https://trashtalk.co/2026/12/19/aaron-gordon-portera-le-numero-32-aux-clippers-en-hommage-a-son-frere-decede/",
-   "text": "Transféré aux Clippers, Aaron Gordon gardera son numéro 32, même si celui-ci doit un jour être retiré en l’honneur de Blake Griffin. Explications.Cet article \"Aaron Gordon portera le numéro 32 aux Clippers, en hommage à ",
-   "date": "Sat, 19 Dec 2026 12:06:24 GMT"
   }
  ],
  "tonight": [
@@ -462,8 +462,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "HOU -7.5",
-   "score": 3.81,
+   "spread": "HOU -8.5",
+   "score": 3.61,
    "tags": [],
    "level": 1
   },
@@ -494,8 +494,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MEM -4.5",
-   "score": 4.37,
+   "spread": "MEM -5.5",
+   "score": 4.17,
    "tags": [],
    "level": 1
   },
@@ -656,8 +656,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "BOS -7.5",
-   "score": 4.11,
+   "spread": "BOS -8.5",
+   "score": 3.91,
    "tags": [],
    "level": 1
   },
@@ -688,8 +688,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "GS -5.5",
-   "score": 3.28,
+   "spread": "GS -4.5",
+   "score": 3.48,
    "tags": [],
    "level": 1
   },
@@ -720,8 +720,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "IND -4.5",
-   "score": 3.3,
+   "spread": "IND -5.5",
+   "score": 3.1,
    "tags": [],
    "level": 1
   }
