@@ -1,6 +1,6 @@
 {
  "night": "2026-12-20",
- "built": "2026-12-21T05:46Z",
+ "built": "2026-12-21T11:41Z",
  "games": [
   {
    "id": "401910152",
@@ -59,6 +59,47 @@
    "perfs": []
   },
   {
+   "id": "401910150",
+   "away": {
+    "abbr": "HOU",
+    "name": "Rockets",
+    "full": "Houston Rockets",
+    "city": "Houston",
+    "color": "#ce0e2d",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "score": 106
+   },
+   "home": {
+    "abbr": "TOR",
+    "name": "Raptors",
+    "full": "Toronto Raptors",
+    "city": "Toronto",
+    "color": "#d91244",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
+    "score": 108
+   },
+   "note": 30.3,
+   "stars": 5,
+   "tags": [
+    "Remontée",
+    "Fin serrée"
+   ],
+   "ot": 0,
+   "replay": "https://www.nba.com/game/hou-vs-tor-0022600401?watch",
+   "replay_kind": "game",
+   "highlights": null,
+   "clips": [
+    {
+     "title": "Kevin Durant soars for big Last Basket of The Period",
+     "url": "https://www.espn.com/video/clip/_/id/50841136/kevin-durant-soars-big-last-basket-period",
+     "dur": 22
+    }
+   ],
+   "perfs": []
+  },
+  {
    "id": "401910156",
    "away": {
     "abbr": "DET",
@@ -80,7 +121,7 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
     "score": 118
    },
-   "note": 30.6,
+   "note": 29.9,
    "stars": 5,
    "tags": [],
    "ot": 0,
@@ -122,47 +163,6 @@
      "yt": "https://www.youtube.com/results?search_query=Jayson+Tatum+highlights+Pistons+vs+Celtics"
     }
    ]
-  },
-  {
-   "id": "401910150",
-   "away": {
-    "abbr": "HOU",
-    "name": "Rockets",
-    "full": "Houston Rockets",
-    "city": "Houston",
-    "color": "#ce0e2d",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-    "score": 106
-   },
-   "home": {
-    "abbr": "TOR",
-    "name": "Raptors",
-    "full": "Toronto Raptors",
-    "city": "Toronto",
-    "color": "#d91244",
-    "alt": "#000000",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "score": 108
-   },
-   "note": 30.3,
-   "stars": 5,
-   "tags": [
-    "Remontée",
-    "Fin serrée"
-   ],
-   "ot": 0,
-   "replay": "https://www.nba.com/game/hou-vs-tor-0022600401?watch",
-   "replay_kind": "game",
-   "highlights": null,
-   "clips": [
-    {
-     "title": "Kevin Durant soars for big Last Basket of The Period",
-     "url": "https://www.espn.com/video/clip/_/id/50841136/kevin-durant-soars-big-last-basket-period",
-     "dur": 22
-    }
-   ],
-   "perfs": []
   },
   {
    "id": "401910149",
@@ -524,7 +524,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/sac-vs-mia-0022600404?watch",
    "replay_kind": "game",
-   "highlights": null,
+   "highlights": "https://www.espn.com/video/clip/_/id/50843978/game-highlights",
    "clips": [
     {
      "title": "Klay Thompson hits the 3 Sacramento Kings",
@@ -627,126 +627,126 @@
  ],
  "espn": [
   {
-   "title": "Tatum pours in 35 as the Celtics survive the Pistons 118-115 for 9th straight win",
-   "text": "— Jayson Tatum scored 35 points, including 14 of the Celtics’ final 16, as Boston held on to beat the Detroit Pistons 118-115 on Sunday night.",
-   "date": "2026-12-21T04:01",
-   "url": "http://www.espn.com/nba/recap?gameId=401910156",
+   "title": "Los Angeles plays Indiana, seeks 5th straight win",
+   "text": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910167",
    "shams": false
   },
   {
-   "title": "Detroit Pistons vs. Boston Celtics: Game Highlights",
-   "text": "Detroit Pistons vs. Boston Celtics: Game Highlights",
-   "date": "2026-12-21T04:44",
-   "url": "https://www.espn.com/video/clip/_/id/50845104/game-highlights",
+   "title": "Flagg leads Dallas against Golden State after 48-point game",
+   "text": "Dallas Mavericks (16-11, seventh in the Western Conference) vs. Golden State Warriors (15-13, 10th in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910171",
    "shams": false
   },
   {
-   "title": "Golden State Warriors vs. Milwaukee Bucks: Game Highlights",
-   "text": "Golden State Warriors vs. Milwaukee Bucks: Game Highlights",
-   "date": "2026-12-21T03:43",
-   "url": "https://www.espn.com/video/clip/_/id/50845032/game-highlights",
+   "title": "Los Angeles faces Denver on 5-game home skid",
+   "text": "Denver Nuggets (14-12, eighth in the Western Conference) vs. Los Angeles Clippers (5-22, 14th in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910168",
    "shams": false
   },
   {
-   "title": "Curry scores 31 points, Lendeborg 26 to lead Warriors past Bucks 116-101",
-   "text": "— Stephen Curry scored 31 points and Yaxel Lendeborg 26 to lead the Golden State Warriors past the Milwaukee Bucks 116-101 on Sunday night.",
-   "date": "2026-12-21T03:38",
-   "url": "http://www.espn.com/nba/recap?gameId=401910157",
+   "title": "New Orleans faces Memphis, aims to stop 4-game slide",
+   "text": "Memphis Grizzlies (19-11, fifth in the Western Conference) vs. New Orleans Pelicans (8-22, 12th in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910165",
    "shams": false
   },
   {
-   "title": "NBPA's Fred VanVleet defends Gary Trent Jr., warns of 'slippery slope'",
-   "text": "NBPA president Fred VanVleet defended Gary Trent Jr. following the league's decision to amend his contract, calling the punishment a \"slippery slope.\"",
-   "date": "2026-12-21T04:33",
-   "url": "https://www.espn.com/nba/story/_/id/50844955/nbpa-vanvleet-defends-trent-warns-nba-slippery-slope",
+   "title": "Bane, Magic to host Acuff and the Kings",
+   "text": "Sacramento Kings (4-23, 15th in the Western Conference) vs. Orlando Magic (14-13, seventh in the Eastern Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910161",
    "shams": false
   },
   {
-   "title": "Shai Gilgeous-Alexander scores 34, leads Thunder to 120-110 win over Hawks",
-   "text": "— Shai Gilgeous-Alexander scored 34 points and Jared McCain had a season-high 25, leading the Oklahoma City Thunder to a 120-110 victory over the Atlanta Hawks on Sunday night in a matchup of short-handed teams.",
-   "date": "2026-12-21T02:49",
-   "url": "http://www.espn.com/nba/recap?gameId=401910154",
+   "title": "Miami takes home win streak into matchup with Chicago",
+   "text": "Chicago Bulls (12-16, ninth in the Eastern Conference) vs. Miami Heat (19-9, third in the Eastern Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910163",
    "shams": false
   },
   {
-   "title": "Wembanyama's 27 points and 12 rebounds lead the Spurs past the struggling Pelicans, 109-96",
-   "text": "— Victor Wembanyama had 27 points, 12 rebounds and four blocked shots, and the San Antonio Spurs defeated the New Orleans Pelicans 109-96 on Sunday night.",
-   "date": "2026-12-21T02:45",
-   "url": "http://www.espn.com/nba/recap?gameId=401910155",
+   "title": "Towns and the Knicks visit conference foe Cleveland",
+   "text": "New York Knicks (15-13, sixth in the Eastern Conference) vs. Cleveland Cavaliers (12-17, 11th in the Eastern Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910160",
    "shams": false
   },
   {
-   "title": "San Antonio Spurs vs. New Orleans Pelicans: Game Highlights",
-   "text": "San Antonio Spurs vs. New Orleans Pelicans: Game Highlights",
-   "date": "2026-12-21T02:40",
-   "url": "https://www.espn.com/video/clip/_/id/50844547/game-highlights",
+   "title": "Milwaukee faces San Antonio, aims to break 7-game slide",
+   "text": "Milwaukee Bucks (5-25, 15th in the Eastern Conference) vs. San Antonio Spurs (24-6, first in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910166",
    "shams": false
   },
   {
-   "title": "Oklahoma City Thunder vs. Atlanta Hawks: Game Highlights",
-   "text": "Oklahoma City Thunder vs. Atlanta Hawks: Game Highlights",
-   "date": "2026-12-21T02:37",
-   "url": "https://www.espn.com/video/clip/_/id/50844539/game-highlights",
+   "title": "Portland plays Brooklyn following overtime win",
+   "text": "Portland Trail Blazers (17-11, sixth in the Western Conference) vs. Brooklyn Nets (10-18, 12th in the Eastern Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910162",
    "shams": false
   },
   {
-   "title": "Cavaliers beat Jazz 119-115 for first home victory in exactly one month",
-   "text": "— Evan Mobley made the go-ahead 3-pointer with 2:38 remaining and the Cleveland Cavaliers held on for a 119-115 victory over the Utah Jazz on Sunday night, winning for the first time at home in exactly one month.",
-   "date": "2026-12-21T01:58",
-   "url": "http://www.espn.com/nba/recap?gameId=401910152",
+   "title": "Oklahoma City and Detroit meet in cross-conference contest",
+   "text": "Detroit Pistons (16-12, fifth in the Eastern Conference) vs. Oklahoma City Thunder (15-13, ninth in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910170",
    "shams": false
   },
   {
-   "title": "Giannis Antetokounmpo, Bam Adebayo lead Heat to 12th straight home win, 119-107 over Kings",
-   "text": "— Giannis Antetokounmpo had 33 points, 10 rebounds, six assists and six blocked shots, and the Miami Heat extended their home winning streak to 12 games by topping the Sacramento Kings 119-107 on Sunday night.",
-   "date": "2026-12-21T01:41",
-   "url": "http://www.espn.com/nba/recap?gameId=401910153",
+   "title": "Phoenix faces Minnesota on 4-game win streak",
+   "text": "Phoenix Suns (14-14, 11th in the Western Conference) vs. Minnesota Timberwolves (20-9, fourth in the Western Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910164",
    "shams": false
   },
   {
-   "title": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
-   "text": "Utah Jazz vs. Cleveland Cavaliers: Game Highlights",
-   "date": "2026-12-21T01:51",
-   "url": "https://www.espn.com/video/clip/_/id/50844095/game-highlights",
+   "title": "Quickley, Raptors take on the Wizards",
+   "text": "Toronto Raptors (12-16, eighth in the Eastern Conference) vs. Washington Wizards (10-19, 13th in the Eastern Conference)",
+   "date": "2026-12-21T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910169",
    "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Les notes de Nets – Wizards : Mikel Brown Jr. prend son envol",
-   "url": "https://trashtalk.co/2026/12/21/les-notes-de-nets-wizards-mikel-brown-jr-prend-son-envol/",
-   "text": "Mikel Brown Jr. est sorti de sa boîte !Cet article \"Les notes de Nets – Wizards : Mikel Brown Jr. prend son envol\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 21 Dec 2026 00:53:28 GMT"
+   "title": "NBA Top 10 actuel (2026-27) : les meilleurs joueurs de moins de 25 ans",
+   "url": "https://trashtalk.co/2026/12/21/nba-top-10-actuel-2026-27-les-meilleurs-joueurs-de-moins-de-25-ans/",
+   "text": "En cette fin d’année 2026, l’heure est venue d’envoyer un grand classique de chaque saison NBA : le Top 10 des joueurs de moins de 25 ans !Cet article \"NBA Top 10 actuel (2026-27) : les meilleurs joueurs de moins de 25 a",
+   "date": "Mon, 21 Dec 2026 12:16:00 GMT"
   },
   {
-   "title": "Pari NBA : un combiné Rockets – Jayson Tatum pour une cote à 2,15",
-   "url": "https://trashtalk.co/2026/12/20/pari-nba-un-combine-rockets-jayson-tatum-pour-une-cote-a-215/",
-   "text": "Pari NBA : pour ce nouveau dimanche de saison régulière, on mise sur les Rockets (vs Raptors) et sur Jayson Tatum.Cet article \"Pari NBA : un combiné Rockets – Jayson Tatum pour une cote à 2,15\" est apparu en premier sur ",
-   "date": "Sun, 20 Dec 2026 14:37:30 GMT"
+   "title": "Les Celtics inarrêtables : 10 victoires de suite, Boston se conjugue au collectif !",
+   "url": "https://trashtalk.co/2026/12/21/les-celtics-inarretables-10-victoires-de-suite-boston-se-conjugue-au-collectif/",
+   "text": "On se régale devant les C’s !Cet article \"Les Celtics inarrêtables : 10 victoires de suite, Boston se conjugue au collectif !\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 21 Dec 2026 12:12:07 GMT"
   },
   {
-   "title": "Programme NBA : les Celtics accueillent les Pistons (2h)",
-   "url": "https://trashtalk.co/2026/12/20/programme-nba-les-celtics-accueillent-les-pistons-2h/",
-   "text": "Un hôte sur neuf victoires consécutivesCet article \"Programme NBA : les Celtics accueillent les Pistons (2h)\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 20 Dec 2026 14:24:27 GMT"
+   "title": "Paul George, comme un poisson dans l’eau aux côtés du « MVP » Jayson Tatum",
+   "url": "https://trashtalk.co/2026/12/21/paul-george-comme-un-poisson-dans-leau-aux-cotes-du-mvp-jayson-tatum/",
+   "text": "Sur dix victoires consécutives et premiers de l’Est, les Celtics peuvent compter sur un Paul George qui a parfaitement trouvé sa place.Cet article \"Paul George, comme un poisson dans l’eau aux côtés du « MVP » Jayson Tat",
+   "date": "Mon, 21 Dec 2026 11:50:09 GMT"
   },
   {
-   "title": "Les Bucks lourdement sanctionnés par la NBA dans l’affaire Gary Trent Jr. !",
-   "url": "https://trashtalk.co/2026/12/20/les-bucks-lourdement-sanctionnes-par-la-nba-dans-laffaire-gary-trent-jr/",
-   "text": "Les Bucks ont bien morflé… Cet article \"Les Bucks lourdement sanctionnés par la NBA dans l’affaire Gary Trent Jr. !\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 20 Dec 2026 10:08:26 GMT"
+   "title": "Joel Embiid, Scottie Barnes, Cam Boozer… on fait le point sur les blessures en NBA",
+   "url": "https://trashtalk.co/2026/12/21/joel-embiid-scottie-barnes-cam-boozer-on-fait-le-point-sur-les-blessures-en-nba/",
+   "text": "Le point blessures du début de semaine !Cet article \"Joel Embiid, Scottie Barnes, Cam Boozer… on fait le point sur les blessures en NBA\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 21 Dec 2026 10:43:06 GMT"
   },
   {
-   "title": "La nuit des Français en NBA : Tidjane Salaün enchaîne !",
-   "url": "https://trashtalk.co/2026/12/20/la-nuit-des-francais-en-nba-tidjane-salaun-enchaine/",
-   "text": "YEAHCet article \"La nuit des Français en NBA : Tidjane Salaün enchaîne !\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 20 Dec 2026 08:33:47 GMT"
+   "title": "Christmas Day Contest 2026 : gagnez une PS2 et deux GTA en pronostiquant les matchs NBA de Noël !",
+   "url": "https://trashtalk.co/2026/12/21/christmas-day-contest-2026-gagnez-une-ps2-et-deux-gta-en-pronostiquant-les-matchs-nba-de-noel/",
+   "text": "Cinq matchs NBA, six pronostics et un aller simple vers les années 2000 ! Le Christmas Day Contest de TrashTalk est de retour avec une PlayStation 2, GTA San Andreas et GTA Vice City à gagner. À vous de jouer !Cet articl",
+   "date": "Mon, 21 Dec 2026 10:13:57 GMT"
   },
   {
-   "title": "Résumé NBA de la nuit : Cooper Flagg écrase les Bulls, ce jeune est immense",
-   "url": "https://trashtalk.co/2026/12/20/resume-nba-de-la-nuit-cooper-flagg-ecrase-les-bulls-ce-jeune-est-immense/",
-   "text": "La vie qu’on a tous fantasmé, c’est la sienne hein. Cet article \"Résumé NBA de la nuit : Cooper Flagg écrase les Bulls, ce jeune est immense\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 20 Dec 2026 07:54:38 GMT"
+   "title": "Quand Luka Doncic se fait vanner par des… commentateurs NFL (et le chien d’Anthony Edwards)",
+   "url": "https://trashtalk.co/2026/12/21/quand-luka-doncic-se-fait-vanner-par-des-commentateurs-nfl-et-le-chien-danthony-edwards/",
+   "text": "En repos ce week-end après avoir torché les Wolves, Luka Doncic s’est fait vanner bien comme il faut, à la TV comme sur les réseaux.Cet article \"Quand Luka Doncic se fait vanner par des… commentateurs NFL (et le chien d’",
+   "date": "Mon, 21 Dec 2026 09:42:01 GMT"
   }
  ],
  "tonight": [
@@ -777,8 +777,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHI -1.5",
-   "score": 4.72,
+   "spread": "PHI -2.5",
+   "score": 4.52,
    "tags": [
     "Serré"
    ],
@@ -845,8 +845,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "ORL -10.5",
-   "score": 2.23,
+   "spread": "ORL -11.5",
+   "score": 2.03,
    "tags": [],
    "level": 1
   },
@@ -973,11 +973,9 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MEM -3.5",
-   "score": 4.1,
-   "tags": [
-    "Serré"
-   ],
+   "spread": "MEM -4.5",
+   "score": 3.9,
+   "tags": [],
    "level": 1
   },
   {
@@ -1007,8 +1005,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "SA -15.5",
-   "score": 1.93,
+   "spread": "SA -14.5",
+   "score": 2.03,
    "tags": [],
    "level": 1
   },
@@ -1039,8 +1037,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "LAL -10.5",
-   "score": 6.33,
+   "spread": "LAL -9.5",
+   "score": 6.53,
    "tags": [
     "Diffusé aux US",
     "Mon équipe"
@@ -1176,6 +1174,12 @@
   ],
   "news": [
    {
+    "title": "Los Angeles plays Indiana, seeks 5th straight win",
+    "text": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
+    "date": "2026-12-21T07:03",
+    "url": "http://www.espn.com/nba/preview?gameId=401910167"
+   },
+   {
     "title": "Which NBA father-son duos have the most points?",
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
     "date": "2026-12-21T03:40",
@@ -1216,12 +1220,6 @@
     "text": "Los Angeles Lakers (21-6, second in the Western Conference) vs. Denver Nuggets (14-11, eighth in the Western Conference)",
     "date": "2026-12-19T07:19",
     "url": "http://www.espn.com/nba/preview?gameId=401910148"
-   },
-   {
-    "title": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-    "text": "Los Angeles Lakers vs. Minnesota Timberwolves: Game Highlights",
-    "date": "2026-12-19T04:41",
-    "url": "https://www.espn.com/video/clip/_/id/50824369/game-highlights"
    }
   ],
   "injuries": [
