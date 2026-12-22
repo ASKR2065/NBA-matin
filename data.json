@@ -1,6 +1,6 @@
 {
  "night": "2026-12-21",
- "built": "2026-12-22T05:46Z",
+ "built": "2026-12-22T06:32Z",
  "games": [
   {
    "id": "401910164",
@@ -477,6 +477,59 @@
    "perfs": []
   },
   {
+   "id": "401910168",
+   "away": {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "full": "Denver Nuggets",
+    "city": "Denver",
+    "color": "#0e2240",
+    "alt": "#fec524",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "score": 126
+   },
+   "home": {
+    "abbr": "LAC",
+    "name": "Clippers",
+    "full": "LA Clippers",
+    "city": "LA",
+    "color": "#12173f",
+    "alt": "#c8102e",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "score": 88
+   },
+   "note": 4.4,
+   "stars": 1,
+   "tags": [],
+   "ot": 0,
+   "replay": "https://www.nba.com/game/den-vs-lac-0022600419?watch",
+   "replay_kind": "game",
+   "highlights": null,
+   "clips": [
+    {
+     "title": "Rui Hachimura gets the and-1 to fall",
+     "url": "https://www.espn.com/video/clip/_/id/50854497/rui-hachimura-gets-1-fall",
+     "dur": 17
+    },
+    {
+     "title": "DeMar DeRozan gets the basket plus the foul",
+     "url": "https://www.espn.com/video/clip/_/id/50854619/demar-derozan-gets-basket-plus-foul",
+     "dur": 24
+    },
+    {
+     "title": "DeMar DeRozan somehow gets the and-1 to fall",
+     "url": "https://www.espn.com/video/clip/_/id/50854711/demar-derozan-somehow-gets-1-fall",
+     "dur": 21
+    },
+    {
+     "title": "Rui Hachimura elevates for the big-time block",
+     "url": "https://www.espn.com/video/clip/_/id/50854767/rui-hachimura-elevates-big-block",
+     "dur": 19
+    }
+   ],
+   "perfs": []
+  },
+  {
    "id": "401910161",
    "away": {
     "abbr": "SAC",
@@ -578,10 +631,45 @@
  ],
  "espn": [
   {
+   "title": "Which NBA players have the most triple-doubles of all time?",
+   "text": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
+   "date": "2026-12-22T06:09",
+   "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+   "shams": false
+  },
+  {
+   "title": "Rui Hachimura shines in return to Los Angeles as Nuggets roll past Clippers 126-88",
+   "text": "— Rui Hachimura scored 23 points against his former team and Jamal Murray added 15 as the new-look Denver Nuggets rolled to an easy 126-88 victory over the Los Angeles Clippers on Monday.",
+   "date": "2026-12-22T06:05",
+   "url": "http://www.espn.com/nba/recap?gameId=401910168",
+   "shams": false
+  },
+  {
+   "title": "Denver Nuggets vs. LA Clippers: Game Highlights",
+   "text": "Denver Nuggets vs. LA Clippers: Game Highlights",
+   "date": "2026-12-22T06:03",
+   "url": "https://www.espn.com/video/clip/_/id/50855428/game-highlights",
+   "shams": false
+  },
+  {
+   "title": "Luka Doncic scores 39, Lakers hold off Pacers 109-108 for their 5th straight victory",
+   "text": "— Luka Doncic scored 39 points, Walker Kessler added 17 points and a season-high 20 rebounds, and the Los Angeles Lakers held off the Indiana Pacers 109-108 Monday night for their fifth straight...",
+   "date": "2026-12-22T05:46",
+   "url": "http://www.espn.com/nba/recap?gameId=401910167",
+   "shams": false
+  },
+  {
    "title": "Josh Giddey records 35th career triple-double",
    "text": "With 14 points, 14 assists and 10 rebounds in the Chicago Bulls' loss, Josh Giddey notches his fourth triple-double of the season.",
    "date": "2026-12-22T05:41",
    "url": "https://www.espn.com/video/clip/_/id/50855318/josh-giddey-records-35th-career-triple-double",
+   "shams": false
+  },
+  {
+   "title": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
+   "text": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
+   "date": "2026-12-22T05:55",
+   "url": "https://www.espn.com/video/clip/_/id/50855302/game-highlights",
    "shams": false
   },
   {
@@ -593,8 +681,8 @@
   },
   {
    "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
-   "text": "Josh Hart warned that if the Knicks, now a game away from .500 after falling to Cleveland on Monday, don't turn it around, 'trades will be made.\"",
-   "date": "2026-12-22T05:42",
+   "text": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
+   "date": "2026-12-22T06:29",
    "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
    "shams": false
   },
@@ -625,44 +713,21 @@
    "date": "2026-12-22T03:47",
    "url": "http://www.espn.com/nba/recap?gameId=401910165",
    "shams": false
-  },
-  {
-   "title": "Phoenix Suns vs. Minnesota Timberwolves: Game Highlights",
-   "text": "Phoenix Suns vs. Minnesota Timberwolves: Game Highlights",
-   "date": "2026-12-22T03:44",
-   "url": "https://www.espn.com/video/clip/_/id/50854432/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Harper, Castle lead short-handed Spurs past Bucks 118-103 with Wembanyama sitting out",
-   "text": "— Dylan Harper had 30 points, Stephon Castle added 25, and the short-handed San Antonio Spurs playing without a resting Victor Wembanyama beat the Milwaukee Bucks 118-103 on Monday night.",
-   "date": "2026-12-22T03:39",
-   "url": "http://www.espn.com/nba/recap?gameId=401910166",
-   "shams": false
-  },
-  {
-   "title": "Milwaukee Bucks vs. San Antonio Spurs: Game Highlights",
-   "text": "Milwaukee Bucks vs. San Antonio Spurs: Game Highlights",
-   "date": "2026-12-22T03:36",
-   "url": "https://www.espn.com/video/clip/_/id/50854322/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Bilodeau, Demin each score 19 as Nets to Trail Blazers 112-95",
-   "text": "— Tyler Bilodeau scored a career-high 19 points and Egor Demin also had 19 as the Brooklyn Nets defeated the Portland Trail Blazers 112-95 on Monday night.",
-   "date": "2026-12-22T03:31",
-   "url": "http://www.espn.com/nba/recap?gameId=401910162",
-   "shams": false
-  },
-  {
-   "title": "Chicago Bulls vs. Miami Heat: Game Highlights",
-   "text": "Chicago Bulls vs. Miami Heat: Game Highlights",
-   "date": "2026-12-22T03:32",
-   "url": "https://www.espn.com/video/clip/_/id/50854233/game-highlights",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Résumé NBA de la nuit : Devin Booker est en feu, 40 points face aux Wolves",
+   "url": "https://trashtalk.co/2026/12/22/resume-nba-de-la-nuit-devin-booker-est-en-feu-40-points-face-aux-wolves/",
+   "text": "Cinq derniers matchs de très haut niveau pour le BookCet article \"Résumé NBA de la nuit : Devin Booker est en feu, 40 points face aux Wolves\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 07:21:18 GMT"
+  },
+  {
+   "title": "La nuit des Français en NBA : Tidjane Salaün bat un record historique des Hornets",
+   "url": "https://trashtalk.co/2026/12/22/la-nuit-des-francais-en-nba-tidjane-salaun-bat-un-record-historique-des-hornets/",
+   "text": "Le Français s’offre un beau cadeau pour Noël !Cet article \"La nuit des Français en NBA : Tidjane Salaün bat un record historique des Hornets\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 06:50:14 GMT"
+  },
   {
    "title": "Programme NBA : sans Wemby, les Spurs reçoivent les Bucks",
    "url": "https://trashtalk.co/2026/12/21/programme-nba-sans-wemby-les-spurs-recoivent-les-bucks/",
@@ -686,18 +751,6 @@
    "url": "https://trashtalk.co/2026/12/21/tyler-herro-gary-trent-jr-kelel-ware-chez-les-bucks-la-trade-deadline-pourrait-etre-agitee/",
    "text": "Winter is coming… Cet article \"Tyler Herro, Gary Trent Jr., Kel’el Ware : chez les Bucks, la trade deadline pourrait être agitée…\" est apparu en premier sur TrashTalk.",
    "date": "Mon, 21 Dec 2026 17:08:24 GMT"
-  },
-  {
-   "title": "NBA Top 10 actuel (2026-27) : les meilleurs joueurs de moins de 25 ans",
-   "url": "https://trashtalk.co/2026/12/21/nba-top-10-actuel-2026-27-les-meilleurs-joueurs-de-moins-de-25-ans/",
-   "text": "En cette fin d’année 2026, l’heure est venue d’envoyer un grand classique de chaque saison NBA : le Top 10 des joueurs de moins de 25 ans !Cet article \"NBA Top 10 actuel (2026-27) : les meilleurs joueurs de moins de 25 a",
-   "date": "Mon, 21 Dec 2026 12:16:00 GMT"
-  },
-  {
-   "title": "Les Celtics inarrêtables : 10 victoires de suite, Boston se conjugue au collectif !",
-   "url": "https://trashtalk.co/2026/12/21/les-celtics-inarretables-10-victoires-de-suite-boston-se-conjugue-au-collectif/",
-   "text": "On se régale devant les C’s !Cet article \"Les Celtics inarrêtables : 10 victoires de suite, Boston se conjugue au collectif !\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 21 Dec 2026 12:12:07 GMT"
   }
  ],
  "tonight": [
@@ -728,7 +781,7 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "TOR -1.5",
+   "spread": "WSH -1.5",
    "score": 4.25,
    "tags": [
     "Serré"
@@ -894,6 +947,18 @@
   ],
   "news": [
    {
+    "title": "Luka Doncic scores 39, Lakers hold off Pacers 109-108 for their 5th straight victory",
+    "text": "— Luka Doncic scored 39 points, Walker Kessler added 17 points and a season-high 20 rebounds, and the Los Angeles Lakers held off the Indiana Pacers 109-108 Monday night for their fifth straight...",
+    "date": "2026-12-22T05:46",
+    "url": "http://www.espn.com/nba/recap?gameId=401910167"
+   },
+   {
+    "title": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
+    "text": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
+    "date": "2026-12-22T05:55",
+    "url": "https://www.espn.com/video/clip/_/id/50855302/game-highlights"
+   },
+   {
     "title": "Lakers might mount legal challenge amid RSN's possible closure",
     "text": "The Lakers might be considering a legal challenge against its regional sports network, which could be shuttered by its parent company at the end of December.",
     "date": "2026-12-21T20:09",
@@ -928,18 +993,6 @@
     "text": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\"",
     "date": "2026-12-20T19:06",
     "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory"
-   },
-   {
-    "title": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-    "text": "Los Angeles Lakers vs. Denver Nuggets: Game Highlights",
-    "date": "2026-12-20T05:22",
-    "url": "https://www.espn.com/video/clip/_/id/50835099/game-highlights"
-   },
-   {
-    "title": "Reaves scores 27, Lakers beat Nuggets without Doncic, 114-106",
-    "text": "— Austin Reaves scored 27 points, and the short-handed Los Angeles Lakers spoiled the debut of three Denver players with a 114-106 win over the Nuggets on Saturday night.",
-    "date": "2026-12-20T05:03",
-    "url": "http://www.espn.com/nba/recap?gameId=401910148"
    }
   ],
   "injuries": [
@@ -953,5 +1006,45 @@
    }
   ]
  },
- "analysts": []
+ "analysts": [
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "The NBA tightened its rules…and it’s glorious",
+   "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
+   "date": "2026-11-01T18:57",
+   "text": "Use our code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  }
+ ]
 }
