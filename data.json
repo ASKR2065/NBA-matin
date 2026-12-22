@@ -1,6 +1,6 @@
 {
  "night": "2026-12-21",
- "built": "2026-12-22T11:21Z",
+ "built": "2026-12-22T12:56Z",
  "games": [
   {
    "id": "401910164",
@@ -631,6 +631,20 @@
  ],
  "espn": [
   {
+   "title": "NBA All-Value Team: 15 players wildly outperforming their deals",
+   "text": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+   "date": "2026-12-22T12:44",
+   "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team",
+   "shams": false
+  },
+  {
+   "title": "The NBA's most fearsome duo? It might be Wembanyama and the backboard",
+   "text": "San Antonio's 7-foot-4 superstar has found a new way to torment NBA defenses.",
+   "date": "2026-12-22T12:02",
+   "url": "https://www.espn.com/nba/story/_/id/50849599/spurs-wembanyama-backboard-self-alley-oop",
+   "shams": false
+  },
+  {
    "title": "Los Angeles plays Denver, looks for 6th straight win",
    "text": "Denver Nuggets (15-12, eighth in the Western Conference) vs. Los Angeles Lakers (23-6, second in the Western Conference)",
    "date": "2026-12-22T09:44",
@@ -699,23 +713,15 @@
    "date": "2026-12-22T06:09",
    "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
    "shams": false
-  },
-  {
-   "title": "Rui Hachimura shines in return to Los Angeles as Nuggets roll past Clippers 126-88",
-   "text": "— Rui Hachimura scored 23 points against his former team and Jamal Murray added 15 as the new-look Denver Nuggets rolled to an easy 126-88 victory over the Los Angeles Clippers on Monday.",
-   "date": "2026-12-22T06:05",
-   "url": "http://www.espn.com/nba/recap?gameId=401910168",
-   "shams": false
-  },
-  {
-   "title": "Denver Nuggets vs. LA Clippers: Game Highlights",
-   "text": "Denver Nuggets vs. LA Clippers: Game Highlights",
-   "date": "2026-12-22T06:03",
-   "url": "https://www.espn.com/video/clip/_/id/50855428/game-highlights",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Programme EuroLeague de la semaine : Paris doit se relancer avant Noël",
+   "url": "https://trashtalk.co/2026/12/22/programme-euroleague-de-la-semaine-paris-doit-se-relancer-avant-noel/",
+   "text": "Paris doit s’offrir un joli Noël !Cet article \"Programme EuroLeague de la semaine : Paris doit se relancer avant Noël\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 13:44:00 GMT"
+  },
   {
    "title": "Aaron Gordon : « Je ferai en sorte de battre Denver à chaque fois que j’en aurai l’occasion »",
    "url": "https://trashtalk.co/2026/12/22/aaron-gordon-je-ferai-en-sorte-de-battre-denver-a-chaque-fois-que-jen-aurai-loccasion/",
@@ -745,12 +751,6 @@
    "url": "https://trashtalk.co/2026/12/22/nike-et-kevin-durant-cest-termine/",
    "text": "Un véritable tremblement de terre a eu lieu dans la sphère business NBA : Nike a décidé de couper les ponts avec Kevin Durant !Cet article \"Nike et Kevin Durant, c’est terminé !\" est apparu en premier sur TrashTalk.",
    "date": "Tue, 22 Dec 2026 08:04:09 GMT"
-  },
-  {
-   "title": "Highlights : les 30 points de Dylan Harper face aux Bucks",
-   "url": "https://trashtalk.co/2026/12/22/highlights-les-30-points-de-dylan-harper-face-aux-bucks/",
-   "text": "Saviez-vous que ce jeune avait un talent dingue ?Cet article \"Highlights : les 30 points de Dylan Harper face aux Bucks\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 07:43:55 GMT"
   }
  ],
  "tonight": [
@@ -815,8 +815,8 @@
    "tv": [
     "NBC"
    ],
-   "spread": "OKC -2.5",
-   "score": 5.71,
+   "spread": "OKC -1.5",
+   "score": 5.91,
    "tags": [
     "Serré",
     "Diffusé aux US"
@@ -947,6 +947,12 @@
   ],
   "news": [
    {
+    "title": "NBA All-Value Team: 15 players wildly outperforming their deals",
+    "text": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
+    "date": "2026-12-22T12:44",
+    "url": "https://www.espn.com/nba/story/_/id/50851057/lebron-luka-klay-all-value-team"
+   },
+   {
     "title": "Los Angeles plays Denver, looks for 6th straight win",
     "text": "Denver Nuggets (15-12, eighth in the Western Conference) vs. Los Angeles Lakers (23-6, second in the Western Conference)",
     "date": "2026-12-22T09:44",
@@ -987,12 +993,6 @@
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
     "date": "2026-12-22T05:27",
     "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
-   },
-   {
-    "title": "Anthony Edwards uses his dog's Instagram to troll Luka Doncic",
-    "text": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
-    "date": "2026-12-20T23:00",
-    "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
    }
   ],
   "injuries": [
