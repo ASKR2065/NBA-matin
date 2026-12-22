@@ -1,6 +1,6 @@
 {
  "night": "2026-12-21",
- "built": "2026-12-22T06:32Z",
+ "built": "2026-12-22T11:21Z",
  "games": [
   {
    "id": "401910164",
@@ -631,6 +631,69 @@
  ],
  "espn": [
   {
+   "title": "Los Angeles plays Denver, looks for 6th straight win",
+   "text": "Denver Nuggets (15-12, eighth in the Western Conference) vs. Los Angeles Lakers (23-6, second in the Western Conference)",
+   "date": "2026-12-22T09:44",
+   "url": "http://www.espn.com/nba/preview?gameId=401910184",
+   "shams": false
+  },
+  {
+   "title": "Philadelphia faces Houston in non-conference matchup",
+   "text": "Houston Rockets (21-8, third in the Western Conference) vs. Philadelphia 76ers (19-10, third in the Eastern Conference)",
+   "date": "2026-12-22T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910179",
+   "shams": false
+  },
+  {
+   "title": "Powell leads Chicago against Miami after 40-point showing",
+   "text": "Chicago Bulls (12-17, 10th in the Eastern Conference) vs. Miami Heat (20-9, second in the Eastern Conference)",
+   "date": "2026-12-22T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910177",
+   "shams": false
+  },
+  {
+   "title": "Orlando takes on conference foe Charlotte",
+   "text": "Charlotte Hornets (10-18, 13th in the Eastern Conference) vs. Orlando Magic (15-13, sixth in the Eastern Conference)",
+   "date": "2026-12-22T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910173",
+   "shams": false
+  },
+  {
+   "title": "New York hosts Utah on home skid",
+   "text": "Utah Jazz (7-23, 13th in the Western Conference) vs. New York Knicks (15-14, seventh in the Eastern Conference)",
+   "date": "2026-12-22T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910178",
+   "shams": false
+  },
+  {
+   "title": "Booker leads Phoenix against Indiana after 40-point outing",
+   "text": "Indiana Pacers (12-17, 11th in the Eastern Conference) vs. Phoenix Suns (15-14, 11th in the Western Conference)",
+   "date": "2026-12-22T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910183",
+   "shams": false
+  },
+  {
+   "title": "San Antonio takes on Brooklyn, aims for 4th straight road win",
+   "text": "San Antonio Spurs (25-6, first in the Western Conference) vs. Brooklyn Nets (11-18, 12th in the Eastern Conference)",
+   "date": "2026-12-22T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910176",
+   "shams": false
+  },
+  {
+   "title": "Milwaukee hosts Minnesota, aims to break home slide",
+   "text": "Minnesota Timberwolves (20-10, fourth in the Western Conference) vs. Milwaukee Bucks (5-26, 15th in the Eastern Conference)",
+   "date": "2026-12-22T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910181",
+   "shams": false
+  },
+  {
+   "title": "Celtics play the Trail Blazers on 10-game win streak",
+   "text": "Portland Trail Blazers (17-12, seventh in the Western Conference) vs. Boston Celtics (21-8, first in the Eastern Conference)",
+   "date": "2026-12-22T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910175",
+   "shams": false
+  },
+  {
    "title": "Which NBA players have the most triple-doubles of all time?",
    "text": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
    "date": "2026-12-22T06:09",
@@ -650,107 +713,44 @@
    "date": "2026-12-22T06:03",
    "url": "https://www.espn.com/video/clip/_/id/50855428/game-highlights",
    "shams": false
-  },
-  {
-   "title": "Luka Doncic scores 39, Lakers hold off Pacers 109-108 for their 5th straight victory",
-   "text": "— Luka Doncic scored 39 points, Walker Kessler added 17 points and a season-high 20 rebounds, and the Los Angeles Lakers held off the Indiana Pacers 109-108 Monday night for their fifth straight...",
-   "date": "2026-12-22T05:46",
-   "url": "http://www.espn.com/nba/recap?gameId=401910167",
-   "shams": false
-  },
-  {
-   "title": "Josh Giddey records 35th career triple-double",
-   "text": "With 14 points, 14 assists and 10 rebounds in the Chicago Bulls' loss, Josh Giddey notches his fourth triple-double of the season.",
-   "date": "2026-12-22T05:41",
-   "url": "https://www.espn.com/video/clip/_/id/50855318/josh-giddey-records-35th-career-triple-double",
-   "shams": false
-  },
-  {
-   "title": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
-   "text": "Indiana Pacers vs. Los Angeles Lakers: Game Highlights",
-   "date": "2026-12-22T05:55",
-   "url": "https://www.espn.com/video/clip/_/id/50855302/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Giannis hilariously breaks down the math he'd need to catch Klay's 3-point record",
-   "text": "Giannis hilariously breaks down the math he'd need to catch Klay's 3-point record",
-   "date": "2026-12-22T05:27",
-   "url": "https://www.espn.com/video/clip/_/id/50855237/giannis-hilariously-breaks-math-need-catch-klay-3-point-record",
-   "shams": false
-  },
-  {
-   "title": "Josh Hart warns 'trades will be made' if Knicks don't improve",
-   "text": "Josh Hart warned that if the Knicks, now a game away from .500 after falling at Cleveland on Monday, don't turn it around, \"trades will be made.\"",
-   "date": "2026-12-22T06:29",
-   "url": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-   "shams": false
-  },
-  {
-   "title": "Klay Thompson passes Ray Allen: The sharpshooter's journey to No. 3 all time",
-   "text": "The most dangerous off-ball shooter in NBA history just passed Ray Allen for third on the all-time 3s list.",
-   "date": "2026-12-22T04:49",
-   "url": "https://www.espn.com/nba/story/_/id/50678964/klay-thompson-3-pointer-list-ray-allen",
-   "shams": false
-  },
-  {
-   "title": "Memphis Grizzlies vs. New Orleans Pelicans: Game Highlights",
-   "text": "Memphis Grizzlies vs. New Orleans Pelicans: Game Highlights",
-   "date": "2026-12-22T04:04",
-   "url": "https://www.espn.com/video/clip/_/id/50854609/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Devin Booker's 40-point game helps to rally Suns past Timberwolves 119-113",
-   "text": "— Devin Booker had 40 points and seven assists on Monday night as the Phoenix Suns rallied late for their fifth straight win, beating the Minnesota Timberwolves 119-113.",
-   "date": "2026-12-22T04:00",
-   "url": "http://www.espn.com/nba/recap?gameId=401910164",
-   "shams": false
-  },
-  {
-   "title": "Coward's 18 points and Memphis' defensive play lift the Grizzlies to a 102-90 win over the Pelicans",
-   "text": "— Cedric Coward hit four 3-pointers on his way to scoring 18 points, Cam Spencer added 14 points, and the Memphis Grizzlies used swarming defense to grind out a 102-90 victory over the reeling New Orleans Pelicans on Monday night.",
-   "date": "2026-12-22T03:47",
-   "url": "http://www.espn.com/nba/recap?gameId=401910165",
-   "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Résumé NBA de la nuit : Devin Booker est en feu, 40 points face aux Wolves",
-   "url": "https://trashtalk.co/2026/12/22/resume-nba-de-la-nuit-devin-booker-est-en-feu-40-points-face-aux-wolves/",
-   "text": "Cinq derniers matchs de très haut niveau pour le BookCet article \"Résumé NBA de la nuit : Devin Booker est en feu, 40 points face aux Wolves\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 07:21:18 GMT"
+   "title": "Aaron Gordon : « Je ferai en sorte de battre Denver à chaque fois que j’en aurai l’occasion »",
+   "url": "https://trashtalk.co/2026/12/22/aaron-gordon-je-ferai-en-sorte-de-battre-denver-a-chaque-fois-que-jen-aurai-loccasion/",
+   "text": "Déterminé, le client. Cet article \"Aaron Gordon : « Je ferai en sorte de battre Denver à chaque fois que j’en aurai l’occasion »\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 11:54:34 GMT"
   },
   {
-   "title": "La nuit des Français en NBA : Tidjane Salaün bat un record historique des Hornets",
-   "url": "https://trashtalk.co/2026/12/22/la-nuit-des-francais-en-nba-tidjane-salaun-bat-un-record-historique-des-hornets/",
-   "text": "Le Français s’offre un beau cadeau pour Noël !Cet article \"La nuit des Français en NBA : Tidjane Salaün bat un record historique des Hornets\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 06:50:14 GMT"
+   "title": "Jaylen Brown après la 5e défaite en 6 matchs des Sixers : « Je pense que c’est un manque d’engagement »",
+   "url": "https://trashtalk.co/2026/12/22/jaylen-brown-apres-la-5e-defaite-en-6-matchs-des-sixers-je-pense-que-cest-un-manque-dengagement/",
+   "text": "Les défaite s’enchaînent à PhillyCet article \"Jaylen Brown après la 5e défaite en 6 matchs des Sixers : « Je pense que c’est un manque d’engagement »\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 10:15:51 GMT"
   },
   {
-   "title": "Programme NBA : sans Wemby, les Spurs reçoivent les Bucks",
-   "url": "https://trashtalk.co/2026/12/21/programme-nba-sans-wemby-les-spurs-recoivent-les-bucks/",
-   "text": "Le duel à distance continueCet article \"Programme NBA : sans Wemby, les Spurs reçoivent les Bucks\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 21 Dec 2026 20:09:43 GMT"
+   "title": "Klay Thompson atteint les 3000 tirs à 3-points réussis en carrière !",
+   "url": "https://trashtalk.co/2026/12/22/klay-thompson-atteint-les-3000-tirs-a-3-points-reussis-en-carriere/",
+   "text": "Splash splash !Cet article \"Klay Thompson atteint les 3000 tirs à 3-points réussis en carrière !\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 09:39:56 GMT"
   },
   {
-   "title": "Manu Ginobili, Tony Parker et Carmelo Anthony dans la cuvée 2027 du Hall of Fame FIBA",
-   "url": "https://trashtalk.co/2026/12/21/manu-ginobili-tony-parker-et-carmelo-anthony-dans-la-cuvee-2027-du-hall-of-fame-fiba/",
-   "text": "Légendes !Cet article \"Manu Ginobili, Tony Parker et Carmelo Anthony dans la cuvée 2027 du Hall of Fame FIBA\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 21 Dec 2026 18:29:16 GMT"
+   "title": "Encore une défaite pour les Knicks : « À cinq matchs d’une situation critique »",
+   "url": "https://trashtalk.co/2026/12/22/encore-une-defaite-pour-les-knicks-a-cinq-matchs-dune-situation-critique/",
+   "text": "« Tu vois, là, ça pue le bousin »Cet article \"Encore une défaite pour les Knicks : « À cinq matchs d’une situation critique »\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 08:47:00 GMT"
   },
   {
-   "title": "Jalen Brunson et Karl-Anthony Towns, seuls joueurs intouchables chez les Knicks ?",
-   "url": "https://trashtalk.co/2026/12/21/jalen-brunson-et-karl-anthony-towns-seuls-joueurs-intouchables-chez-les-knicks/",
-   "text": "Alors que les Knicks connaissent une grosse gueule de bois après leur titre NBA, ça pourrait bouger à New York selon les insiders…Cet article \"Jalen Brunson et Karl-Anthony Towns, seuls joueurs intouchables chez les Knic",
-   "date": "Mon, 21 Dec 2026 18:17:25 GMT"
+   "title": "Nike et Kevin Durant, c’est terminé !",
+   "url": "https://trashtalk.co/2026/12/22/nike-et-kevin-durant-cest-termine/",
+   "text": "Un véritable tremblement de terre a eu lieu dans la sphère business NBA : Nike a décidé de couper les ponts avec Kevin Durant !Cet article \"Nike et Kevin Durant, c’est terminé !\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 08:04:09 GMT"
   },
   {
-   "title": "Tyler Herro, Gary Trent Jr., Kel’el Ware : chez les Bucks, la trade deadline pourrait être agitée…",
-   "url": "https://trashtalk.co/2026/12/21/tyler-herro-gary-trent-jr-kelel-ware-chez-les-bucks-la-trade-deadline-pourrait-etre-agitee/",
-   "text": "Winter is coming… Cet article \"Tyler Herro, Gary Trent Jr., Kel’el Ware : chez les Bucks, la trade deadline pourrait être agitée…\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 21 Dec 2026 17:08:24 GMT"
+   "title": "Highlights : les 30 points de Dylan Harper face aux Bucks",
+   "url": "https://trashtalk.co/2026/12/22/highlights-les-30-points-de-dylan-harper-face-aux-bucks/",
+   "text": "Saviez-vous que ce jeune avait un talent dingue ?Cet article \"Highlights : les 30 points de Dylan Harper face aux Bucks\" est apparu en premier sur TrashTalk.",
+   "date": "Tue, 22 Dec 2026 07:43:55 GMT"
   }
  ],
  "tonight": [
@@ -947,6 +947,12 @@
   ],
   "news": [
    {
+    "title": "Los Angeles plays Denver, looks for 6th straight win",
+    "text": "Denver Nuggets (15-12, eighth in the Western Conference) vs. Los Angeles Lakers (23-6, second in the Western Conference)",
+    "date": "2026-12-22T09:44",
+    "url": "http://www.espn.com/nba/preview?gameId=401910184"
+   },
+   {
     "title": "Luka Doncic scores 39, Lakers hold off Pacers 109-108 for their 5th straight victory",
     "text": "— Luka Doncic scored 39 points, Walker Kessler added 17 points and a season-high 20 rebounds, and the Los Angeles Lakers held off the Indiana Pacers 109-108 Monday night for their fifth straight...",
     "date": "2026-12-22T05:46",
@@ -987,12 +993,6 @@
     "text": "The Minnesota Timberwolves star used his dog's Instagram page to troll Los Angeles Lakers star Luka Doncic.",
     "date": "2026-12-20T23:00",
     "url": "https://www.espn.com/nba/story/_/id/50841199/anthony-edwards-luka-doncic-trash-talk"
-   },
-   {
-    "title": "Short-handed Lakers, 'a very connected group,' close road trip by topping Nuggets",
-    "text": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\"",
-    "date": "2026-12-20T19:06",
-    "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory"
    }
   ],
   "injuries": [
@@ -1007,6 +1007,45 @@
   ]
  },
  "analysts": [
+  {
+   "title": "Trade Jokic?! $360M Nuggets Trap",
+   "url": "https://www.youtube.com/shorts/p_F09ckZpR4",
+   "date": "2026-12-22T06:10",
+   "text": "Is Denver just rearranging deck chairs on the Titanic by making the Aaron Gordon trade?\n\nAndrew Sharp: \"Watching Giannis dominate in Miami this year makes me wonder whether just a fresh start could be exactly what Jokic needs to extend his ",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Hard to Believe Jon Horst Still Has His Job",
+   "url": "https://www.youtube.com/shorts/-YXMMxQA45s",
+   "date": "2026-12-22T03:11",
+   "text": "Hard to believe Jon Horst still has his job.\n\nAndrew Sharp: \"I don't imagine he will for very much longer, because he has to take the fall for what now detonates basically a decade of Bucks basketball.\"\n\n#Shorts #NBA #Bucks #MilwaukeeBucks ",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "AD to Boston? Bad Idea",
+   "url": "https://www.youtube.com/shorts/EFFD-esMd9E",
+   "date": "2026-12-20T00:10",
+   "text": "Anthony Davis to the Celtics is a terrible idea. It's a terrible, terrible match from an asset standpoint.\n\n#Shorts #NBA #Celtics #AnthonyDavis #BostonCeltics #NBATrade",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
   {
    "title": "One change made Wemby historically dominant",
    "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
