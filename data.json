@@ -1,6 +1,6 @@
 {
  "night": "2026-12-22",
- "built": "2026-12-23T14:50Z",
+ "built": "2026-12-23T16:50Z",
  "games": [
   {
    "id": "401910169",
@@ -224,6 +224,13 @@
  ],
  "espn": [
   {
+   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+   "date": "2026-12-23T15:26",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "shams": false
+  },
+  {
    "title": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
    "text": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
    "date": "2026-12-23T14:05",
@@ -299,16 +306,15 @@
    "date": "2026-12-23T06:04",
    "url": "https://www.espn.com/video/clip/_/id/50865072/game-highlights",
    "shams": false
-  },
-  {
-   "title": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
-   "text": "— Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams.",
-   "date": "2026-12-23T04:18",
-   "url": "http://www.espn.com/nba/recap?gameId=401910170",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "EuroLeague : notre top 5 joueurs all-time, depuis 2000 !",
+   "url": "https://trashtalk.co/2026/12/23/euroleague-notre-top-5-joueurs-all-time-depuis-2000/",
+   "text": "Attention le sujet qui fâche !Cet article \"EuroLeague : notre top 5 joueurs all-time, depuis 2000 !\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 23 Dec 2026 16:14:05 GMT"
+  },
   {
    "title": "Nathan Soliman : bilan de quatre premiers mois au plus haut niveau français",
    "url": "https://trashtalk.co/2026/12/23/nathan-soliman-bilan-de-quatre-premiers-mois-au-plus-haut-niveau-francais/",
@@ -338,12 +344,6 @@
    "url": "https://trashtalk.co/2026/12/23/resume-nba-de-la-nuit-sans-stephen-curry-les-warriors-ne-gagnent-toujours-pas/",
    "text": "C’est difficile là… Cet article \"Résumé NBA de la nuit : sans Stephen Curry, les Warriors ne gagnent toujours pas\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 23 Dec 2026 07:55:52 GMT"
-  },
-  {
-   "title": "Les Bucks virent leur GM, Jon Horst !",
-   "url": "https://trashtalk.co/2026/12/23/les-bucks-virent-leur-gm-jon-horst/",
-   "text": "Joyeux Noël, surtout… Cet article \"Les Bucks virent leur GM, Jon Horst !\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 23 Dec 2026 07:24:22 GMT"
   }
  ],
  "tonight": [
@@ -735,8 +735,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHX -3.5",
-   "score": 4.16,
+   "spread": "PHX -2.5",
+   "score": 4.36,
    "tags": [
     "Serré"
    ],
@@ -769,9 +769,10 @@
    "tv": [
     "Prime Video"
    ],
-   "spread": "LAL -4.5",
-   "score": 7.8,
+   "spread": "LAL -3.5",
+   "score": 8.0,
    "tags": [
+    "Serré",
     "Diffusé aux US",
     "Mon équipe"
    ],
@@ -804,8 +805,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DAL -6.5",
-   "score": 3.2,
+   "spread": "DAL -7.5",
+   "score": 3.0,
    "tags": [],
    "level": 1
   },
@@ -836,8 +837,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "GS -5.5",
-   "score": 3.29,
+   "spread": "GS -4.5",
+   "score": 3.49,
    "tags": [],
    "level": 1
   }
