@@ -1,6 +1,6 @@
 {
  "night": "2026-12-22",
- "built": "2026-12-23T05:46Z",
+ "built": "2026-12-23T06:32Z",
  "games": [
   {
    "id": "401910169",
@@ -121,6 +121,59 @@
     }
    ],
    "perfs": []
+  },
+  {
+   "id": "401910171",
+   "away": {
+    "abbr": "DAL",
+    "name": "Mavericks",
+    "full": "Dallas Mavericks",
+    "city": "Dallas",
+    "color": "#0064b1",
+    "alt": "#bbc4ca",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
+    "score": 128
+   },
+   "home": {
+    "abbr": "GS",
+    "name": "Warriors",
+    "full": "Golden State Warriors",
+    "city": "Golden State",
+    "color": "#fdb927",
+    "alt": "#1d428a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "score": 118
+   },
+   "note": 13.5,
+   "stars": 2,
+   "tags": [],
+   "ot": 0,
+   "replay": "https://www.nba.com/game/dal-vs-gsw-0022600422?watch",
+   "replay_kind": "game",
+   "highlights": null,
+   "clips": [
+    {
+     "title": "Charles Bassey gets up for the beautiful flush",
+     "url": "https://www.espn.com/video/clip/_/id/50864479/charles-bassey-gets-beautiful-flush",
+     "dur": 17
+    },
+    {
+     "title": "Daniel Gafford throws down powerful dunk",
+     "url": "https://www.espn.com/video/clip/_/id/50864480/daniel-gafford-throws-powerful-dunk",
+     "dur": 19
+    },
+    {
+     "title": "Zaccharie Risacher rocks the rim with jam",
+     "url": "https://www.espn.com/video/clip/_/id/50864485/zaccharie-risacher-rocks-rim-jam",
+     "dur": 18
+    },
+    {
+     "title": "Cooper Flagg knocks down a 3-pointer",
+     "url": "https://www.espn.com/video/clip/_/id/50864869/cooper-flagg-knocks-3-pointer",
+     "dur": 16
+    }
+   ],
+   "perfs": []
   }
  ],
  "moves": [
@@ -170,6 +223,20 @@
   }
  ],
  "espn": [
+  {
+   "title": "Cooper Flagg has 29 points to lead Mavericks past Warriors without Curry",
+   "text": "— Cooper Flagg had 29 points, seven rebounds and seven assists a day after celebrating his 20th birthday, Zaccharie Risacher scored 20, and the Dallas Mavericks beat the undermanned Golden State Warriors missing Stephen Curry 128-118 on Tuesday night.",
+   "date": "2026-12-23T06:25",
+   "url": "http://www.espn.com/nba/recap?gameId=401910171",
+   "shams": false
+  },
+  {
+   "title": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
+   "text": "Dallas Mavericks vs. Golden State Warriors: Game Highlights",
+   "date": "2026-12-23T06:04",
+   "url": "https://www.espn.com/video/clip/_/id/50865072/game-highlights",
+   "shams": false
+  },
   {
    "title": "Pistons beat the Thunder 127-117 in a matchup of short-handed teams",
    "text": "— Duncan Robinson scored 22 points, Daniss Jenkins had 21 and the Detroit Pistons beat the Oklahoma City Thunder 127-117 on Tuesday night in a matchup of short-handed teams.",
@@ -239,23 +306,21 @@
    "date": "2026-12-22T22:39",
    "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
    "shams": false
-  },
-  {
-   "title": "Windy: Bucks facing brutal future after cap circumvention punishment",
-   "text": "Windy: Bucks facing brutal future after cap circumvention punishment ",
-   "date": "2026-12-22T21:57",
-   "url": "https://www.espn.com/video/clip/_/id/50861798/bucks-facing-brutal-future-cap-circumvention-punishment",
-   "shams": false
-  },
-  {
-   "title": "Where to watch 2026 NBA 'Dunk the Halls' Christmas game",
-   "text": "Here's what to know about the animated showdown between the Knicks and Spurs.",
-   "date": "2026-12-22T21:19",
-   "url": "https://www.espn.com/nba/story/_/id/50861200/where-watch-2026-nba-dunk-halls-christmas-game",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Les Bucks virent leur GM, Jon Horst !",
+   "url": "https://trashtalk.co/2026/12/23/les-bucks-virent-leur-gm-jon-horst/",
+   "text": "Joyeux Noël, surtout… Cet article \"Les Bucks virent leur GM, Jon Horst !\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 23 Dec 2026 07:24:22 GMT"
+  },
+  {
+   "title": "Officiel : Las Vegas rejoindra la NBA en 2029 !",
+   "url": "https://trashtalk.co/2026/12/23/officiel-las-vegas-rejoindra-la-nba-en-2029/",
+   "text": "SIN CITY BABY ! Cet article \"Officiel : Las Vegas rejoindra la NBA en 2029 !\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 23 Dec 2026 07:05:11 GMT"
+  },
   {
    "title": "Programme NBA : Cooper Flagg contre Stephen Curry, c’est cette nuit !",
    "url": "https://trashtalk.co/2026/12/22/programme-nba-cooper-flagg-contre-stephen-curry-cest-cette-nuit/",
@@ -279,18 +344,6 @@
    "url": "https://trashtalk.co/2026/12/22/cest-quoi-la-futures-league-au-coeur-de-la-rupture-entre-kevin-durant-et-nike/",
    "text": "Zoom sur la « Futures League », pour mieux comprendre les dessous de la rupture entre Kevin Durant et son équipementier Nike.Cet article \"C’est quoi la « Futures League », au cœur de la rupture entre Kevin Durant et Nike",
    "date": "Tue, 22 Dec 2026 17:41:32 GMT"
-  },
-  {
-   "title": "Programme EuroLeague de la semaine : Paris doit se relancer avant Noël",
-   "url": "https://trashtalk.co/2026/12/22/programme-euroleague-de-la-semaine-paris-doit-se-relancer-avant-noel/",
-   "text": "Paris doit s’offrir un joli Noël !Cet article \"Programme EuroLeague de la semaine : Paris doit se relancer avant Noël\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 13:44:00 GMT"
-  },
-  {
-   "title": "Aaron Gordon : « Je ferai en sorte de battre Denver à chaque fois que j’en aurai l’occasion »",
-   "url": "https://trashtalk.co/2026/12/22/aaron-gordon-je-ferai-en-sorte-de-battre-denver-a-chaque-fois-que-jen-aurai-loccasion/",
-   "text": "Déterminé, le client. Cet article \"Aaron Gordon : « Je ferai en sorte de battre Denver à chaque fois que j’en aurai l’occasion »\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 11:54:34 GMT"
   }
  ],
  "tonight": [
@@ -735,7 +788,7 @@
     "alt": "#bbc4ca",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
     "score": 0,
-    "record": "16-11"
+    "record": "17-11"
    },
    "home": {
     "abbr": "SAC",
@@ -752,7 +805,7 @@
     "NBA League Pass"
    ],
    "spread": "DAL -5.5",
-   "score": 3.37,
+   "score": 3.4,
    "tags": [],
    "level": 1
   },
@@ -767,7 +820,7 @@
     "alt": "#1d428a",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
     "score": 0,
-    "record": "15-13"
+    "record": "15-14"
    },
    "home": {
     "abbr": "LAC",
@@ -784,7 +837,7 @@
     "NBA League Pass"
    ],
    "spread": "GS -4.5",
-   "score": 3.53,
+   "score": 3.49,
    "tags": [],
    "level": 1
   }
@@ -913,7 +966,7 @@
    {
     "title": "Which NBA father-son duos have the most points?",
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-    "date": "2026-12-22T15:00",
+    "date": "2026-12-23T06:16",
     "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
    }
   ],
