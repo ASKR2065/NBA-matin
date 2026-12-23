@@ -1,6 +1,6 @@
 {
  "night": "2026-12-22",
- "built": "2026-12-23T11:21Z",
+ "built": "2026-12-23T12:37Z",
  "games": [
   {
    "id": "401910169",
@@ -224,6 +224,20 @@
  ],
  "espn": [
   {
+   "title": "NBA Power Rankings: The holiday wish list for every team",
+   "text": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
+   "date": "2026-12-23T12:16",
+   "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team",
+   "shams": false
+  },
+  {
+   "title": "Why Philly embraced LeBron -- and how it compares to L.A.",
+   "text": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A.",
+   "date": "2026-12-23T12:22",
+   "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la",
+   "shams": false
+  },
+  {
    "title": "Los Angeles faces Golden State, aims to break home losing streak",
    "text": "Golden State Warriors (15-14, 10th in the Western Conference) vs. Los Angeles Clippers (5-23, 14th in the Western Conference)",
    "date": "2026-12-23T07:43",
@@ -292,23 +306,15 @@
    "date": "2026-12-23T03:53",
    "url": "https://www.espn.com/video/clip/_/id/50864388/game-highlights",
    "shams": false
-  },
-  {
-   "title": "Dybantsa and George each score 23 points as the Wizards beat the Raptors 109-102",
-   "text": "— AJ Dybantsa and Kyshawn George each scored 23 points, and the Washington Wizards beat the Toronto Raptors 109-102 on Tuesday night.",
-   "date": "2026-12-23T03:13",
-   "url": "http://www.espn.com/nba/recap?gameId=401910169",
-   "shams": false
-  },
-  {
-   "title": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-   "text": "Toronto Raptors vs. Washington Wizards: Game Highlights",
-   "date": "2026-12-23T03:06",
-   "url": "https://www.espn.com/video/clip/_/id/50864032/game-highlights",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Les punchlines de la semaine : LeBron James, Luka Doncic… qui a eu la plus grande bouche ?",
+   "url": "https://trashtalk.co/2026/12/23/les-punchlines-de-la-semaine-lebron-james-luka-doncic-qui-a-eu-la-plus-grande-bouche/",
+   "text": "Alors, qui a parlé le plus fort ?Cet article \"Les punchlines de la semaine : LeBron James, Luka Doncic… qui a eu la plus grande bouche ?\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 23 Dec 2026 13:17:48 GMT"
+  },
   {
    "title": "Après la rupture entre Kevin Durant et Nike, LeBron James se retire du projet « Futures League »",
    "url": "https://trashtalk.co/2026/12/23/apres-la-rupture-entre-kevin-durant-et-nike-lebron-james-se-retire-du-projet-futures-league/",
@@ -338,12 +344,6 @@
    "url": "https://trashtalk.co/2026/12/23/officiel-las-vegas-rejoindra-la-nba-en-2029/",
    "text": "SIN CITY BABY ! Cet article \"Officiel : Las Vegas rejoindra la NBA en 2029 !\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 23 Dec 2026 07:05:11 GMT"
-  },
-  {
-   "title": "Programme NBA : Cooper Flagg contre Stephen Curry, c’est cette nuit !",
-   "url": "https://trashtalk.co/2026/12/22/programme-nba-cooper-flagg-contre-stephen-curry-cest-cette-nuit/",
-   "text": "Le Programme NBA !Cet article \"Programme NBA : Cooper Flagg contre Stephen Curry, c’est cette nuit !\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 22 Dec 2026 18:26:37 GMT"
   }
  ],
  "tonight": [
@@ -637,8 +637,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MEM -6.5",
-   "score": 3.82,
+   "spread": "MEM -7.5",
+   "score": 3.62,
    "tags": [],
    "level": 1
   },
@@ -836,8 +836,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "GS -5.5",
-   "score": 3.29,
+   "spread": "GS -4.5",
+   "score": 3.49,
    "tags": [],
    "level": 1
   }
@@ -922,6 +922,18 @@
   ],
   "news": [
    {
+    "title": "NBA Power Rankings: The holiday wish list for every team",
+    "text": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
+    "date": "2026-12-23T12:16",
+    "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
+   },
+   {
+    "title": "Why Philly embraced LeBron -- and how it compares to L.A.",
+    "text": "Philly's embrace of LeBron James has been immediate -- a stark contrast to his lukewarm relationship to L.A.",
+    "date": "2026-12-23T12:22",
+    "url": "https://www.espn.com/nba/story/_/id/50859833/why-philly-embraced-lebron-how-compares-la"
+   },
+   {
     "title": "NBA All-Value Team: 15 players wildly outperforming their deals",
     "text": "Bobby Marks selects a roster made exclusively of players producing far beyond their contract numbers.",
     "date": "2026-12-22T15:39",
@@ -956,18 +968,6 @@
     "text": "Twenty NBA teams have seen their points-per-game average drop since the open-world game was released.",
     "date": "2026-12-21T15:20",
     "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
-   },
-   {
-    "title": "Los Angeles plays Indiana, seeks 5th straight win",
-    "text": "Indiana Pacers (12-16, 10th in the Eastern Conference) vs. Los Angeles Lakers (22-6, second in the Western Conference)",
-    "date": "2026-12-21T07:03",
-    "url": "http://www.espn.com/nba/preview?gameId=401910167"
-   },
-   {
-    "title": "Which NBA father-son duos have the most points?",
-    "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-    "date": "2026-12-23T06:37",
-    "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
    }
   ],
   "injuries": [
