@@ -1,6 +1,6 @@
 {
  "night": "2026-12-22",
- "built": "2026-12-23T12:37Z",
+ "built": "2026-12-23T14:50Z",
  "games": [
   {
    "id": "401910169",
@@ -224,6 +224,13 @@
  ],
  "espn": [
   {
+   "title": "LA Clippers turn fans' old jerseys into thousands of holiday stockings",
+   "text": "The LA Clippers created over 5,000 holiday stockings out of old jerseys that fans turned in at two games this season.",
+   "date": "2026-12-23T14:05",
+   "url": "https://www.espn.com/nba/story/_/id/50862918/la-clippers-old-jerseys-holiday-stockings",
+   "shams": false
+  },
+  {
    "title": "NBA Power Rankings: The holiday wish list for every team",
    "text": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
    "date": "2026-12-23T12:16",
@@ -299,16 +306,15 @@
    "date": "2026-12-23T04:18",
    "url": "http://www.espn.com/nba/recap?gameId=401910170",
    "shams": false
-  },
-  {
-   "title": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
-   "text": "Detroit Pistons vs. Oklahoma City Thunder: Game Highlights",
-   "date": "2026-12-23T03:53",
-   "url": "https://www.espn.com/video/clip/_/id/50864388/game-highlights",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Nathan Soliman : bilan de quatre premiers mois au plus haut niveau français",
+   "url": "https://trashtalk.co/2026/12/23/nathan-soliman-bilan-de-quatre-premiers-mois-au-plus-haut-niveau-francais/",
+   "text": "Le futur, c’est lui.Cet article \"Nathan Soliman : bilan de quatre premiers mois au plus haut niveau français\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 23 Dec 2026 14:45:03 GMT"
+  },
   {
    "title": "Les punchlines de la semaine : LeBron James, Luka Doncic… qui a eu la plus grande bouche ?",
    "url": "https://trashtalk.co/2026/12/23/les-punchlines-de-la-semaine-lebron-james-luka-doncic-qui-a-eu-la-plus-grande-bouche/",
@@ -338,12 +344,6 @@
    "url": "https://trashtalk.co/2026/12/23/les-bucks-virent-leur-gm-jon-horst/",
    "text": "Joyeux Noël, surtout… Cet article \"Les Bucks virent leur GM, Jon Horst !\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 23 Dec 2026 07:24:22 GMT"
-  },
-  {
-   "title": "Officiel : Las Vegas rejoindra la NBA en 2029 !",
-   "url": "https://trashtalk.co/2026/12/23/officiel-las-vegas-rejoindra-la-nba-en-2029/",
-   "text": "SIN CITY BABY ! Cet article \"Officiel : Las Vegas rejoindra la NBA en 2029 !\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 23 Dec 2026 07:05:11 GMT"
   }
  ],
  "tonight": [
@@ -374,8 +374,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "ATL -1.5",
-   "score": 5.09,
+   "spread": "ATL -2.5",
+   "score": 4.89,
    "tags": [
     "Serré"
    ],
@@ -474,8 +474,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "BOS -9.5",
-   "score": 3.72,
+   "spread": "BOS -10.5",
+   "score": 3.52,
    "tags": [],
    "level": 1
   },
@@ -570,8 +570,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "NY -7.5",
-   "score": 3.0,
+   "spread": "NY -6.5",
+   "score": 3.2,
    "tags": [],
    "level": 1
   },
@@ -602,8 +602,8 @@
    "tv": [
     "Prime Video"
    ],
-   "spread": "HOU -6.5",
-   "score": 5.46,
+   "spread": "HOU -5.5",
+   "score": 5.66,
    "tags": [
     "Choc",
     "Diffusé aux US"
@@ -637,8 +637,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MEM -7.5",
-   "score": 3.62,
+   "spread": "MEM -6.5",
+   "score": 3.82,
    "tags": [],
    "level": 1
   },
@@ -804,8 +804,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DAL -5.5",
-   "score": 3.4,
+   "spread": "DAL -6.5",
+   "score": 3.2,
    "tags": [],
    "level": 1
   },
@@ -836,8 +836,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "GS -4.5",
-   "score": 3.49,
+   "spread": "GS -5.5",
+   "score": 3.29,
    "tags": [],
    "level": 1
   }
