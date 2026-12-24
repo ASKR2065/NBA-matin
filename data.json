@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-24T14:47Z",
+ "built": "2026-12-24T16:49Z",
  "games": [
   {
    "id": "401910175",
@@ -31,9 +31,9 @@
     "Remontée"
    ],
    "ot": 1,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
-   "highlights": null,
+   "replay": "https://www.nba.com/game/por-vs-bos-0022600426?watch",
+   "replay_kind": "game",
+   "highlights": "https://www.espn.com/video/clip/_/id/50870807/game-highlights",
    "clips": [
     {
      "title": "Baylor Scheierman knocks down the 3-pointer",
@@ -84,8 +84,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/uta-vs-nyk-0022600429?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -137,8 +137,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/dal-vs-sac-0022600436?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -202,8 +202,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/cha-vs-orl-0022600424?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -257,8 +257,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/den-vs-lal-0022600435?watch",
+   "replay_kind": "game",
    "highlights": "https://www.espn.com/video/clip/_/id/50871422/game-highlights",
    "clips": [
     {
@@ -322,8 +322,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/sas-vs-bkn-0022600427?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -387,8 +387,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/chi-vs-mia-0022600428?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -440,8 +440,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/gsw-vs-lac-0022600437?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -488,8 +488,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/okc-vs-nop-0022600433?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -536,8 +536,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/cle-vs-was-0022600425?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -591,8 +591,8 @@
     "Remontée"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/ind-vs-phx-0022600434?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -644,8 +644,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/min-vs-mil-0022600432?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -692,8 +692,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/det-vs-atl-0022600423?watch",
+   "replay_kind": "game",
    "highlights": "https://www.espn.com/video/clip/_/id/50870553/game-highlights",
    "clips": [
     {
@@ -740,8 +740,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/hou-vs-phi-0022600430?watch",
+   "replay_kind": "game",
    "highlights": "https://www.espn.com/video/clip/_/id/50870737/game-highlights",
    "clips": [
     {
@@ -793,8 +793,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/tor-vs-mem-0022600431?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -863,6 +863,20 @@
  ],
  "espn": [
   {
+   "title": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+   "text": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
+   "date": "2026-12-24T16:37",
+   "url": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike",
+   "shams": false
+  },
+  {
+   "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+   "text": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
+   "date": "2026-12-24T16:25",
+   "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+   "shams": false
+  },
+  {
    "title": "Kevin Durant: 'My heart is with Nike at all times'",
    "text": "Kevin Durant: 'My heart is with Nike at all times'",
    "date": "2026-12-24T14:25",
@@ -907,7 +921,7 @@
   {
    "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
    "text": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-   "date": "2026-12-24T08:08",
+   "date": "2026-12-24T16:24",
    "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
    "shams": false
   },
@@ -930,20 +944,6 @@
    "text": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
    "date": "2026-12-24T07:03",
    "url": "http://www.espn.com/nba/preview?gameId=401909097",
-   "shams": false
-  },
-  {
-   "title": "Boston hosts Miami in Christmas day action",
-   "text": "Miami Heat (20-10, second in the Eastern Conference) vs. Boston Celtics (22-8, first in the Eastern Conference)",
-   "date": "2026-12-24T07:02",
-   "url": "http://www.espn.com/nba/preview?gameId=401909098",
-   "shams": false
-  },
-  {
-   "title": "Warriors host the Nuggets in Christmas day action",
-   "text": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
-   "date": "2026-12-24T07:02",
-   "url": "http://www.espn.com/nba/preview?gameId=401909101",
    "shams": false
   }
  ],
@@ -1066,7 +1066,7 @@
    {
     "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
     "text": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-    "date": "2026-12-24T08:20",
+    "date": "2026-12-24T14:58",
     "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
    },
    {
