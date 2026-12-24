@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-24T11:21Z",
+ "built": "2026-12-24T12:45Z",
  "games": [
   {
    "id": "401910175",
@@ -831,6 +831,16 @@
  ],
  "shams": [
   {
+   "text": "Read @mcten's new piece on ESPN featuring Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history: https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "date": "2026-12-24T12:12",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2pbstnu27"
+  },
+  {
+   "text": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut Friday on Christmas Day against the Oklahoma City Thunder eight months to the day he tore his Achilles tendon, sources tell me and @mcten.",
+   "date": "2026-12-24T12:08",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2g4cfgf2g"
+  },
+  {
    "text": "LeBron James announces he is divesting his investment in youth basketball circuit Futures League. As expected, James remains with Nike.",
    "date": "2026-12-24T02:07",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5eyqa6f7t2a"
@@ -849,19 +859,37 @@
    "text": "The NBA's Board of Governors has unanimously approved the Las Vegas expansion franchise to Nancy Walton Laurie and her husband Bill Laurie at $13 billion for the team and new arena, starting in 2029-30.",
    "date": "2026-12-22T22:03",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5c2v3skp72q"
-  },
-  {
-   "text": "The NBA's Board of Governors has formally unanimously approved the Las Vegas expansion franchise, to Nancy Walton Laurie and her husband Bill Laurie at $13 billion for the team and new arena, starting in 2029-30.",
-   "date": "2026-12-22T22:02",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5c2lwayx42w"
-  },
-  {
-   "text": "Nike cuts ties with Durant, in talks with LeBron over competing youth circuit - via @ESPN App\nhttps://www.espn.com/nba/story/_/id/50851513/nike-terminates-partnership-rockets-star-kevin-durant",
-   "date": "2026-12-22T01:38",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n57whttz522w"
   }
  ],
  "espn": [
+  {
+   "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
+   "text": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
+   "date": "2026-12-24T12:38",
+   "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+   "shams": false
+  },
+  {
+   "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
+   "text": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
+   "date": "2026-12-24T11:52",
+   "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+   "shams": false
+  },
+  {
+   "title": "Donte DiVincenzo and one the fastest Achilles recoveries in NBA history",
+   "text": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
+   "date": "2026-12-24T12:00",
+   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "shams": false
+  },
+  {
+   "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
+   "text": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
+   "date": "2026-12-24T12:18",
+   "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+   "shams": true
+  },
   {
    "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
    "text": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
@@ -916,34 +944,6 @@
    "text": "Golden State Warriors vs. LA Clippers: Game Highlights",
    "date": "2026-12-24T06:23",
    "url": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
-   "text": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-   "date": "2026-12-24T08:20",
-   "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights",
-   "shams": false
-  },
-  {
-   "title": "Clippers spoil Stephen Curry's milestone night for their 6th victory of the season",
-   "text": "— Aaron Gordon scored 19 points in his second game for Los Angeles and the Clippers spoiled Stephen Curry's milestone night for their sixth victory of the season, beating the Golden State Warriors 114-109 on Wednesday.",
-   "date": "2026-12-24T06:14",
-   "url": "http://www.espn.com/nba/recap?gameId=401910186",
-   "shams": false
-  },
-  {
-   "title": "Cooper Flagg's 39 points, career-high 15 assists help Mavericks escape with 117-111 win over Kings",
-   "text": "— Cooper Flagg put up 39 points, 15 assists and seven rebounds and Caleb Martin had 26 points as the Dallas Mavericks defeated the Sacramento Kings 117-111 on Wednesday.",
-   "date": "2026-12-24T06:11",
-   "url": "http://www.espn.com/nba/recap?gameId=401910185",
-   "shams": false
-  },
-  {
-   "title": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
-   "text": "Dallas Mavericks vs. Sacramento Kings: Game Highlights",
-   "date": "2026-12-24T05:55",
-   "url": "https://www.espn.com/video/clip/_/id/50871433/game-highlights",
    "shams": false
   }
  ],
