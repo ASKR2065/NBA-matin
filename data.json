@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-24T12:45Z",
+ "built": "2026-12-24T14:47Z",
  "games": [
   {
    "id": "401910175",
@@ -31,8 +31,8 @@
     "Remontée"
    ],
    "ot": 1,
-   "replay": "https://www.nba.com/game/por-vs-bos-0022600426?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -84,8 +84,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/uta-vs-nyk-0022600429?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -137,8 +137,8 @@
    "stars": 4,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/dal-vs-sac-0022600436?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -202,8 +202,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/cha-vs-orl-0022600424?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -257,8 +257,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/den-vs-lal-0022600435?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50871422/game-highlights",
    "clips": [
     {
@@ -322,8 +322,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/sas-vs-bkn-0022600427?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -387,8 +387,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/chi-vs-mia-0022600428?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -440,8 +440,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/gsw-vs-lac-0022600437?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -488,8 +488,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/okc-vs-nop-0022600433?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -536,8 +536,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/cle-vs-was-0022600425?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -591,8 +591,8 @@
     "Remontée"
    ],
    "ot": 0,
-   "replay": "https://www.nba.com/game/ind-vs-phx-0022600434?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -644,8 +644,8 @@
    "stars": 2,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/min-vs-mil-0022600432?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -692,8 +692,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/det-vs-atl-0022600423?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50870553/game-highlights",
    "clips": [
     {
@@ -740,8 +740,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/hou-vs-phi-0022600430?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": "https://www.espn.com/video/clip/_/id/50870737/game-highlights",
    "clips": [
     {
@@ -793,8 +793,8 @@
    "stars": 1,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/tor-vs-mem-0022600431?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -863,9 +863,23 @@
  ],
  "espn": [
   {
+   "title": "Kevin Durant: 'My heart is with Nike at all times'",
+   "text": "Kevin Durant: 'My heart is with Nike at all times'",
+   "date": "2026-12-24T14:25",
+   "url": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s",
+   "shams": false
+  },
+  {
+   "title": "NBA on Christmas Day: 2026 schedule, where to watch",
+   "text": "Marquee NBA games are taking place on Christmas Day.",
+   "date": "2026-12-24T13:15",
+   "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
+   "shams": false
+  },
+  {
    "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
    "text": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
-   "date": "2026-12-24T12:38",
+   "date": "2026-12-24T13:02",
    "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
    "shams": false
   },
@@ -877,16 +891,16 @@
    "shams": false
   },
   {
-   "title": "Donte DiVincenzo and one the fastest Achilles recoveries in NBA history",
+   "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
    "text": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
-   "date": "2026-12-24T12:00",
+   "date": "2026-12-24T13:44",
    "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
    "shams": false
   },
   {
    "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
    "text": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
-   "date": "2026-12-24T12:18",
+   "date": "2026-12-24T13:43",
    "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
    "shams": true
   },
@@ -930,20 +944,6 @@
    "text": "Denver Nuggets (16-12, seventh in the Western Conference) vs. Golden State Warriors (15-14, 10th in the Western Conference)",
    "date": "2026-12-24T07:02",
    "url": "http://www.espn.com/nba/preview?gameId=401909101",
-   "shams": false
-  },
-  {
-   "title": "Tyrese Maxey puzzled as 76ers blown out again by Rockets",
-   "text": "The Sixers have lost six of their past seven games, and the most surprising part for Tyrese Maxey has been the way in which they are losing.",
-   "date": "2026-12-24T07:09",
-   "url": "https://www.espn.com/nba/story/_/id/50871531/tyrese-maxey-puzzled-76ers-blown-again-rockets",
-   "shams": false
-  },
-  {
-   "title": "Golden State Warriors vs. LA Clippers: Game Highlights",
-   "text": "Golden State Warriors vs. LA Clippers: Game Highlights",
-   "date": "2026-12-24T06:23",
-   "url": "https://www.espn.com/video/clip/_/id/50871498/game-highlights",
    "shams": false
   }
  ],
@@ -1119,6 +1119,19 @@
  },
  "analysts": [
   {
+   "title": "Steph vs LeBron at Age 38",
+   "url": "https://www.youtube.com/shorts/HoezEK-Xwxw",
+   "date": "2026-12-24T13:02",
+   "text": "My #1 Christmas wish: The Warriors make trades to bolster the roster around Stephen Curry.\n\n#Shorts #NBA #Warriors #StephCurry #LeBron",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
    "title": "Nick Nurse Gets Coal",
    "url": "https://www.youtube.com/shorts/ez6FpuZBKSc",
    "date": "2026-12-24T03:11",
@@ -1136,19 +1149,6 @@
    "url": "https://www.youtube.com/shorts/tZ75UEjHmxg",
    "date": "2026-12-24T00:33",
    "text": "Mikel Brown looks like he very well could be the future face of the franchise for the Brooklyn Nets. Small sample but these last six games have been amazing.\n\n#Shorts #NBA #Nets #BrooklynNets #MikelBrown",
-   "name": "Kevin O'Connor",
-   "show": "The Kevin O'Connor Show",
-   "fmt": "video",
-   "themes": [
-    "Jeunes",
-    "Transferts"
-   ]
-  },
-  {
-   "title": "I Was Wrong About Zuby",
-   "url": "https://www.youtube.com/shorts/AtftKnzrsYE",
-   "date": "2026-12-23T20:00",
-   "text": "I was wrong that Zuby Ejiofor wasn't the right choice for the Hawks!\n\nZuby has been absolutely incredible off the bench. And that block he had on 7-foot-3 Aday Mara is even further evidence that he's not too small to be exactly the backup 5",
    "name": "Kevin O'Connor",
    "show": "The Kevin O'Connor Show",
    "fmt": "video",
