@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-25T14:51Z",
+ "built": "2026-12-25T16:49Z",
  "games": [
   {
    "id": "401910175",
@@ -322,8 +322,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/games?date=2026-12-23",
-   "replay_kind": "day",
+   "replay": "https://www.nba.com/game/sas-vs-bkn-0022600427?watch",
+   "replay_kind": "game",
    "highlights": null,
    "clips": [
     {
@@ -856,6 +856,13 @@
  ],
  "espn": [
   {
+   "title": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+   "text": "Shaq-a-Claus gives the 'Inside the NBA' crew gifts",
+   "date": "2026-12-25T16:22",
+   "url": "https://www.espn.com/video/clip/_/id/50878670/shaq-claus-gives-nba-crew-gifts",
+   "shams": false
+  },
+  {
    "title": "How sustainable is Lakers' early-season success?",
    "text": "How sustainable is Lakers' early-season success?",
    "date": "2026-12-25T14:23",
@@ -931,13 +938,6 @@
    "date": "2026-12-25T07:02",
    "url": "http://www.espn.com/nba/preview?gameId=401910189",
    "shams": false
-  },
-  {
-   "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
-   "text": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
-   "date": "2026-12-25T05:29",
-   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
-   "shams": false
   }
  ],
  "trashtalk": [
@@ -1007,8 +1007,8 @@
     "ABC",
     "ESPN"
    ],
-   "spread": "SA -5.5",
-   "score": 5.53,
+   "spread": "SA -4.5",
+   "score": 5.72,
    "tags": [
     "Diffusé aux US"
    ],
@@ -1078,7 +1078,7 @@
     "ABC",
     "ESPN"
    ],
-   "spread": "PHI -1.5",
+   "spread": "LAL -1.5",
    "score": 8.5,
    "tags": [
     "Choc",
@@ -1167,14 +1167,6 @@
    "text": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
    "date": "2026-12-24T19:06",
    "ret": "2027-01-18"
-  },
-  {
-   "player": "Maliq Brown",
-   "team": "San Antonio Spurs",
-   "status": "Day-To-Day",
-   "text": "Brown (back) scored eight points (3-3 FG, 2-2 3Pt) and added a rebound across 10 minutes off the bench in Saturday's 102-98 preseason loss to the Suns.",
-   "date": "2026-12-22T16:11",
-   "ret": "2026-12-27"
   }
  ],
  "fav": {
