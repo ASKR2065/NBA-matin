@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-24T16:49Z",
+ "built": "2026-12-25T11:27Z",
  "games": [
   {
    "id": "401910175",
@@ -821,172 +821,173 @@
    "perfs": []
   }
  ],
- "moves": [
-  {
-   "date": "2026-12-20",
-   "team": "IND",
-   "text": "Signed G Blake Wesley to a rest-of-season contract.",
-   "heavy": false
-  }
- ],
+ "moves": [],
  "shams": [
+  {
+   "text": "Reporting for @SportsCenter @ Night on the New York Knicks and Karl-Anthony Towns reaching a $220 million extension on Christmas Eve ahead of NBA Finals rematch:",
+   "date": "2026-12-25T03:45",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5horwileu2l"
+  },
+  {
+   "text": "Lakers' Luka Doncic is out for Christmas Day against the Philadelphia 76ers due to a right quad contusion.",
+   "date": "2026-12-25T01:05",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5hfqsw3rq27"
+  },
+  {
+   "text": "BREAKING: New York Knicks All-Star Karl-Anthony Towns has agreed on a four-year, $220 million contract extension with the franchise through 2030-31, Jessica Holtz of CAA tells ESPN. The Knicks lock in their 2026 NBA championship star long term.",
+   "date": "2026-12-24T23:38",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5hb3p5sp72g"
+  },
+  {
+   "text": "Denver's DeMar DeRozan will be away from the Nuggets as both sides work through potentially parting ways, sources tell ESPN. DeRozan removed himself from Wednesday's win over the Lakers in LA and left the arena early after expressing frustration with role and play style multiple times this season.",
+   "date": "2026-12-24T23:21",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5ha6uir4u2q"
+  },
+  {
+   "text": "Reporting for NBA Today on Minnesota's Donte DiVincenzo returning in 244 days from a torn Achilles on Christmas Day -- and the latest on Anthony Edwards' rehab:",
+   "date": "2026-12-24T18:21",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5gpd2ocfx26"
+  },
   {
    "text": "Read @mcten's new piece on ESPN featuring Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history: https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
    "date": "2026-12-24T12:12",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2pbstnu27"
-  },
-  {
-   "text": "Minnesota Timberwolves guard Donte DiVincenzo will make his season debut Friday on Christmas Day against the Oklahoma City Thunder eight months to the day he tore his Achilles tendon, sources tell me and @mcten.",
-   "date": "2026-12-24T12:08",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2g4cfgf2g"
-  },
-  {
-   "text": "LeBron James announces he is divesting his investment in youth basketball circuit Futures League. As expected, James remains with Nike.",
-   "date": "2026-12-24T02:07",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5eyqa6f7t2a"
-  },
-  {
-   "text": "Sources: Embattled Bucks fire GM Jon Horst - via @ESPN App https://www.espn.com/nba/story/_/id/50862295/embattled-bucks-fire-gm-horst-10-seasons-sources-say",
-   "date": "2026-12-22T23:03",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5c65khesx2q"
-  },
-  {
-   "text": "Just in: The Milwaukee Bucks have fired suspended general manager Jon Horst after 18 years with the organization, sources tell ESPN. The Bucks are now starting a full search for the new GM immediately.",
-   "date": "2026-12-22T22:45",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5c4wwakx52q"
-  },
-  {
-   "text": "The NBA's Board of Governors has unanimously approved the Las Vegas expansion franchise to Nancy Walton Laurie and her husband Bill Laurie at $13 billion for the team and new arena, starting in 2029-30.",
-   "date": "2026-12-22T22:03",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5c2v3skp72q"
   }
  ],
  "espn": [
   {
-   "title": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-   "text": "Monica McNutt: Kevin Durant 'deserved a lot better' from Nike",
-   "date": "2026-12-24T16:37",
-   "url": "https://www.espn.com/video/clip/_/id/50874003/kevin-durant-deserved-lot-better-nike",
+   "title": "New Orleans faces Brooklyn, seeks to end 6-game slide",
+   "text": "New Orleans Pelicans (8-24, 13th in the Western Conference) vs. Brooklyn Nets (11-19, 13th in the Eastern Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910190",
    "shams": false
   },
   {
-   "title": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-   "text": "Vincent Goodwill: 'The vibes have been bad' for Knicks",
-   "date": "2026-12-24T16:25",
-   "url": "https://www.espn.com/video/clip/_/id/50873371/vibes-bad-knicks",
+   "title": "Dallas faces Phoenix, looks for 4th straight win",
+   "text": "Phoenix Suns (15-15, 11th in the Western Conference) vs. Dallas Mavericks (18-11, sixth in the Western Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910193",
    "shams": false
   },
   {
-   "title": "Kevin Durant: 'My heart is with Nike at all times'",
-   "text": "Kevin Durant: 'My heart is with Nike at all times'",
-   "date": "2026-12-24T14:25",
-   "url": "https://www.espn.com/video/clip/_/id/50872922/my-heart-nike-all-s",
+   "title": "Thompson, Pistons to visit Giddey, Bulls",
+   "text": "Detroit Pistons (17-13, fifth in the Eastern Conference) vs. Chicago Bulls (13-17, ninth in the Eastern Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910192",
    "shams": false
   },
   {
-   "title": "NBA on Christmas Day: 2026 schedule, where to watch",
-   "text": "Marquee NBA games are taking place on Christmas Day.",
-   "date": "2026-12-24T13:15",
-   "url": "https://www.espn.com/nba/story/_/id/50869310/nba-christmas-day-2026-schedule-where-watch",
+   "title": "Toronto faces Orlando, looks to end road slide",
+   "text": "Toronto Raptors (12-18, 11th in the Eastern Conference) vs. Orlando Magic (15-14, sixth in the Eastern Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910191",
    "shams": false
   },
   {
-   "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-   "text": "Stephen Curry returned with 32 points but was clearly hampered by a \"mysterious\" injury to his shooting elbow in the Warriors' loss to the Clippers.",
-   "date": "2026-12-24T13:02",
-   "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose",
+   "title": "Daniels, Hawks host the Hornets",
+   "text": "Charlotte Hornets (11-18, 12th in the Eastern Conference) vs. Atlanta Hawks (18-11, fourth in the Eastern Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910188",
    "shams": false
   },
   {
-   "title": "NBA on Christmas day: Key storylines, bold predictions, fantasy stats and more",
-   "text": "Here's everything you need to know about the five key NBA matchups on Christmas day, starting with Spurs-Knicks and ending with Nuggets-Warriors.",
-   "date": "2026-12-24T11:52",
-   "url": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
+   "title": "Coward and the Grizzlies visit conference foe Los Angeles",
+   "text": "Memphis Grizzlies (21-11, fifth in the Western Conference) vs. Los Angeles Clippers (6-23, 14th in the Western Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910194",
    "shams": false
   },
   {
-   "title": "Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history",
-   "text": "Wolves guard Donte DiVincenzo is set to return only eight months after crumbling to the court because of a torn Achilles. This is the story of how he fast-tracked his recovery -- and just in time.",
-   "date": "2026-12-24T13:44",
-   "url": "https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
+   "title": "Washington plays Portland in non-conference matchup",
+   "text": "Portland Trail Blazers (17-13, eighth in the Western Conference) vs. Washington Wizards (11-20, 14th in the Eastern Conference)",
+   "date": "2026-12-25T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910187",
    "shams": false
   },
   {
-   "title": "Sources: Timberwolves' Donte DiVincenzo to return on Christmas from torn Achilles",
-   "text": "Donte DiVincenzo will return to the Timberwolves' lineup against the Thunder on Christmas Day, eight months after suffering a torn Achilles, sources told ESPN.",
-   "date": "2026-12-24T13:43",
-   "url": "https://www.espn.com/nba/story/_/id/50872471/wolves-divincenzo-make-season-debut-christmas",
+   "title": "Jazz host the Pacers in non-conference play",
+   "text": "Indiana Pacers (13-17, 10th in the Eastern Conference) vs. Utah Jazz (8-23, 12th in the Western Conference)",
+   "date": "2026-12-25T07:02",
+   "url": "http://www.espn.com/nba/preview?gameId=401910189",
+   "shams": false
+  },
+  {
+   "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+   "text": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
+   "date": "2026-12-25T05:29",
+   "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers",
+   "shams": false
+  },
+  {
+   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+   "date": "2026-12-25T00:41",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "shams": false
+  },
+  {
+   "title": "Knicks lock up Karl-Anthony Towns with four-year, $220 million extension",
+   "text": "The reigning NBA champion Knicks and Karl-Anthony Towns agreed on a four-year, $220 million extension, securing one of the team's cornerstones through the 2030-31 season.",
+   "date": "2026-12-25T01:03",
+   "url": "https://www.espn.com/nba/story/_/id/50875713/knicks-lock-karl-anthony-towns-220-million-extension",
+   "shams": false
+  },
+  {
+   "title": "Sources: DeMar DeRozan, Nuggets exploring split amid frustration over his role",
+   "text": "Frustrated by his diminishing role, DeMar DeRozan isn't expected to rejoin the Nuggets in the near future while either a trade or release is explored, sources told ESPN.",
+   "date": "2026-12-25T01:56",
+   "url": "https://www.espn.com/nba/story/_/id/50875643/demar-derozan-nuggets-exploring-split-amid-reduced-role",
    "shams": true
-  },
-  {
-   "title": "Josh Hart calls for Knicks to reflect as New York falls to .500",
-   "text": "The Knicks are 15-15 and at square one in myriad ways ahead of a rematch with the league-leading Spurs on Christmas Day.",
-   "date": "2026-12-24T16:24",
-   "url": "https://www.espn.com/nba/story/_/id/50871633/hart-calls-knicks-reflect-new-york-falls-500",
-   "shams": false
-  },
-  {
-   "title": "Timberwolves host the Thunder for Christmas day matchup",
-   "text": "Oklahoma City Thunder (16-14, ninth in the Western Conference) vs. Minnesota Timberwolves (21-10, fourth in the Western Conference)",
-   "date": "2026-12-24T07:03",
-   "url": "http://www.espn.com/nba/preview?gameId=401909100",
-   "shams": false
-  },
-  {
-   "title": "Lakers host the 76ers for Christmas day matchup",
-   "text": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
-   "date": "2026-12-24T07:03",
-   "url": "http://www.espn.com/nba/preview?gameId=401909099",
-   "shams": false
-  },
-  {
-   "title": "Knicks host the Spurs in Christmas day action",
-   "text": "San Antonio Spurs (26-6, first in the Western Conference) vs. New York Knicks (15-15, seventh in the Eastern Conference)",
-   "date": "2026-12-24T07:03",
-   "url": "http://www.espn.com/nba/preview?gameId=401909097",
-   "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Quel cadeau de Noël offrir à chaque équipe NBA…? Apéro TrashTalk",
-   "url": "https://trashtalk.co/2026/12/24/quel-cadeau-de-noel-offrir-a-chaque-equipe-nba-apero-trashtalk/",
-   "text": "Quel cadeau pour votre franchise ?Cet article \"Quel cadeau de Noël offrir à chaque équipe NBA…? Apéro TrashTalk\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 24 Dec 2026 11:47:12 GMT"
+   "title": "Le Week Pass (S02-E09) : spécial quiz de Noël (avec Bastien de TrashTalk)",
+   "url": "https://trashtalk.co/2026/12/25/le-week-pass-s02-e09-special-quiz-de-noel-avec-bastien-de-trashtalk/",
+   "text": "Une des émissions les plus bêtes de la chaîne YouTube !Cet article \"Le Week Pass (S02-E09) : spécial quiz de Noël (avec Bastien de TrashTalk)\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 25 Dec 2026 12:20:41 GMT"
   },
   {
-   "title": "Les Knicks prêts à couper les ponts avec Mikal Bridges ?",
-   "url": "https://trashtalk.co/2026/12/24/les-knicks-prets-a-couper-les-ponts-avec-mikal-bridges/",
-   "text": "Alors que les Knicks ont encore perdu, les rumeurs de transfert s’accentuent à New York. Parmi les joueurs concernés ? Mikal Bridges.Cet article \"Les Knicks prêts à couper les ponts avec Mikal Bridges ?\" est apparu en pr",
-   "date": "Thu, 24 Dec 2026 11:19:11 GMT"
+   "title": "NBA Christmas Day : le programme de la (GROSSE) soirée !",
+   "url": "https://trashtalk.co/2026/12/25/nba-christmas-day-le-programme-de-la-grosse-soiree/",
+   "text": "Cinq matchs, cinq chocs, de la bouffe toute la soirée et toute la nuit.Cet article \"NBA Christmas Day : le programme de la (GROSSE) soirée !\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 25 Dec 2026 11:01:12 GMT"
   },
   {
-   "title": "Luka Doncic blessé au quadriceps, participation au Christmas Day remise en cause…",
-   "url": "https://trashtalk.co/2026/12/24/luka-doncic-blesse-au-quadriceps-participation-au-christmas-day-remise-en-cause/",
-   "text": "Merci le Père Fouettard.Cet article \"Luka Doncic blessé au quadriceps, participation au Christmas Day remise en cause…\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 24 Dec 2026 09:19:28 GMT"
+   "title": "LeBron James retrouve les Lakers : quel accueil pour le King à Los Angeles ?",
+   "url": "https://trashtalk.co/2026/12/25/lebron-james-retrouve-les-lakers-quel-accueil-pour-le-king-a-los-angeles/",
+   "text": "Parmi les cinq affiches du Christmas Day 2026, les retrouvailles entre LeBron James et le public des Lakers font partie des immanquables.Cet article \"LeBron James retrouve les Lakers : quel accueil pour le King à Los Ang",
+   "date": "Fri, 25 Dec 2026 10:59:35 GMT"
   },
   {
-   "title": "Tyrese Maxey ne se souvient pas s’être fait autant « démolir » dans sa carrière",
-   "url": "https://trashtalk.co/2026/12/24/tyrese-maxey-ne-se-souvient-pas-setre-fait-autant-demolir-dans-sa-carriere/",
-   "text": "Ça fait gambergerCet article \"Tyrese Maxey ne se souvient pas s’être fait autant « démolir » dans sa carrière\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 24 Dec 2026 09:03:30 GMT"
+   "title": "Victor Wembanyama est de retour à New York : l’histoire d’un Alien et d’une Grosse Pomme",
+   "url": "https://trashtalk.co/2026/12/25/victor-wembanyama-est-de-retour-a-new-york-lhistoire-dun-alien-et-dune-grosse-pomme/",
+   "text": "Victor Wembanyama vise une première victoire en saison régulière au Madison Square GardenCet article \"Victor Wembanyama est de retour à New York : l’histoire d’un Alien et d’une Grosse Pomme\" est apparu en premier sur Tr",
+   "date": "Fri, 25 Dec 2026 10:43:04 GMT"
   },
   {
-   "title": "Kevin Durant espère se réconcilier avec Nike…",
-   "url": "https://trashtalk.co/2026/12/24/kevin-durant-espere-se-reconcilier-avec-nike/",
-   "text": "« J’ai grandi avec Nike. J’aime Nike. J’espère poursuivre cette collaboration. » Cet article \"Kevin Durant espère se réconcilier avec Nike…\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 24 Dec 2026 09:00:15 GMT"
+   "title": "LeBron James va affronter son fils Bronny ce soir : c’est donc ça la magie de Noël ?",
+   "url": "https://trashtalk.co/2026/12/25/lebron-james-va-affronter-son-fils-bronny-ce-soir-cest-donc-ca-la-magie-de-noel/",
+   "text": "Et si LeBron postérisait son gosse pour Noël ?Cet article \"LeBron James va affronter son fils Bronny ce soir : c’est donc ça la magie de Noël ?\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 25 Dec 2026 10:42:12 GMT"
   },
   {
-   "title": "La nuit des Français en NBA : Rudy Gobert signe la ligne de stats la plus bizarre de la saison",
-   "url": "https://trashtalk.co/2026/12/24/la-nuit-des-francais-en-nba-rudy-gobert-signe-la-ligne-de-stats-la-plus-bizarre-de-la-saison/",
-   "text": "Une masterclass, sauf aux lancers-francs…Cet article \"La nuit des Français en NBA : Rudy Gobert signe la ligne de stats la plus bizarre de la saison\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 24 Dec 2026 08:26:49 GMT"
+   "title": "Victor Wembanyama et les Christmas Games : un beau film de Noël",
+   "url": "https://trashtalk.co/2026/12/25/victor-wembanyama-et-les-christmas-games-un-beau-film-de-noel/",
+   "text": "LE film de NoëlCet article \"Victor Wembanyama et les Christmas Games : un beau film de Noël\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 25 Dec 2026 10:41:16 GMT"
   }
  ],
  "tonight": [],
  "injuries": [
+  {
+   "player": "Anthony Edwards",
+   "team": "Minnesota Timberwolves",
+   "status": "Out",
+   "text": "Edwards (knee) is aiming for a mid-to-late January return, Shams Charania of ESPN reports.",
+   "date": "2026-12-24T19:06",
+   "ret": "2027-01-18"
+  },
   {
    "player": "Maliq Brown",
    "team": "San Antonio Spurs",
@@ -1058,6 +1059,12 @@
   ],
   "news": [
    {
+    "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
+    "text": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
+    "date": "2026-12-25T05:29",
+    "url": "https://www.espn.com/nba/story/_/id/50876022/lakers-luka-doncic-miss-christmas-day-clash-sixers"
+   },
+   {
     "title": "Lakers host the 76ers for Christmas day matchup",
     "text": "Philadelphia 76ers (19-11, third in the Eastern Conference) vs. Los Angeles Lakers (23-7, second in the Western Conference)",
     "date": "2026-12-24T07:03",
@@ -1066,7 +1073,7 @@
    {
     "title": "Lawsuit asks judge to rule Charter has 'no obligation or liability' under Lakers' TV deal",
     "text": "Charter Communications, Spectrum SportsNet and two affiliated companies sued the Lakers in federal court Wednesday.",
-    "date": "2026-12-24T14:58",
+    "date": "2026-12-24T20:55",
     "url": "https://www.espn.com/nba/story/_/id/50871492/lakers-sued-charter-spectrum-sportsnet-2-others-tv-rights"
    },
    {
@@ -1098,26 +1105,33 @@
     "text": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
     "date": "2026-12-23T20:13",
     "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
-   },
-   {
-    "title": "NBA Power Rankings: The holiday wish list for every team",
-    "text": "What does your favorite team have on its wish list this holiday season? Our NBA Insiders cover it in this week's Power Rankings.",
-    "date": "2026-12-23T12:16",
-    "url": "https://www.espn.com/nba/story/_/id/50861617/nba-power-rankings-holiday-wish-list-every-team"
    }
   ],
   "injuries": [
    {
     "player": "Luka Doncic",
     "team": "Los Angeles Lakers",
-    "status": "Day-To-Day",
-    "text": "Dave McMenamin of ESPN.com reports that no medical imaging is expected to be necessary for Doncic after he left Wednesday's game with a right quad contusion, per a source familiar with the injury.",
-    "date": "2026-12-24T05:47",
-    "ret": "2026-12-25"
+    "status": "Out",
+    "text": "Doncic (quadriceps) has been ruled out for Friday's game against the 76ers.",
+    "date": "2026-12-25T01:17",
+    "ret": "2026-12-27"
    }
   ]
  },
  "analysts": [
+  {
+   "title": "Has this team revolutionized spacing?",
+   "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
+   "date": "2026-12-25T01:11",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
   {
    "title": "Steph vs LeBron at Age 38",
    "url": "https://www.youtube.com/shorts/HoezEK-Xwxw",
@@ -1175,19 +1189,6 @@
    "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
    "date": "2026-11-21T02:35",
    "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
-   "name": "Thinking Basketball",
-   "show": "Ben Taylor",
-   "fmt": "video",
-   "themes": [
-    "Tactique",
-    "Data"
-   ]
-  },
-  {
-   "title": "The NBA tightened its rules…and it’s glorious",
-   "url": "https://www.youtube.com/watch?v=yvNpoXd3sRc",
-   "date": "2026-11-01T18:57",
-   "text": "Use our code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/",
    "name": "Thinking Basketball",
    "show": "Ben Taylor",
    "fmt": "video",
