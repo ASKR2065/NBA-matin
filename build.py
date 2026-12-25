@@ -147,6 +147,17 @@ def pct(rec):
         return 0.5
 
 
+def next_games(day):
+    """Premier jour après la nuit affichée qui a des matchs à venir (Noël, jours sans match…)."""
+    d0 = dt.datetime.strptime(day, "%Y%m%d")
+    for k in range(1, 5):
+        d = (d0 + dt.timedelta(days=k)).strftime("%Y%m%d")
+        games = tonight(d)
+        if games:
+            return games
+    return []
+
+
 def tonight(day):
     events = get(f"{API}/scoreboard?dates={day}")["events"]
     out = []
@@ -338,7 +349,7 @@ def main():
         shams=safe(lambda: bluesky("shamsbot.bsky.social"), []),
         espn=safe(espn_news, []),
         trashtalk=safe(lambda: rss("https://trashtalk.co/feed/"), []),
-        tonight=safe(lambda: tonight((dt.datetime.strptime(day, "%Y%m%d") + dt.timedelta(days=1)).strftime("%Y%m%d")), []),
+        tonight=safe(lambda: next_games(day), []),
         injuries=safe(long_injuries, []),
         fav=safe(favorite, None),
         analysts=analysts(),

@@ -1,6 +1,6 @@
 {
  "night": "2026-12-23",
- "built": "2026-12-25T14:42Z",
+ "built": "2026-12-25T14:51Z",
  "games": [
   {
    "id": "401910175",
@@ -322,8 +322,8 @@
    "stars": 3,
    "tags": [],
    "ot": 0,
-   "replay": "https://www.nba.com/game/sas-vs-bkn-0022600427?watch",
-   "replay_kind": "game",
+   "replay": "https://www.nba.com/games?date=2026-12-23",
+   "replay_kind": "day",
    "highlights": null,
    "clips": [
     {
@@ -824,6 +824,11 @@
  "moves": [],
  "shams": [
   {
+   "text": "NBA Christmas Day on ABC and ESPN starting at 12 pm ET:",
+   "date": "2026-12-25T14:46",
+   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5itmkbbyj2n"
+  },
+  {
    "text": "Reporting for @SportsCenter @ Night on the New York Knicks and Karl-Anthony Towns reaching a $220 million extension on Christmas Eve ahead of NBA Finals rematch:",
    "date": "2026-12-25T03:45",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5horwileu2l"
@@ -847,11 +852,6 @@
    "text": "Reporting for NBA Today on Minnesota's Donte DiVincenzo returning in 244 days from a torn Achilles on Christmas Day -- and the latest on Anthony Edwards' rehab:",
    "date": "2026-12-24T18:21",
    "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5gpd2ocfx26"
-  },
-  {
-   "text": "Read @mcten's new piece on ESPN featuring Donte DiVincenzo and one of the fastest Achilles recoveries in NBA history: https://www.espn.com/nba/story/_/id/50868864/minnesota-timberwolves-donte-divincenzo-achilles-nba",
-   "date": "2026-12-24T12:12",
-   "url": "https://bsky.app/profile/shamsbot.bsky.social/post/3n5g2pbstnu27"
   }
  ],
  "espn": [
@@ -978,7 +978,187 @@
    "date": "Fri, 25 Dec 2026 10:41:16 GMT"
   }
  ],
- "tonight": [],
+ "tonight": [
+  {
+   "date": "2026-12-25T17:00Z",
+   "away": {
+    "abbr": "SA",
+    "name": "Spurs",
+    "full": "San Antonio Spurs",
+    "city": "San Antonio",
+    "color": "#000000",
+    "alt": "#c4ced4",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "score": 0,
+    "record": "26-6"
+   },
+   "home": {
+    "abbr": "NY",
+    "name": "Knicks",
+    "full": "New York Knicks",
+    "city": "New York",
+    "color": "#1d428a",
+    "alt": "#f58426",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "score": 0,
+    "record": "15-15"
+   },
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "spread": "SA -5.5",
+   "score": 5.53,
+   "tags": [
+    "Diffusé aux US"
+   ],
+   "level": 2
+  },
+  {
+   "date": "2026-12-25T19:30Z",
+   "away": {
+    "abbr": "MIA",
+    "name": "Heat",
+    "full": "Miami Heat",
+    "city": "Miami",
+    "color": "#98002e",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+    "score": 0,
+    "record": "20-10"
+   },
+   "home": {
+    "abbr": "BOS",
+    "name": "Celtics",
+    "full": "Boston Celtics",
+    "city": "Boston",
+    "color": "#008348",
+    "alt": "#ffffff",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "score": 0,
+    "record": "22-8"
+   },
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "spread": "BOS -6.5",
+   "score": 5.5,
+   "tags": [
+    "Choc",
+    "Diffusé aux US"
+   ],
+   "level": 2
+  },
+  {
+   "date": "2026-12-25T22:00Z",
+   "away": {
+    "abbr": "PHI",
+    "name": "76ers",
+    "full": "Philadelphia 76ers",
+    "city": "Philadelphia",
+    "color": "#1d428a",
+    "alt": "#e01234",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
+    "score": 0,
+    "record": "19-11"
+   },
+   "home": {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "full": "Los Angeles Lakers",
+    "city": "Los Angeles",
+    "color": "#552583",
+    "alt": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "score": 0,
+    "record": "23-7"
+   },
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "spread": "PHI -1.5",
+   "score": 8.5,
+   "tags": [
+    "Choc",
+    "Serré",
+    "Diffusé aux US",
+    "Mon équipe"
+   ],
+   "level": 3
+  },
+  {
+   "date": "2026-12-26T01:00Z",
+   "away": {
+    "abbr": "OKC",
+    "name": "Thunder",
+    "full": "Oklahoma City Thunder",
+    "city": "Oklahoma City",
+    "color": "#007ac1",
+    "alt": "#ef3b24",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+    "score": 0,
+    "record": "16-14"
+   },
+   "home": {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "full": "Minnesota Timberwolves",
+    "city": "Minnesota",
+    "color": "#266092",
+    "alt": "#79bc43",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "score": 0,
+    "record": "21-10"
+   },
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "spread": "MIN -4.5",
+   "score": 5.52,
+   "tags": [
+    "Diffusé aux US"
+   ],
+   "level": 2
+  },
+  {
+   "date": "2026-12-26T03:30Z",
+   "away": {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "full": "Denver Nuggets",
+    "city": "Denver",
+    "color": "#0e2240",
+    "alt": "#fec524",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "score": 0,
+    "record": "16-12"
+   },
+   "home": {
+    "abbr": "GS",
+    "name": "Warriors",
+    "full": "Golden State Warriors",
+    "city": "Golden State",
+    "color": "#fdb927",
+    "alt": "#1d428a",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+    "score": 0,
+    "record": "15-15"
+   },
+   "tv": [
+    "ABC",
+    "ESPN"
+   ],
+   "spread": "DEN -4.5",
+   "score": 5.24,
+   "tags": [
+    "Diffusé aux US"
+   ],
+   "level": 2
+  }
+ ],
  "injuries": [
   {
    "player": "Anthony Edwards",
@@ -1059,6 +1239,12 @@
   ],
   "news": [
    {
+    "title": "How sustainable is Lakers' early-season success?",
+    "text": "How sustainable is Lakers' early-season success?",
+    "date": "2026-12-25T14:23",
+    "url": "https://www.espn.com/video/clip/_/id/50878316/how-sustainable-lakers-early-season-success"
+   },
+   {
     "title": "Lakers' Luka Doncic out with quad injury for Christmas Day clash with Sixers",
     "text": "Lakers star Luka Doncic, who suffered a right quad contusion in Wednesday's loss to Denver, will sit out on Christmas Day against the Sixers.",
     "date": "2026-12-25T05:29",
@@ -1099,12 +1285,6 @@
     "text": "Luka looks back at time with LeBron ahead of Christmas Day showdown",
     "date": "2026-12-23T22:04",
     "url": "https://www.espn.com/video/clip/_/id/50868859/luka-looks-back-lebron-ahead-christmas-day-showdown"
-   },
-   {
-    "title": "Updated NBA championship and MVP odds: 76ers falling, Rockets and Wolves rising",
-    "text": "The 76ers' NBA championship odds have lengthened, while the Rockets, Timberwolves and Lakers have shortened.",
-    "date": "2026-12-23T20:13",
-    "url": "https://www.espn.com/espn/betting/story/_/id/44679680/2026-nba-finals-championship-mvp-odds"
    }
   ],
   "injuries": [
