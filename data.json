@@ -1,6 +1,6 @@
 {
  "night": "2026-12-25",
- "built": "2026-12-26T14:06Z",
+ "built": "2026-12-26T15:52Z",
  "games": [
   {
    "id": "401909100",
@@ -433,6 +433,12 @@
  ],
  "trashtalk": [
   {
+   "title": "Programme NBA : on digère la dinde avec huit matchs, dès 19h",
+   "url": "https://trashtalk.co/2026/12/26/programme-nba-on-digere-la-dinde-avec-huit-matchs-des-19h/",
+   "text": "Y’a pas de pause qui vaille.Cet article \"Programme NBA : on digère la dinde avec huit matchs, dès 19h\" est apparu en premier sur TrashTalk.",
+   "date": "Sat, 26 Dec 2026 15:21:29 GMT"
+  },
+  {
    "title": "Résumé NBA de la nuit : Nikola Jokic en triple-double pour conclure le marathon de Noël",
    "url": "https://trashtalk.co/2026/12/26/resume-nba-de-la-nuit-nikola-jokic-en-triple-double-pour-conclure-le-marathon-de-noel/",
    "text": "Une habitude de Noël Cet article \"Résumé NBA de la nuit : Nikola Jokic en triple-double pour conclure le marathon de Noël\" est apparu en premier sur TrashTalk.",
@@ -461,12 +467,6 @@
    "url": "https://trashtalk.co/2026/12/26/lebron-james-ecrit-lhistoire-de-la-nba-en-jouant-contre-son-fils-bronny/",
    "text": "Pour l’histoire ! Cet article \"LeBron James écrit l’histoire de la NBA en jouant contre son fils Bronny !\" est apparu en premier sur TrashTalk.",
    "date": "Sat, 26 Dec 2026 02:43:31 GMT"
-  },
-  {
-   "title": "Les Sixers se relancent chez les Lakers lors du Christmas Day ! (104-126)",
-   "url": "https://trashtalk.co/2026/12/26/les-sixers-se-relancent-chez-les-lakers-lors-du-christmas-day-104-126/",
-   "text": "Une soirée spéciale ! Cet article \"Les Sixers se relancent chez les Lakers lors du Christmas Day ! (104-126)\" est apparu en premier sur TrashTalk.",
-   "date": "Sat, 26 Dec 2026 02:16:34 GMT"
   }
  ],
  "tonight": [
@@ -497,8 +497,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "POR -5.5",
-   "score": 3.74,
+   "spread": "POR -6.5",
+   "score": 3.54,
    "tags": [],
    "level": 1
   },
@@ -663,11 +663,9 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DET -3.5",
-   "score": 4.3,
-   "tags": [
-    "Serré"
-   ],
+   "spread": "DET -4.5",
+   "score": 4.1,
+   "tags": [],
    "level": 1
   },
   {
@@ -697,8 +695,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "DAL -3.5",
-   "score": 5.54,
+   "spread": "DAL -2.5",
+   "score": 5.74,
    "tags": [
     "Serré",
     "Diffusé aux US"
@@ -732,8 +730,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MEM -8.5",
-   "score": 3.03,
+   "spread": "MEM -9.5",
+   "score": 2.83,
    "tags": [],
    "level": 1
   }
