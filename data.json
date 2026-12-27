@@ -1,6 +1,6 @@
 {
  "night": "2026-12-26",
- "built": "2026-12-27T12:00Z",
+ "built": "2026-12-27T14:27Z",
  "games": [
   {
    "id": "401910190",
@@ -160,11 +160,6 @@
    "highlights": "https://www.espn.com/video/clip/_/id/50887068/game-highlights",
    "clips": [
     {
-     "title": "Brandon Miller gets the basket plus the foul",
-     "url": "https://www.espn.com/video/clip/_/id/50886242/brandon-miller-gets-basket-plus-foul",
-     "dur": 16
-    },
-    {
      "title": "Luguentz Dort fights off defender for and-1",
      "url": "https://www.espn.com/video/clip/_/id/50886316/luguentz-dort-fights-defender-1",
      "dur": 20
@@ -173,6 +168,11 @@
      "title": "Dyson Daniels gets up for the beautiful flush",
      "url": "https://www.espn.com/video/clip/_/id/50886793/dyson-daniels-gets-beautiful-flush",
      "dur": 15
+    },
+    {
+     "title": "Naz Reid gets the basket plus the foul",
+     "url": "https://www.espn.com/video/clip/_/id/50886872/naz-reid-gets-basket-plus-foul",
+     "dur": 28
     },
     {
      "title": "Nickeil Alexander-Walker highlights vs. Charlotte Hornets",
@@ -583,6 +583,12 @@
  ],
  "trashtalk": [
   {
+   "title": "Programme NBA : les stars sont à l’infirmerie, c’est la soirée des surprises",
+   "url": "https://trashtalk.co/2026/12/27/programme-nba-les-stars-sont-a-linfirmerie-cest-la-soiree-des-surprises/",
+   "text": "Surprise Motherf*ckerCet article \"Programme NBA : les stars sont à l’infirmerie, c’est la soirée des surprises\" est apparu en premier sur TrashTalk.",
+   "date": "Sun, 27 Dec 2026 13:25:02 GMT"
+  },
+  {
    "title": "LeBron James ne se sentait plus reconnu à sa juste valeur aux Lakers…",
    "url": "https://trashtalk.co/2026/12/27/lebron-james-ne-sentait-plus-apprecie-a-sa-juste-valeur-chez-les-lakers/",
    "text": "Applaudi mais aussi sifflé lors de son retour à Los Angeles à Noël, LeBron James garde une relation contrastée avec les Lakers et leurs fans.Cet article \"LeBron James ne se sentait plus reconnu à sa juste valeur aux Lake",
@@ -611,12 +617,6 @@
    "url": "https://trashtalk.co/2026/12/27/la-nuit-des-francais-en-nba-alex-sarr-sest-fait-plaisir-face-aux-blazers-24-points/",
    "text": "L’un des meilleurs matchs de sa saison !Cet article \"La nuit des Français en NBA : Alex Sarr s’est fait plaisir face aux Blazers (24 points)\" est apparu en premier sur TrashTalk.",
    "date": "Sun, 27 Dec 2026 09:16:53 GMT"
-  },
-  {
-   "title": "Cooper Flagg monstrueux face aux Suns : 41 points, 15 passes, et un record NBA en prime !",
-   "url": "https://trashtalk.co/2026/12/27/cooper-flagg-monstrueux-face-aux-suns-41-points-15-passes-et-un-record-nba-en-prime/",
-   "text": "Cooper Flagg est devenu le plus jeune joueur de l’histoire NBA à terminer un match en 40 points – 15 passes (20 ans et 5 jours). Un monstre !Cet article \"Cooper Flagg monstrueux face aux Suns : 41 points, 15 passes, et u",
-   "date": "Sun, 27 Dec 2026 08:29:57 GMT"
   }
  ],
  "tonight": [
@@ -775,8 +775,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "ORL -7.5",
-   "score": 2.88,
+   "spread": "ORL -8.5",
+   "score": 2.68,
    "tags": [],
    "level": 1
   },
@@ -909,8 +909,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DEN -9.5",
-   "score": 3.18,
+   "spread": "DEN -10.5",
+   "score": 2.98,
    "tags": [],
    "level": 1
   },
