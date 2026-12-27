@@ -1,6 +1,6 @@
 {
  "night": "2026-12-26",
- "built": "2026-12-27T14:27Z",
+ "built": "2026-12-27T16:35Z",
  "games": [
   {
    "id": "401910190",
@@ -497,6 +497,13 @@
  ],
  "espn": [
   {
+   "title": "Fantasy adds, NBA bets to make Sunday: Lights, Camara, action for Trail Blazers",
+   "text": "Jim McCormick breaks down Sunday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+   "date": "2026-12-27T15:52",
+   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50890572/fantasy-basketball-tips-nba-betting-picks-today",
+   "shams": false
+  },
+  {
    "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
    "text": "Philadelphia 76ers (20-11, second in the Eastern Conference) vs. Los Angeles Clippers (6-24, 14th in the Western Conference)",
    "date": "2026-12-27T07:43",
@@ -572,16 +579,15 @@
    "date": "2026-12-27T07:03",
    "url": "http://www.espn.com/nba/preview?gameId=401910206",
    "shams": false
-  },
-  {
-   "title": "Grizzlies remain comfortable on road, cruise past Clippers 122-100",
-   "text": "— Cam Spencer scored 20 points with 11 assists and Taylor Hendricks added a career high 23 points off the bench as the Memphis Grizzlies continued their road prowess with a 122-100 victory over the Los Angeles Clippers on Saturday night.",
-   "date": "2026-12-27T06:13",
-   "url": "http://www.espn.com/nba/recap?gameId=401910194",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Pari NBA : un combiné Lakers – Jamal Murray pour une cote à 2,45",
+   "url": "https://trashtalk.co/2026/12/27/pari-nba-un-combine-lakers-jamal-murray-pour-une-cote-a-245/",
+   "text": "Pour ce nouveau dimanche de saison régulière, on mise sur les Lakers (vs Grizzlies) et sur Jamal Murray.Cet article \"Pari NBA : un combiné Lakers – Jamal Murray pour une cote à 2,45\" est apparu en premier sur TrashTalk.",
+   "date": "Sun, 27 Dec 2026 16:13:13 GMT"
+  },
   {
    "title": "Programme NBA : les stars sont à l’infirmerie, c’est la soirée des surprises",
    "url": "https://trashtalk.co/2026/12/27/programme-nba-les-stars-sont-a-linfirmerie-cest-la-soiree-des-surprises/",
@@ -611,12 +617,6 @@
    "url": "https://trashtalk.co/2026/12/27/resume-nba-trey-murphy-iii-prend-sa-revanche-sur-les-pels-ja-morant-en-mode-vintage/",
    "text": "Cooper Flagg a encore été monstrueux, Trey Murphy III s’est vengé sur les Pels, et Ja Morant était en mode « Vintage ». Par ici le résumé NBA !Cet article \"Résumé NBA : Trey Murphy III prend sa revanche sur les Pels, Ja ",
    "date": "Sun, 27 Dec 2026 09:19:59 GMT"
-  },
-  {
-   "title": "La nuit des Français en NBA : Alex Sarr s’est fait plaisir face aux Blazers (24 points)",
-   "url": "https://trashtalk.co/2026/12/27/la-nuit-des-francais-en-nba-alex-sarr-sest-fait-plaisir-face-aux-blazers-24-points/",
-   "text": "L’un des meilleurs matchs de sa saison !Cet article \"La nuit des Français en NBA : Alex Sarr s’est fait plaisir face aux Blazers (24 points)\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 27 Dec 2026 09:16:53 GMT"
   }
  ],
  "tonight": [
@@ -647,7 +647,7 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "HOU -16.5",
+   "spread": "HOU -17.5",
    "score": 2.56,
    "tags": [],
    "level": 1
@@ -841,8 +841,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DET -3.5",
-   "score": 4.56,
+   "spread": "DET -2.5",
+   "score": 4.76,
    "tags": [
     "Serré"
    ],
@@ -975,8 +975,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHI -8.5",
-   "score": 2.99,
+   "spread": "PHI -9.5",
+   "score": 2.79,
    "tags": [],
    "level": 1
   },
@@ -1167,6 +1167,19 @@
  },
  "analysts": [
   {
+   "title": "The Knicks Have a Jalen Brunson Problem",
+   "url": "https://www.youtube.com/watch?v=u7D5FBFHoHQ",
+   "date": "2026-12-27T16:29",
+   "text": "What’s going on with the Knicks? I mean, take your pick. Mikal Bridges has been awful. Josh Hart forgot how to shoot. They definitely miss Mitchell Robinson. But the number 1 reason the defending champs are hovering around .500 might just b",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
    "title": "Has this team revolutionized spacing?",
    "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
    "date": "2026-12-25T01:11",
@@ -1197,19 +1210,6 @@
    "url": "https://www.youtube.com/shorts/ez6FpuZBKSc",
    "date": "2026-12-24T03:11",
    "text": "Nick Nurse gets coal for Christmas.\n\n#Shorts #NBA #Sixers #76ers #NickNurse",
-   "name": "Kevin O'Connor",
-   "show": "The Kevin O'Connor Show",
-   "fmt": "video",
-   "themes": [
-    "Jeunes",
-    "Transferts"
-   ]
-  },
-  {
-   "title": "Give Mikel Brown the Keys",
-   "url": "https://www.youtube.com/shorts/tZ75UEjHmxg",
-   "date": "2026-12-24T00:33",
-   "text": "Mikel Brown looks like he very well could be the future face of the franchise for the Brooklyn Nets. Small sample but these last six games have been amazing.\n\n#Shorts #NBA #Nets #BrooklynNets #MikelBrown",
    "name": "Kevin O'Connor",
    "show": "The Kevin O'Connor Show",
    "fmt": "video",
