@@ -1,6 +1,6 @@
 {
  "night": "2026-12-27",
- "built": "2026-12-28T05:47Z",
+ "built": "2026-12-28T12:57Z",
  "games": [
   {
    "id": "401910204",
@@ -33,7 +33,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/min-vs-gsw-0022600455?watch",
    "replay_kind": "game",
-   "highlights": null,
+   "highlights": "https://www.espn.com/video/clip/_/id/50897786/game-highlights",
    "clips": [
     {
      "title": "Yaxel Lendeborg rocks the rim with dunk",
@@ -86,7 +86,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/bkn-vs-nyk-0022600449?watch",
    "replay_kind": "game",
-   "highlights": null,
+   "highlights": "https://www.espn.com/video/clip/_/id/50896914/game-highlights",
    "clips": [
     {
      "title": "Noah Clowney gets up for the rejection",
@@ -104,9 +104,9 @@
      "dur": 19
     },
     {
-     "title": "Mikal Bridges hits behind-the-backboard and-1 and shimmies in celebration for Knicks",
-     "url": "https://www.espn.com/video/clip/_/id/50896721/mikal-bridges-hits-backboard-1-shimmies-celebration-knicks",
-     "dur": 22
+     "title": "Karl-Anthony Towns throws down the hammer",
+     "url": "https://www.espn.com/video/clip/_/id/50896722/karl-anthony-towns-throws-hammer",
+     "dur": 16
     }
    ],
    "perfs": []
@@ -736,126 +736,126 @@
  ],
  "espn": [
   {
-   "title": "Warriors' Stephen Curry to have MRI on hyperextended knee",
-   "text": "Warriors star Stephen Curry will get an MRI on his hyperextended right knee and will miss at least Monday's game in Phoenix.",
-   "date": "2026-12-28T05:38",
-   "url": "https://www.espn.com/nba/story/_/id/50898164/warriors-stephen-curry-mri-hyperextended-knee",
+   "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
+   "text": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
+   "date": "2026-12-28T12:33",
+   "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
    "shams": false
   },
   {
-   "title": "Austin Reaves scores 40 points while playing through illness, leading Lakers past Grizzlies 110-98",
-   "text": "— Austin Reaves had 40 points and nine assists despite feeling seriously ill before the game, and the Los Angeles Lakers overcame Luka Doncic's latest absence for a 110-98 victory over the Memphis Grizzlies on Sunday night.",
-   "date": "2026-12-28T04:37",
-   "url": "http://www.espn.com/nba/recap?gameId=401910206",
+   "title": "Orlando Magic's Desmond Bane says Nigerian influence on NBA deserves more recognition",
+   "text": "Orlando Magic guard Desmond Bane says the influence of Nigerians on the NBA deserves as much recognition as that of the league's European and Canadian players.",
+   "date": "2026-12-28T09:13",
+   "url": "https://www.espn.com/espn/story/_/id/50898970/orlando-magic-desmond-bane-nigerian-influence-nba-recognition",
    "shams": false
   },
   {
-   "title": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-   "text": "Memphis Grizzlies vs. Los Angeles Lakers: Game Highlights",
-   "date": "2026-12-28T04:45",
-   "url": "https://www.espn.com/video/clip/_/id/50897911/game-highlights",
+   "title": "Tyrese Maxey nets season-high 39 with 7 3s in 76ers' win: 'He's back to himself'",
+   "text": "Tyrese Maxey, in a slump for most of December, scored a season-high 39 points and was 7-of-14 from 3-point range Sunday night against the Clippers, prompting Joel Embiid to say, \"He's back to himself.\"",
+   "date": "2026-12-28T08:30",
+   "url": "https://www.espn.com/nba/story/_/id/50898632/tyrese-maxey-scores-season-high-39-points-76ers-win-vs-clippers",
    "shams": false
   },
   {
-   "title": "Maxey erupts for 39 points as the 76ers edge the scrappy Clippers 119-117",
-   "text": "— Tyrese Maxey scored a season-high 39 points, hitting a season-best seven 3-pointers, and the Philadelphia 76ers without LeBron James beat the short-handed yet scrappy Los Angeles Clippers 119-117 on Sunday night.",
-   "date": "2026-12-28T04:35",
-   "url": "http://www.espn.com/nba/recap?gameId=401910205",
+   "title": "Sacramento plays Philadelphia on home skid",
+   "text": "Philadelphia 76ers (21-11, second in the Eastern Conference) vs. Sacramento Kings (4-26, 15th in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910218",
    "shams": false
   },
   {
-   "title": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-   "text": "Philadelphia 76ers vs. LA Clippers: Game Highlights",
-   "date": "2026-12-28T04:45",
-   "url": "https://www.espn.com/video/clip/_/id/50897904/game-highlights",
+   "title": "Milwaukee takes on Oklahoma City, looks to break 10-game slide",
+   "text": "Milwaukee Bucks (5-28, 15th in the Eastern Conference) vs. Oklahoma City Thunder (18-14, eighth in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910216",
    "shams": false
   },
   {
-   "title": "Lendeborg scores 28 points as Warriors beat T'Wolves 105-104; Curry to have MRI on injured knee",
-   "text": "— Yaxel Lendeborg scored 28 points, including the tying and go-ahead free throws with 26 seconds left, as the Golden State Warriors beat the Minnesota Timberwolves 105-104 on Sunday night.",
-   "date": "2026-12-28T05:13",
-   "url": "http://www.espn.com/nba/recap?gameId=401910204",
+   "title": "Portland plays Brooklyn, looks to end home skid",
+   "text": "Brooklyn Nets (12-20, 13th in the Eastern Conference) vs. Portland Trail Blazers (17-15, ninth in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910217",
    "shams": false
   },
   {
-   "title": "Minnesota Timberwolves vs. Golden State Warriors: Game Highlights",
-   "text": "Minnesota Timberwolves vs. Golden State Warriors: Game Highlights",
-   "date": "2026-12-28T04:13",
-   "url": "https://www.espn.com/video/clip/_/id/50897786/game-highlights",
+   "title": "Charlotte takes on Orlando, looks for 5th straight victory",
+   "text": "Orlando Magic (17-14, sixth in the Eastern Conference) vs. Charlotte Hornets (13-18, 11th in the Eastern Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910212",
    "shams": false
   },
   {
-   "title": "Indiana Pacers vs. Denver Nuggets: Game Highlights",
-   "text": "Indiana Pacers vs. Denver Nuggets: Game Highlights",
-   "date": "2026-12-28T04:10",
-   "url": "https://www.espn.com/video/clip/_/id/50897749/game-highlights",
+   "title": "Miami visits Dallas following Flagg's 41-point outing",
+   "text": "Miami Heat (20-12, third in the Eastern Conference) vs. Dallas Mavericks (19-11, sixth in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910214",
    "shams": false
   },
   {
-   "title": "Murray scores 38, Nuggets beat Pacers 125-102 for fourth straight win",
-   "text": "— Jamal Murray scored 38 points and Nikola Jokic had 24 points and 12 assists to lead the Denver Nuggets to a 125-102 win over the Indiana Pacers on Sunday night.",
-   "date": "2026-12-28T03:40",
-   "url": "http://www.espn.com/nba/recap?gameId=401910203",
+   "title": "Los Angeles faces Indiana on 4-game road skid",
+   "text": "Los Angeles Clippers (6-25, 14th in the Western Conference) vs. Indiana Pacers (14-18, ninth in the Eastern Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910213",
    "shams": false
   },
   {
-   "title": "Wolves' Jonathan Kuminga exits vs. former team with shoulder injury",
-   "text": "Timberwolves wing Jonathan Kuminga injured his right shoulder in the third quarter of Sunday's game vs. Golden State and was later ruled out.",
-   "date": "2026-12-28T05:28",
-   "url": "https://www.espn.com/nba/story/_/id/50897619/wolves-kuminga-exits-vs-former-team-shoulder-injury",
+   "title": "Golden State plays Phoenix for conference showdown",
+   "text": "Golden State Warriors (16-16, 10th in the Western Conference) vs. Phoenix Suns (15-16, 11th in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910209",
    "shams": false
   },
   {
-   "title": "Jarrett Allen turns back the clock with Chuck Taylor All Stars",
-   "text": "In a clever play on All-Star voting, the Cavaliers center brought a classic sneaker back to the NBA hardwood.",
-   "date": "2026-12-28T03:30",
-   "url": "https://www.espn.com/nba/story/_/id/50896392/jarrett-allen-converse-chuck-taylor-nba-all-stars",
+   "title": "San Antonio faces Memphis on 5-game win streak",
+   "text": "San Antonio Spurs (28-6, first in the Western Conference) vs. Memphis Grizzlies (22-12, fourth in the Western Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910215",
    "shams": false
   },
   {
-   "title": "Reed and Thompson lead short-handed Pistons to 104-97 win over slumping Trail Blazers",
-   "text": "— Paul Reed and Ausar Thompson led the short-handed Detroit Pistons to a 104-97 win over the slumping Portland Trail Blazers on Sunday night.",
-   "date": "2026-12-28T03:05",
-   "url": "http://www.espn.com/nba/recap?gameId=401910201",
+   "title": "Atlanta and Chicago meet for conference showdown",
+   "text": "Chicago Bulls (13-18, 10th in the Eastern Conference) vs. Atlanta Hawks (18-13, fifth in the Eastern Conference)",
+   "date": "2026-12-28T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910211",
    "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Nathan Soliman passe à côté de son match : on y était donc on vous raconte",
-   "url": "https://trashtalk.co/2026/12/27/nathan-soliman-passe-a-cote-de-son-match-on-y-etait-donc-on-vous-raconte/",
-   "text": "Si on avait su, on serait resté à table.Cet article \"Nathan Soliman passe à côté de son match : on y était donc on vous raconte\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 27 Dec 2026 18:32:10 GMT"
+   "title": "Jarrett Allen a porté des Converse Chuck Taylor en plein match NBA, vive les années 1960 !",
+   "url": "https://trashtalk.co/2026/12/28/jarrett-allen-a-porte-des-converse-chuck-taylor-en-plein-match-nba-vive-les-annees-1960/",
+   "text": "Jarrett Allen a signé cette nuit un double-double dans la victoire de Cleveland face aux Wizards, avec une paire de Chuck Taylor aux pieds. Cet article \"Jarrett Allen a porté des Converse Chuck Taylor en plein match NBA,",
+   "date": "Mon, 28 Dec 2026 11:30:04 GMT"
   },
   {
-   "title": "Pari NBA : un combiné Lakers – Jamal Murray pour une cote à 2,45",
-   "url": "https://trashtalk.co/2026/12/27/pari-nba-un-combine-lakers-jamal-murray-pour-une-cote-a-245/",
-   "text": "Pour ce nouveau dimanche de saison régulière, on mise sur les Lakers (vs Grizzlies) et sur Jamal Murray.Cet article \"Pari NBA : un combiné Lakers – Jamal Murray pour une cote à 2,45\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 27 Dec 2026 16:13:13 GMT"
+   "title": "Jamal Murray dans la forme de sa vie : cartons au scoring en cascade et adresse impeccable",
+   "url": "https://trashtalk.co/2026/12/28/jamal-murray-dans-la-forme-de-sa-vie-cartons-au-scoring-en-cascade-et-adresse-impeccable/",
+   "text": "Le Canadien est dans une forme olympiqueCet article \"Jamal Murray dans la forme de sa vie : cartons au scoring en cascade et adresse impeccable\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 28 Dec 2026 11:14:35 GMT"
   },
   {
-   "title": "Programme NBA : les stars sont à l’infirmerie, c’est la soirée des surprises",
-   "url": "https://trashtalk.co/2026/12/27/programme-nba-les-stars-sont-a-linfirmerie-cest-la-soiree-des-surprises/",
-   "text": "Surprise Motherf*ckerCet article \"Programme NBA : les stars sont à l’infirmerie, c’est la soirée des surprises\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 27 Dec 2026 13:25:02 GMT"
+   "title": "Carter Bryant : un nouveau record en carrière (21 points) symbolique de son ascension",
+   "url": "https://trashtalk.co/2026/12/28/carter-bryant-un-nouveau-record-en-carriere-21-points-symbolique-de-son-ascension/",
+   "text": "Le bon gros tomar des familles !Cet article \"Carter Bryant : un nouveau record en carrière (21 points) symbolique de son ascension\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 28 Dec 2026 10:27:45 GMT"
   },
   {
-   "title": "LeBron James ne se sentait plus reconnu à sa juste valeur aux Lakers…",
-   "url": "https://trashtalk.co/2026/12/27/lebron-james-ne-sentait-plus-apprecie-a-sa-juste-valeur-chez-les-lakers/",
-   "text": "Applaudi mais aussi sifflé lors de son retour à Los Angeles à Noël, LeBron James garde une relation contrastée avec les Lakers et leurs fans.Cet article \"LeBron James ne se sentait plus reconnu à sa juste valeur aux Lake",
-   "date": "Sun, 27 Dec 2026 12:14:25 GMT"
+   "title": "Le Thunder s’impose avec son équipe C à Houston, la plus grosse surprise de la saison ?!",
+   "url": "https://trashtalk.co/2026/12/28/le-thunder-simpose-avec-son-equipe-c-a-houston-la-plus-grosse-surprise-de-la-saison/",
+   "text": "Il y avait tellement d’absents à OKC que leur banc était littéralement vide en fin de match. Mais le Thunder s’est imposé 119-102 !Cet article \"Le Thunder s’impose avec son équipe C à Houston, la plus grosse surprise de ",
+   "date": "Mon, 28 Dec 2026 09:58:28 GMT"
   },
   {
-   "title": "Victor Wembanyama forfait contre les Hawks dimanche ?",
-   "url": "https://trashtalk.co/2026/12/27/victor-wembanyama-forfait-contre-les-hawks-dimanche/",
-   "text": "Victime d’une entorse à la cheville gauche face aux Knicks, Victor Wembanyama risque de manquer le match de ce soir contre Atlanta.Cet article \"Victor Wembanyama forfait contre les Hawks dimanche ?\" est apparu en premier",
-   "date": "Sun, 27 Dec 2026 10:40:26 GMT"
+   "title": "Yaxel Lendeborg (28 points, 11 rebonds) clutch pour offrir la victoire au Warriors face aux Wolves",
+   "url": "https://trashtalk.co/2026/12/28/yaxel-lendeborg-28-points-11-rebonds-clutch-pour-offrir-la-victoire-au-warriors-face-aux-wolves/",
+   "text": "Captain Yaxel à la rescousse Cet article \"Yaxel Lendeborg (28 points, 11 rebonds) clutch pour offrir la victoire au Warriors face aux Wolves\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 28 Dec 2026 09:53:33 GMT"
   },
   {
-   "title": "Cade Cunningham absent deux semaines de plus, les Pistons patientent",
-   "url": "https://trashtalk.co/2026/12/27/cade-cunningham-absent-deux-semaines-de-plus-les-pistons-patientent/",
-   "text": "Et on rempile pour deux semaines.Cet article \"Cade Cunningham absent deux semaines de plus, les Pistons patientent\" est apparu en premier sur TrashTalk.",
-   "date": "Sun, 27 Dec 2026 09:52:44 GMT"
+   "title": "Les Hornets sont en feu : 8 victoires sur les 9 derniers matchs",
+   "url": "https://trashtalk.co/2026/12/28/les-hornets-sont-en-feu-8-victoires-sur-les-9-derniers-matchs/",
+   "text": "Plus de 42% à 3-points, ça bombarde en Caroline du NordCet article \"Les Hornets sont en feu : 8 victoires sur les 9 derniers matchs\" est apparu en premier sur TrashTalk.",
+   "date": "Mon, 28 Dec 2026 09:46:18 GMT"
   }
  ],
  "tonight": [
@@ -886,8 +886,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "TOR -5.5",
-   "score": 3.16,
+   "spread": "TOR -4.5",
+   "score": 3.36,
    "tags": [],
    "level": 1
   },
@@ -952,8 +952,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHX -10.5",
-   "score": 2.87,
+   "spread": "PHX -9.5",
+   "score": 3.07,
    "tags": [],
    "level": 1
   },
@@ -1056,6 +1056,24 @@
   ],
   "news": [
    {
+    "title": "Reaves leads Los Angeles against Houston after 40-point game",
+    "text": "Houston Rockets (22-9, third in the Western Conference) vs. Los Angeles Lakers (24-8, second in the Western Conference)",
+    "date": "2026-12-28T07:04",
+    "url": "http://www.espn.com/nba/preview?gameId=401910219"
+   },
+   {
+    "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
+    "text": "After the Los Angeles Lakers suffered their worst loss of the season on Christmas, Austin Reaves endured a sleepless night due to an illness, but he was able to shed it in time to help his club orchestrate Sunday's 110-98 win over the Memphis Grizzlies.",
+    "date": "2026-12-28T07:09",
+    "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies"
+   },
+   {
+    "title": "Jamal Murray scores 39, leads Nuggets' 3-point spree to down Lakers 132-110 in Christmas tune-up",
+    "text": "— Jamal Murray scored 39 points and made eight 3-pointers, Nikola Jokic had 14 points and 10 assists, and the Denver Nuggets used a season-high 22 3s to rout the Los Angeles Lakers 132-110 on Wednesday night.",
+    "date": "2026-12-28T06:01",
+    "url": "http://www.espn.com/nba/recap?gameId=401910184"
+   },
+   {
     "title": "Which NBA father-son duos have the most points?",
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
     "date": "2026-12-28T05:11",
@@ -1084,24 +1102,6 @@
     "text": "'Tis the season for hope. But these 10 contenders also have some coal in their stockings.",
     "date": "2026-12-26T06:41",
     "url": "https://www.espn.com/nba/story/_/id/50850095/christmas-lessons-contenders-hope-concern"
-   },
-   {
-    "title": "LeBron James gets mixed reception but reflects fondly on time in L.A.",
-    "text": "LeBron James reflected fondly on his time in L.A. after his first game against the Lakers since departing to Philadelphia in free agency.",
-    "date": "2026-12-26T05:08",
-    "url": "https://www.espn.com/nba/story/_/id/50881903/lebron-gets-mixed-reception-reflects-fondly-la"
-   },
-   {
-    "title": "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals",
-    "text": "The top fits and looks on the holiday as the NBA plays a loaded five-game slate from day to night.",
-    "date": "2026-12-26T03:35",
-    "url": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion"
-   },
-   {
-    "title": "Bronny James defends LeBron, bests dad in NBA's first father-son duel",
-    "text": "Bronny James got the best of LeBron in the NBA's first father-son duo to play against one another after successfully defending the elder James' fadeaway jumper.",
-    "date": "2026-12-26T06:38",
-    "url": "https://www.espn.com/nba/story/_/id/50881751/bronny-guards-lebron-bests-dad-nba-1st-father-son-duel"
    }
   ],
   "injuries": [
@@ -1123,5 +1123,84 @@
    }
   ]
  },
- "analysts": []
+ "analysts": [
+  {
+   "title": "The Knicks Have a Jalen Brunson Problem",
+   "url": "https://www.youtube.com/watch?v=u7D5FBFHoHQ",
+   "date": "2026-12-27T16:29",
+   "text": "What’s going on with the Knicks? I mean, take your pick. Mikal Bridges has been awful. Josh Hart forgot how to shoot. They definitely miss Mitchell Robinson. But the number 1 reason the defending champs are hovering around .500 might just b",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Has this team revolutionized spacing?",
+   "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
+   "date": "2026-12-25T01:11",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Steph vs LeBron at Age 38",
+   "url": "https://www.youtube.com/shorts/HoezEK-Xwxw",
+   "date": "2026-12-24T13:02",
+   "text": "My #1 Christmas wish: The Warriors make trades to bolster the roster around Stephen Curry.\n\n#Shorts #NBA #Warriors #StephCurry #LeBron",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Nick Nurse Gets Coal",
+   "url": "https://www.youtube.com/shorts/ez6FpuZBKSc",
+   "date": "2026-12-24T03:11",
+   "text": "Nick Nurse gets coal for Christmas.\n\n#Shorts #NBA #Sixers #76ers #NickNurse",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  }
+ ]
 }
