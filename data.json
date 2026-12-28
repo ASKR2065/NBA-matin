@@ -1,6 +1,6 @@
 {
  "night": "2026-12-27",
- "built": "2026-12-28T14:45Z",
+ "built": "2026-12-28T17:41Z",
  "games": [
   {
    "id": "401910204",
@@ -736,9 +736,16 @@
  ],
  "espn": [
   {
+   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
+   "date": "2026-12-28T16:33",
+   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "shams": false
+  },
+  {
    "title": "Anthony Davis trade guide: 76ers, Warriors, Hawks, Blazers, Raptors proposals",
    "text": "An Anthony Davis deal seems like a matter of when, not if. We have every angle covered, including five blockbusters the Wizards could consider.",
-   "date": "2026-12-28T12:33",
+   "date": "2026-12-28T15:43",
    "url": "https://www.espn.com/nba/story/_/id/50860930/anthony-davis-trades-76ers-warriors-hawks",
    "shams": false
   },
@@ -811,16 +818,15 @@
    "date": "2026-12-28T07:04",
    "url": "http://www.espn.com/nba/preview?gameId=401910215",
    "shams": false
-  },
-  {
-   "title": "Atlanta and Chicago meet for conference showdown",
-   "text": "Chicago Bulls (13-18, 10th in the Eastern Conference) vs. Atlanta Hawks (18-13, fifth in the Eastern Conference)",
-   "date": "2026-12-28T07:04",
-   "url": "http://www.espn.com/nba/preview?gameId=401910211",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Victor Wembanyama vs Cooper Flagg, la prochaine grande rivalité en NBA ?",
+   "url": "https://trashtalk.co/2026/12/28/victor-wembanyama-vs-cooper-flagg-la-prochaine-grande-rivalite-en-nba/",
+   "text": "Alors que Victor Wembanyama s’affirme comme le MVP de la NBA, un autre jeune phénomène nommé Cooper Flagg affole les compteurs actuellement. Et si la prochaine grande rivalité se jouait entre ces deux-là, au cœur du Texa",
+   "date": "Mon, 28 Dec 2026 16:38:51 GMT"
+  },
   {
    "title": "Jarrett Allen a porté des Converse Chuck Taylor en plein match NBA, vive les années 1960 !",
    "url": "https://trashtalk.co/2026/12/28/jarrett-allen-a-porte-des-converse-chuck-taylor-en-plein-match-nba-vive-les-annees-1960/",
@@ -850,12 +856,6 @@
    "url": "https://trashtalk.co/2026/12/28/yaxel-lendeborg-28-points-11-rebonds-clutch-pour-offrir-la-victoire-au-warriors-face-aux-wolves/",
    "text": "Captain Yaxel à la rescousse Cet article \"Yaxel Lendeborg (28 points, 11 rebonds) clutch pour offrir la victoire au Warriors face aux Wolves\" est apparu en premier sur TrashTalk.",
    "date": "Mon, 28 Dec 2026 09:53:33 GMT"
-  },
-  {
-   "title": "Les Hornets sont en feu : 8 victoires sur les 9 derniers matchs",
-   "url": "https://trashtalk.co/2026/12/28/les-hornets-sont-en-feu-8-victoires-sur-les-9-derniers-matchs/",
-   "text": "Plus de 42% à 3-points, ça bombarde en Caroline du NordCet article \"Les Hornets sont en feu : 8 victoires sur les 9 derniers matchs\" est apparu en premier sur TrashTalk.",
-   "date": "Mon, 28 Dec 2026 09:46:18 GMT"
   }
  ],
  "tonight": [
@@ -886,9 +886,11 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "TOR -4.5",
-   "score": 3.36,
-   "tags": [],
+   "spread": "TOR -3.5",
+   "score": 3.56,
+   "tags": [
+    "Serré"
+   ],
    "level": 1
   },
   {
@@ -993,7 +995,16 @@
    "level": 2
   }
  ],
- "injuries": [],
+ "injuries": [
+  {
+   "player": "Tyler Nickel",
+   "team": "New York Knicks",
+   "status": "Day-To-Day",
+   "text": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
+   "date": "2026-12-28T16:36",
+   "ret": "2026-12-29"
+  }
+ ],
  "fav": {
   "abbr": "LAL",
   "name": "Los Angeles Lakers",
@@ -1108,17 +1119,17 @@
    {
     "player": "Cameron Carr",
     "team": "Los Angeles Lakers",
-    "status": "Out",
+    "status": "Day-To-Day",
     "text": "Carr (hip) is out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "date": "2026-12-28T00:10",
+    "date": "2026-12-28T15:55",
     "ret": "2026-12-29"
    },
    {
     "player": "Luka Doncic",
     "team": "Los Angeles Lakers",
-    "status": "Out",
+    "status": "Day-To-Day",
     "text": "Doncic (quadriceps) has been ruled out for Sunday's game against the Grizzlies, Thuc Nhi Nguyen of the Los Angeles Times reports.",
-    "date": "2026-12-28T00:10",
+    "date": "2026-12-28T15:27",
     "ret": "2026-12-29"
    }
   ]
