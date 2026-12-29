@@ -1,6 +1,6 @@
 {
  "night": "2026-12-28",
- "built": "2026-12-29T12:18Z",
+ "built": "2026-12-29T13:53Z",
  "games": [
   {
    "id": "401910208",
@@ -247,6 +247,13 @@
  ],
  "espn": [
   {
+   "title": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
+   "text": "Rudy Gobert was on the verge of his 1st career NBA 3-pointer, but his shot went in the books as a 2-pointer in the Timberwolves' 113-101 win over the Nuggets.",
+   "date": "2026-12-29T13:13",
+   "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line",
+   "shams": false
+  },
+  {
    "title": "NBA MVP tiers: What coaches, execs saying about eight players leading the race",
    "text": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?",
    "date": "2026-12-29T11:56",
@@ -321,13 +328,6 @@
    "text": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
    "date": "2026-12-29T04:59",
    "url": "https://www.espn.com/video/clip/_/id/50906759/game-highlights",
-   "shams": false
-  },
-  {
-   "title": "Pritchard hits 7 3-pointers, Celtics extend win streak to 12 games with 134-120 win over Cavaliers",
-   "text": "— Payton Pritchard scored 28 points, including seven 3-pointers, and the Boston Celtics extended their NBA-best win streak to 12 games with an 134-120 victory over the Cleveland Cavaliers on Monday night.",
-   "date": "2026-12-29T04:18",
-   "url": "http://www.espn.com/nba/recap?gameId=401910208",
    "shams": false
   }
  ],
@@ -597,8 +597,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "POR -6.5",
-   "score": 3.51,
+   "spread": "POR -7.5",
+   "score": 3.31,
    "tags": [],
    "level": 1
   },
@@ -629,8 +629,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHI -8.5",
-   "score": 2.88,
+   "spread": "PHI -9.5",
+   "score": 2.68,
    "tags": [],
    "level": 1
   },
