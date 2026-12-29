@@ -1,6 +1,6 @@
 {
  "night": "2026-12-28",
- "built": "2026-12-29T13:53Z",
+ "built": "2026-12-29T15:44Z",
  "games": [
   {
    "id": "401910208",
@@ -247,16 +247,23 @@
  ],
  "espn": [
   {
+   "title": "2027 NBA draft lottery: Projections, odds for top picks, plus relegation chances",
+   "text": "The NBA's new 3-2-1 lottery will take place in May, with 16 teams in the running for the No. 1 pick. Here are the details.",
+   "date": "2026-12-29T14:29",
+   "url": "https://www.espn.com/nba/story/_/id/50685952/2027-draft-lottery-projections-odds-picks",
+   "shams": false
+  },
+  {
    "title": "Timberwolves' Rudy Gobert has 1st NBA 3-pointer wiped out by sneaker on the line",
    "text": "Rudy Gobert was on the verge of his 1st career NBA 3-pointer, but his shot went in the books as a 2-pointer in the Timberwolves' 113-101 win over the Nuggets.",
-   "date": "2026-12-29T13:13",
+   "date": "2026-12-29T14:17",
    "url": "https://www.espn.com/nba/story/_/id/50909063/wolves-gobert-1st-nba-3-pointer-wiped-toe-line",
    "shams": false
   },
   {
-   "title": "NBA MVP tiers: What coaches, execs saying about eight players leading the race",
+   "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
    "text": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?",
-   "date": "2026-12-29T11:56",
+   "date": "2026-12-29T13:53",
    "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
    "shams": false
   },
@@ -321,13 +328,6 @@
    "text": "— Devin Booker scored 32 points and the Phoenix Suns held off the short-handed Golden State Warriors 110-107 Monday night.",
    "date": "2026-12-29T04:56",
    "url": "http://www.espn.com/nba/recap?gameId=401910209",
-   "shams": false
-  },
-  {
-   "title": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
-   "text": "Golden State Warriors vs. Phoenix Suns: Game Highlights",
-   "date": "2026-12-29T04:59",
-   "url": "https://www.espn.com/video/clip/_/id/50906759/game-highlights",
    "shams": false
   }
  ],
@@ -463,8 +463,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "IND -6.5",
-   "score": 2.96,
+   "spread": "IND -7.5",
+   "score": 2.76,
    "tags": [],
    "level": 1
   },
@@ -531,10 +531,11 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "SA -4.5",
-   "score": 5.04,
+   "spread": "SA -3.5",
+   "score": 5.24,
    "tags": [
-    "Choc"
+    "Choc",
+    "Serré"
    ],
    "level": 2
   },
@@ -597,8 +598,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "POR -7.5",
-   "score": 3.31,
+   "spread": "POR -8.5",
+   "score": 3.11,
    "tags": [],
    "level": 1
   },
@@ -752,9 +753,9 @@
   ],
   "news": [
    {
-    "title": "NBA MVP tiers: What coaches, execs saying about eight players leading the race",
+    "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
     "text": "Let's evaluate the NBA's MVP race, tiering eight stars based on where they stand heading into the new year. Are Luka and Wemby separating themselves?",
-    "date": "2026-12-29T11:56",
+    "date": "2026-12-29T13:53",
     "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis"
    },
    {
