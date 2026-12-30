@@ -1,6 +1,6 @@
 {
  "night": "2026-12-29",
- "built": "2026-12-30T13:05Z",
+ "built": "2026-12-30T15:00Z",
  "games": [
   {
    "id": "401910211",
@@ -553,16 +553,30 @@
  ],
  "espn": [
   {
-   "title": "NBA Power Rankings: Where all 30 teams stand entering 2027",
+   "title": "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
+   "text": "Bobby Marks: CBA prevents Draymond from going back to Warriors this season ",
+   "date": "2026-12-30T14:41",
+   "url": "https://www.espn.com/video/clip/_/id/50919886/cba-prevents-draymond-going-back-warriors-season",
+   "shams": false
+  },
+  {
+   "title": "Perk adamant Draymond didn't deserve better from Warriors",
+   "text": "Perk adamant Draymond didn't deserve better from Warriors",
+   "date": "2026-12-30T13:52",
+   "url": "https://www.espn.com/video/clip/_/id/50919710/perk-adamant-draymond-deserve-better-warriors",
+   "shams": false
+  },
+  {
+   "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
    "text": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-   "date": "2026-12-30T12:32",
+   "date": "2026-12-30T13:55",
    "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027",
    "shams": false
   },
   {
    "title": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
    "text": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-   "date": "2026-12-30T12:33",
+   "date": "2026-12-30T13:19",
    "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
    "shams": false
   },
@@ -621,23 +635,15 @@
    "date": "2026-12-30T07:04",
    "url": "http://www.espn.com/nba/preview?gameId=401910226",
    "shams": false
-  },
-  {
-   "title": "Boston takes road win streak into matchup with Chicago",
-   "text": "Boston Celtics (24-8, first in the Eastern Conference) vs. Chicago Bulls (13-19, 12th in the Eastern Conference)",
-   "date": "2026-12-30T07:04",
-   "url": "http://www.espn.com/nba/preview?gameId=401910222",
-   "shams": false
-  },
-  {
-   "title": "Los Angeles takes on Cleveland, aims to break 3-game slide",
-   "text": "Los Angeles Clippers (6-26, 14th in the Western Conference) vs. Cleveland Cavaliers (15-18, eighth in the Eastern Conference)",
-   "date": "2026-12-30T07:04",
-   "url": "http://www.espn.com/nba/preview?gameId=401910228",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Victor Wembanyama révèle les joueurs qui l’ont le plus impressionné en section jeunes",
+   "url": "https://trashtalk.co/2026/12/30/victor-wembanyama-revele-les-joueurs-qui-lont-le-plus-impressionne-en-section-jeunes/",
+   "text": "Quel est le point commun entre Clovis Gaduel, Assémian Moularé, Armel Traoré et Sidy Cissoko ? Ils ont tous impressionné Wemby en jeunes.Cet article \"Victor Wembanyama révèle les joueurs qui l’ont le plus impressionné en",
+   "date": "Wed, 30 Dec 2026 16:00:07 GMT"
+  },
   {
    "title": "Anthony Davis aux Warriors : le meilleur et le pire scénario possible",
    "url": "https://trashtalk.co/2026/12/30/anthony-davis-aux-warriors-le-meilleur-et-le-pire-scenario-possible/",
@@ -667,12 +673,6 @@
    "url": "https://trashtalk.co/2026/12/30/damian-lillard-24-points-est-de-retour-jaime-ce-jeu-dun-amour-profond/",
    "text": "Dame Time ! Cet article \"Damian Lillard (24 points) est de retour : « J’aime ce jeu d’un amour profond »\" est apparu en premier sur TrashTalk.",
    "date": "Wed, 30 Dec 2026 09:47:59 GMT"
-  },
-  {
-   "title": "Mike Woodson défonce ses titulaires : « Ils ont pris un jour de congé, ils ont été horribles »",
-   "url": "https://trashtalk.co/2026/12/30/mike-woodson-defonce-ses-titulaires-ils-ont-pris-un-jour-de-conge-ils-ont-ete-horribles/",
-   "text": "Une claque pendant le match, une claque après.Cet article \"Mike Woodson défonce ses titulaires : « Ils ont pris un jour de congé, ils ont été horribles »\" est apparu en premier sur TrashTalk.",
-   "date": "Wed, 30 Dec 2026 09:39:50 GMT"
   }
  ],
  "tonight": [
@@ -703,8 +703,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DET -8.5",
-   "score": 2.96,
+   "spread": "DET -9.5",
+   "score": 2.76,
    "tags": [],
    "level": 1
   },
@@ -735,8 +735,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "TOR -8.5",
-   "score": 3.84,
+   "spread": "TOR -7.5",
+   "score": 4.04,
    "tags": [
     "Diffusé aux US"
    ],
@@ -835,8 +835,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "NY -5.5",
-   "score": 3.45,
+   "spread": "NY -4.5",
+   "score": 3.65,
    "tags": [],
    "level": 1
   },
@@ -906,7 +906,7 @@
    "status": "Day-To-Day",
    "text": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
    "date": "2026-12-28T16:36",
-   "ret": "2026-12-29"
+   "ret": "2027-01-01"
   }
  ],
  "fav": {
@@ -971,21 +971,21 @@
   ],
   "news": [
    {
-    "title": "NBA Power Rankings: Where all 30 teams stand entering 2027",
+    "title": "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1",
     "text": "As the dust settles on the AD-Draymond Green blockbuster trade, here's where all 30 team stack up this week.",
-    "date": "2026-12-30T12:32",
+    "date": "2026-12-30T13:55",
     "url": "https://www.espn.com/nba/story/_/id/50913007/nba-power-rankings-where-all-30-teams-stand-entering-2027"
    },
    {
     "title": "2026-27 NBA season: Biggest storylines, award predictions, projected standings",
     "text": "Our NBA experts catch you up on everything you missed in the first two months of the season, as well as All-Star projections, award races and the final projected standings.",
-    "date": "2026-12-30T12:33",
+    "date": "2026-12-30T13:19",
     "url": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings"
    },
    {
     "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
     "text": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
-    "date": "2026-12-30T08:37",
+    "date": "2026-12-30T13:00",
     "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
    },
    {
