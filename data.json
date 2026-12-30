@@ -1,6 +1,6 @@
 {
  "night": "2026-12-29",
- "built": "2026-12-30T05:47Z",
+ "built": "2026-12-30T11:45Z",
  "games": [
   {
    "id": "401910211",
@@ -123,6 +123,52 @@
     }
    ],
    "perfs": []
+  },
+  {
+   "id": "401910219",
+   "away": {
+    "abbr": "HOU",
+    "name": "Rockets",
+    "full": "Houston Rockets",
+    "city": "Houston",
+    "color": "#ce0e2d",
+    "alt": "#000000",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "score": 113
+   },
+   "home": {
+    "abbr": "LAL",
+    "name": "Lakers",
+    "full": "Los Angeles Lakers",
+    "city": "Los Angeles",
+    "color": "#552583",
+    "alt": "#fdb927",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "score": 131
+   },
+   "note": 15.7,
+   "stars": 3,
+   "tags": [
+    "Perf XXL"
+   ],
+   "ot": 0,
+   "replay": "https://www.nba.com/game/hou-vs-lal-0022600470?watch",
+   "replay_kind": "game",
+   "highlights": "https://www.espn.com/video/clip/_/id/50917800/game-highlights",
+   "clips": [],
+   "perfs": [
+    {
+     "player": "Luka Doncic",
+     "last": "Doncic",
+     "team": "LAL",
+     "kind": "40 points",
+     "line": "40 pts · 3 reb · 10 ast",
+     "pts": 40,
+     "weight": 40,
+     "clip": null,
+     "yt": "https://www.youtube.com/results?search_query=Luka+Doncic+highlights+Rockets+vs+Lakers"
+    }
+   ]
   },
   {
    "id": "401910214",
@@ -427,7 +473,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/phi-vs-sac-0022600469?watch",
    "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50917429/game-highlights",
+   "highlights": null,
    "clips": [
     {
      "title": "Adem Bona elevates for the big-time block",
@@ -445,9 +491,9 @@
      "dur": 14
     },
     {
-     "title": "Daeqwon Plowden throws down big slam vs. Philadelphia 76ers",
-     "url": "https://www.espn.com/video/clip/_/id/50917362/daeqwon-plowden-throws-big-slam-vs-philadelphia-76ers",
-     "dur": 26
+     "title": "LeBron notches triple-double on eve of 42nd birthday",
+     "url": "https://www.espn.com/video/clip/_/id/50917330/lebron-notches-triple-double-eve-42nd-birthday",
+     "dur": 83
     }
    ],
    "perfs": [
@@ -507,126 +553,126 @@
  ],
  "espn": [
   {
-   "title": "LeBron James' triple-double leads the 76ers past the Kings 128-85",
-   "text": "— LeBron James had a triple-double in his final game as a 41-year-old and the Philadelphia 76ers rolled to a 128-85 victory over the struggling...",
-   "date": "2026-12-30T05:34",
-   "url": "http://www.espn.com/nba/recap?gameId=401910218",
+   "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+   "text": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
+   "date": "2026-12-30T08:37",
+   "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets",
    "shams": false
   },
   {
-   "title": "Naz Reid's double-double powers streaking Hornets past Magic 102-79 for 5th straight victory",
-   "text": "— Naz Reid had 20 points and 10 rebounds as the surging Charlotte Hornets beat the Orlando Magic 102-79 on Tuesday night for their fifth straight victory.",
-   "date": "2026-12-30T05:10",
-   "url": "http://www.espn.com/nba/recap?gameId=401910212",
+   "title": "LeBron defers to Sixers' front office, touts Draymond Green's value to contenders",
+   "text": "LeBron James deferred to the 76ers' front office when asked about the possibility of Draymond Green joining Philadelphia if the Wizards waive him.",
+   "date": "2026-12-30T08:37",
+   "url": "https://www.espn.com/nba/story/_/id/50918248/lebron-draymond-green-asset-contender",
    "shams": false
   },
   {
-   "title": "Which NBA players have the most triple-doubles of all time?",
-   "text": "Russell Westbrook holds the NBA record for most triple-doubles in a career. See who else joins him on the list.",
-   "date": "2026-12-30T05:03",
-   "url": "https://www.espn.com/nba/story/_/id/47987750/which-nba-players-most-triple-doubles-all",
+   "title": "Orlando faces Indiana for conference matchup",
+   "text": "Orlando Magic (17-15, sixth in the Eastern Conference) vs. Indiana Pacers (15-18, ninth in the Eastern Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910229",
    "shams": false
   },
   {
-   "title": "Cooper Flagg hurts arm, then caps 39-point triple-double in Mavs' win over Heat",
-   "text": "Cooper Flagg capped his 39-point triple-double by recording his 10th assist after injuring his right biceps in Dallas' fifth straight win. Coach Dusty May said X-rays were negative.",
-   "date": "2026-12-30T05:12",
-   "url": "https://www.espn.com/nba/story/_/id/50916901/cooper-flagg-hurts-arm-caps-39-point-triple-double-mavs-win",
+   "title": "Milwaukee faces Atlanta, looks to end road losing streak",
+   "text": "Milwaukee Bucks (5-29, 15th in the Eastern Conference) vs. Atlanta Hawks (19-13, fourth in the Eastern Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910227",
    "shams": false
   },
   {
-   "title": "Cooper Flagg scores 39 in 2nd triple-double as Mavs beat Heat 115-99 after nearly losing big lead",
-   "text": "— Cooper Flagg scored 39 points in his second career triple-double, and the Dallas Mavericks hung on for a 115-99 victory over the Miami Heat on Tuesday night after losing most of a 26-point lead in the second half.",
-   "date": "2026-12-30T04:16",
-   "url": "http://www.espn.com/nba/recap?gameId=401910214",
+   "title": "Houston visits Golden State for conference showdown",
+   "text": "Houston Rockets (22-9, third in the Western Conference) vs. Golden State Warriors (16-17, 11th in the Western Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910225",
    "shams": false
   },
   {
-   "title": "Miami Heat vs. Dallas Mavericks: Game Highlights",
-   "text": "Miami Heat vs. Dallas Mavericks: Game Highlights",
-   "date": "2026-12-30T04:01",
-   "url": "https://www.espn.com/video/clip/_/id/50916601/game-highlights",
+   "title": "Minnesota hosts Denver on 4-game home slide",
+   "text": "Denver Nuggets (18-13, seventh in the Western Conference) vs. Minnesota Timberwolves (22-12, fourth in the Western Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910230",
    "shams": false
   },
   {
-   "title": "Gilgeous-Alexander scores 40 as Thunder beat Bucks 116-104 in his return from injury",
-   "text": "— Shai Gilgeous-Alexander scored 40 points in his return from a sprained ankle and the Oklahoma City Thunder beat the Milwaukee Bucks 116-104 on Tuesday night.",
-   "date": "2026-12-30T03:47",
-   "url": "http://www.espn.com/nba/recap?gameId=401910216",
+   "title": "San Antonio plays Charlotte on 6-game win streak",
+   "text": "San Antonio Spurs (29-6, first in the Western Conference) vs. Charlotte Hornets (14-18, 10th in the Eastern Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910226",
    "shams": false
   },
   {
-   "title": "Wembanyama returns from ankle injury to lead Spurs past Grizzlies 123-104",
-   "text": "— Victor Wembanyama had 25 points, nine rebounds and seven blocks on Tuesday night as the San Antonio Spurs built a big first-half lead and coasted to their sixth straight victory with a 123-104 win over the Memphis Grizzlies.",
-   "date": "2026-12-30T03:42",
-   "url": "http://www.espn.com/nba/recap?gameId=401910215",
+   "title": "Boston takes road win streak into matchup with Chicago",
+   "text": "Boston Celtics (24-8, first in the Eastern Conference) vs. Chicago Bulls (13-19, 12th in the Eastern Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910222",
    "shams": false
   },
   {
-   "title": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-   "text": "San Antonio Spurs vs. Memphis Grizzlies: Game Highlights",
-   "date": "2026-12-30T04:10",
-   "url": "https://www.espn.com/video/clip/_/id/50916417/game-highlights",
+   "title": "Los Angeles takes on Cleveland, aims to break 3-game slide",
+   "text": "Los Angeles Clippers (6-26, 14th in the Western Conference) vs. Cleveland Cavaliers (15-18, eighth in the Eastern Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910228",
    "shams": false
   },
   {
-   "title": "Milwaukee Bucks vs. Oklahoma City Thunder: Game Highlights",
-   "text": "Milwaukee Bucks vs. Oklahoma City Thunder: Game Highlights",
-   "date": "2026-12-30T03:34",
-   "url": "https://www.espn.com/video/clip/_/id/50916280/game-highlights",
+   "title": "Gilgeous-Alexander leads Oklahoma City against Miami after 40-point game",
+   "text": "Miami Heat (20-13, third in the Eastern Conference) vs. Oklahoma City Thunder (19-14, eighth in the Western Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910233",
    "shams": false
   },
   {
-   "title": "Giddey and Daniels explode in Aussie showdown",
-   "text": "Dyson Daniels and Josh Giddey go off in their battle in Atlanta, with Daniels posting 18 points and 15 rebounds up against Giddey's 15-11-12 triple-double.",
-   "date": "2026-12-30T03:32",
-   "url": "https://www.espn.com/video/clip/_/id/50916270/giddey-daniels-explode-aussie-showdown",
+   "title": "Philadelphia takes road win streak into matchup with Phoenix",
+   "text": "Philadelphia 76ers (22-11, second in the Eastern Conference) vs. Phoenix Suns (16-16, 10th in the Western Conference)",
+   "date": "2026-12-30T07:04",
+   "url": "http://www.espn.com/nba/preview?gameId=401910223",
    "shams": false
   },
   {
-   "title": "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "text": "We have the latest NBA trade news, rumblings and analysis from ESPN's insiders, with daily updates until the Feb. 11 deadline.",
-   "date": "2026-12-30T03:01",
-   "url": "https://www.espn.com/nba/story/_/id/50028196/2026-27-nba-buzz-latest-live-updates-news-intel-trades-deals",
+   "title": "Sacramento faces Brooklyn, looks to stop 5-game skid",
+   "text": "Brooklyn Nets (12-21, 13th in the Eastern Conference) vs. Sacramento Kings (4-27, 15th in the Western Conference)",
+   "date": "2026-12-30T07:03",
+   "url": "http://www.espn.com/nba/preview?gameId=401910231",
    "shams": false
   }
  ],
  "trashtalk": [
   {
-   "title": "Les réactions au trade Draymond Green – Anthony Davis : Yaxel Lendeborg « a le cœur brisé »",
-   "url": "https://trashtalk.co/2026/12/29/les-reactions-au-trade-draymond-green-anthony-davis-yaxel-lendeborg-a-le-coeur-brise/",
-   "text": "Yaxel Lendeborg est très affecté par le départ de son mentor.Cet article \"Les réactions au trade Draymond Green – Anthony Davis : Yaxel Lendeborg « a le cœur brisé »\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 29 Dec 2026 22:42:01 GMT"
+   "title": "Anthony Davis aux Warriors : le meilleur et le pire scénario possible",
+   "url": "https://trashtalk.co/2026/12/30/anthony-davis-aux-warriors-le-meilleur-et-le-pire-scenario-possible/",
+   "text": "Que peuvent vraiment viser les Warriors avec Anthony Davis ? On a imaginé le meilleur et le pire scénario.Cet article \"Anthony Davis aux Warriors : le meilleur et le pire scénario possible\" est apparu en premier sur Tras",
+   "date": "Wed, 30 Dec 2026 12:32:52 GMT"
   },
   {
-   "title": "Draymond Green ne devrait pas rester aux Wizards : les Sixers en embuscade ?!",
-   "url": "https://trashtalk.co/2026/12/29/draymond-green-ne-devrait-pas-rester-aux-wizards-les-sixers-en-embuscade/",
-   "text": "Transféré contre Anthony Davis, Draymond Green devrait rapidement quitter les Wizards. Et si c’était pour rejoindre LeBron James à Philly ?Cet article \"Draymond Green ne devrait pas rester aux Wizards : les Sixers en emb",
-   "date": "Tue, 29 Dec 2026 22:05:49 GMT"
+   "title": "Victor Wembanyama égale un record historique des San Antonio Spurs",
+   "url": "https://trashtalk.co/2026/12/30/victor-wembanyama-egale-un-record-historique-des-san-antonio-spurs/",
+   "text": "The Iceman bientôt dans le rétro !Cet article \"Victor Wembanyama égale un record historique des San Antonio Spurs\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 30 Dec 2026 10:31:27 GMT"
   },
   {
-   "title": "Draymond Green quitte les Warriors après plus de 14 ans : la fin d’une ère…",
-   "url": "https://trashtalk.co/2026/12/29/draymond-green-quitte-les-warriors-apres-plus-de-14-ans-la-fin-dune-ere/",
-   "text": "Ça fait BIZAAARRE !Cet article \"Draymond Green quitte les Warriors après plus de 14 ans : la fin d’une ère…\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 29 Dec 2026 20:36:39 GMT"
+   "title": "Alexandre Sarr, grand bénéficiaire du transfert d’Anthony Davis ?",
+   "url": "https://trashtalk.co/2026/12/30/alexandre-sarr-grand-beneficiaire-du-transfert-danthony-davis/",
+   "text": "Le Français va pouvoir prendre son envolCet article \"Alexandre Sarr, grand bénéficiaire du transfert d’Anthony Davis ?\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 30 Dec 2026 10:17:48 GMT"
   },
   {
-   "title": "Transfert NBA : Anthony Davis aux Warriors, Draymond Green part à Washington !!!",
-   "url": "https://trashtalk.co/2026/12/29/transfert-nba-anthony-davis-aux-warriors-draymond-green-part-a-washington/",
-   "text": "La fin d’une ère pour les Warriors…Cet article \"Transfert NBA : Anthony Davis aux Warriors, Draymond Green part à Washington !!!\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 29 Dec 2026 19:43:30 GMT"
+   "title": "LeBron James (Sixers) : « Draymond Green peut être un atout pour n’importe quel contender »",
+   "url": "https://trashtalk.co/2026/12/30/lebron-james-sixers-draymond-green-peut-etre-un-atout-pour-nimporte-quel-contender/",
+   "text": "Les Sixers pourraient tenter de recruter Draymond Green s’il est libéré par les Wizards, et LeBron James prépare déjà le terrain…Cet article \"LeBron James (Sixers) : « Draymond Green peut être un atout pour n’importe que",
+   "date": "Wed, 30 Dec 2026 10:03:57 GMT"
   },
   {
-   "title": "Victor Wembanyama n°1 des votes pour le All-Star Game",
-   "url": "https://trashtalk.co/2026/12/29/victor-wembanyama-n1-des-votes-pour-le-all-star-game/",
-   "text": "Wemby roi du monde.Cet article \"Victor Wembanyama n°1 des votes pour le All-Star Game\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 29 Dec 2026 19:27:46 GMT"
+   "title": "Damian Lillard (24 points) est de retour : « J’aime ce jeu d’un amour profond »",
+   "url": "https://trashtalk.co/2026/12/30/damian-lillard-24-points-est-de-retour-jaime-ce-jeu-dun-amour-profond/",
+   "text": "Dame Time ! Cet article \"Damian Lillard (24 points) est de retour : « J’aime ce jeu d’un amour profond »\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 30 Dec 2026 09:47:59 GMT"
   },
   {
-   "title": "Programme NBA : Luka Doncic et Victor Wembanyama joueront-ils ce soir ?",
-   "url": "https://trashtalk.co/2026/12/29/programme-nba-luka-doncic-et-victor-wembanyama-joueront-ils-ce-soir/",
-   "text": "Luka Doncic et Victor Wembanyama questionables pour ce soir Cet article \"Programme NBA : Luka Doncic et Victor Wembanyama joueront-ils ce soir ?\" est apparu en premier sur TrashTalk.",
-   "date": "Tue, 29 Dec 2026 17:34:17 GMT"
+   "title": "Mike Woodson défonce ses titulaires : « Ils ont pris un jour de congé, ils ont été horribles »",
+   "url": "https://trashtalk.co/2026/12/30/mike-woodson-defonce-ses-titulaires-ils-ont-pris-un-jour-de-conge-ils-ont-ete-horribles/",
+   "text": "Une claque pendant le match, une claque après.Cet article \"Mike Woodson défonce ses titulaires : « Ils ont pris un jour de congé, ils ont été horribles »\" est apparu en premier sur TrashTalk.",
+   "date": "Wed, 30 Dec 2026 09:39:50 GMT"
   }
  ],
  "tonight": [
@@ -657,8 +703,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "DET -9.5",
-   "score": 2.76,
+   "spread": "DET -8.5",
+   "score": 2.96,
    "tags": [],
    "level": 1
   },
@@ -755,10 +801,12 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHX -4.5",
-   "score": 4.43,
-   "tags": [],
-   "level": 1
+   "spread": "PHX -3.5",
+   "score": 4.63,
+   "tags": [
+    "Serré"
+   ],
+   "level": 2
   },
   {
    "date": "2026-12-31T02:00Z",
@@ -803,7 +851,7 @@
     "alt": "#000000",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "score": 0,
-    "record": "22-9"
+    "record": "22-10"
    },
    "home": {
     "abbr": "GS",
@@ -819,8 +867,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "HOU -6.5",
-   "score": 5.09,
+   "spread": "HOU -7.5",
+   "score": 4.84,
    "tags": [
     "Diffusé aux US"
    ],
@@ -923,9 +971,27 @@
   ],
   "news": [
    {
+    "title": "Luka Doncic returns to lineup in style, scores 40 as Lakers knock off Rockets",
+    "text": "Luka Doncic, who said he \"didn't move for four days\" while sidelined, returned with 40 points and 10 assists in the Lakers' 131-113 win over the Rockets.",
+    "date": "2026-12-30T08:37",
+    "url": "https://www.espn.com/nba/story/_/id/50918357/luka-doncic-returns-style-drops-40-lakers-top-rockets"
+   },
+   {
+    "title": "Houston Rockets vs. Los Angeles Lakers: Game Highlights",
+    "text": "Houston Rockets vs. Los Angeles Lakers: Game Highlights",
+    "date": "2026-12-30T06:21",
+    "url": "https://www.espn.com/video/clip/_/id/50917800/game-highlights"
+   },
+   {
+    "title": "Luka Doncic drops 40 in his return from injury, leading Lakers past Rockets 131-113",
+    "text": "— Luka Doncic had 40 points and 10 assists in his dynamic return from a two-game injury absence, leading the Los Angeles Lakers to a 131-113 victory over the Houston Rockets on Tuesday night.",
+    "date": "2026-12-30T06:19",
+    "url": "http://www.espn.com/nba/recap?gameId=401910219"
+   },
+   {
     "title": "Which NBA father-son duos have the most points?",
     "text": "In 2024, Bronny James joined his father LeBron on the Los Angeles Lakers. Take a closer look at the highest-scoring father-son duos in NBA history.",
-    "date": "2026-12-30T05:22",
+    "date": "2026-12-30T06:06",
     "url": "https://www.espn.com/nba/story/_/id/41571864/most-nba-points-father-son-duo"
    },
    {
@@ -951,36 +1017,97 @@
     "text": "Houston Rockets (22-9, third in the Western Conference) vs. Los Angeles Lakers (24-8, second in the Western Conference)",
     "date": "2026-12-28T07:04",
     "url": "http://www.espn.com/nba/preview?gameId=401910219"
-   },
-   {
-    "title": "Austin Reaves sheds fever, authors 'gutsy performance' in Lakers' victory",
-    "text": "After the Los Angeles Lakers suffered their worst loss of the season on Christmas, Austin Reaves endured a sleepless night due to an illness, but he was able to shed it in time to help his club orchestrate Sunday's 110-98 win over the Memphis Grizzlies.",
-    "date": "2026-12-28T07:09",
-    "url": "https://www.espn.com/nba/story/_/id/50898420/austin-reaves-sheds-fever-sparks-lakers-win-grizzlies"
-   },
-   {
-    "title": "Jamal Murray scores 39, leads Nuggets' 3-point spree to down Lakers 132-110 in Christmas tune-up",
-    "text": "— Jamal Murray scored 39 points and made eight 3-pointers, Nikola Jokic had 14 points and 10 assists, and the Denver Nuggets used a season-high 22 3s to rout the Los Angeles Lakers 132-110 on Wednesday night.",
-    "date": "2026-12-28T06:01",
-    "url": "http://www.espn.com/nba/recap?gameId=401910184"
-   },
-   {
-    "title": "Austin Reaves scores 40 points while playing through illness, leading Lakers past Grizzlies 110-98",
-    "text": "— Austin Reaves had 40 points and nine assists despite feeling seriously ill before the game, and the Los Angeles Lakers overcame Luka Doncic's latest absence for a 110-98 victory over the Memphis Grizzlies on Sunday night.",
-    "date": "2026-12-28T04:37",
-    "url": "http://www.espn.com/nba/recap?gameId=401910206"
    }
   ],
   "injuries": [
    {
     "player": "Cameron Carr",
     "team": "Los Angeles Lakers",
-    "status": "Out",
+    "status": "Day-To-Day",
     "text": "Carr (hip) is out for Tuesday's game against the Rockets.",
-    "date": "2026-12-29T01:14",
+    "date": "2026-12-30T06:25",
     "ret": "2026-12-31"
    }
   ]
  },
- "analysts": []
+ "analysts": [
+  {
+   "title": "Anthony Davis Is EXACTLY What Steph Curry Needed",
+   "url": "https://www.youtube.com/watch?v=ND5ELA5WyH0",
+   "date": "2026-12-29T19:27",
+   "text": "Trading Draymond Green was the right move for the Warriors, and Anthony Davis just gave Steph Curry a legitimate chance to win his fifth championship. I break down why I love this blockbuster for Golden State, where Draymond could land next",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "How Joe Dumars Broke the Pelicans in 5 Moves",
+   "url": "https://www.youtube.com/watch?v=LipCvAznjWs",
+   "date": "2026-12-29T04:19",
+   "text": "Joe Dumars says the New Orleans Pelicans are one of the best teams in the league for 44 minutes. Let’s fact-check this.\n\nI also ranked Joe Dumars’ five most notable moves in New Orleans from least worst to THE worst.\n\n00:00 Dumars Fact Chec",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Cooper Flagg for MVP?",
+   "url": "https://www.youtube.com/shorts/9Zt2TQuBmWQ",
+   "date": "2026-12-28T20:27",
+   "text": "Cooper Flagg isn't just an all-NBA lock. He's already an MVP candidate.\n\n#Shorts #NBA #Mavericks #CooperFlagg #MVP",
+   "name": "Kevin O'Connor",
+   "show": "The Kevin O'Connor Show",
+   "fmt": "video",
+   "themes": [
+    "Jeunes",
+    "Transferts"
+   ]
+  },
+  {
+   "title": "Has this team revolutionized spacing?",
+   "url": "https://www.youtube.com/watch?v=fb-T9-M9s6o",
+   "date": "2026-12-25T01:11",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "One change made Wemby historically dominant",
+   "url": "https://www.youtube.com/watch?v=5sIdNENRCsE",
+   "date": "2026-12-02T05:33",
+   "text": "Use my code for 10% off your next SeatGeek order*: https://seatgeek.onelink.me/RrnK/THINKING10 Sponsored by SeatGeek. *Restrictions apply. Max $20 discount\n\nBecome a member to access all full length videos:\nhttps://www.youtube.com/channel/U",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  },
+  {
+   "title": "Cooper Flagg reminds me of Julius Erving",
+   "url": "https://www.youtube.com/watch?v=tPMzffc6ZSU",
+   "date": "2026-11-21T02:35",
+   "text": "🎁  https://displate.com/@thinkingbasketball -- Discount applies automatically at checkout, or use my code BASKETBALL\n\nOrder more, save more:\n• 1-2 Displates: 34% OFF\n• 3-4 Displates: 38% OFF\n• 5+ Displates: 42% OFF\n(Valid Nov 18-30, 2026)\n\n",
+   "name": "Thinking Basketball",
+   "show": "Ben Taylor",
+   "fmt": "video",
+   "themes": [
+    "Tactique",
+    "Data"
+   ]
+  }
+ ]
 }
