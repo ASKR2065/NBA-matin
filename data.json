@@ -1,6 +1,6 @@
 {
  "night": "2026-12-30",
- "built": "2026-12-31T13:25Z",
+ "built": "2026-12-31T15:14Z",
  "games": [
   {
    "id": "401910225",
@@ -396,6 +396,13 @@
  ],
  "espn": [
   {
+   "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
+   "text": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
+   "date": "2026-12-31T14:14",
+   "url": "https://www.espn.com/espn/story/_/id/50921183/2026-sports-biggest-topics",
+   "shams": false
+  },
+  {
    "title": "The biggest on-court NBA trends to watch in 2027, including Kevin Durant's usage",
    "text": "As the calendar turns to 2027, let's examine seven trends that could impact the trade deadline and NBA title race.",
    "date": "2026-12-31T12:03",
@@ -471,16 +478,15 @@
    "date": "2026-12-31T05:51",
    "url": "http://www.espn.com/nba/recap?gameId=401910225",
    "shams": false
-  },
-  {
-   "title": "Knicks rally past Jazz for 115-111 victory; Brown ejected in third",
-   "text": "— Karl-Anthony Towns had 20 points, 14 rebounds, and eight assists to help the New York Knicks rally for a 115-111 victory over the Utah Jazz on Wednesday night.",
-   "date": "2026-12-31T05:53",
-   "url": "http://www.espn.com/nba/recap?gameId=401910224",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Patrick Beverley et Boulazac, c’est (déjà) fini",
+   "url": "https://trashtalk.co/2026/12/31/patrick-beverley-et-boulazac-cest-deja-fini/",
+   "text": "Pat Bev n’aura joué que cinq matchs sous le maillot de Boulazac…Cet article \"Patrick Beverley et Boulazac, c’est (déjà) fini\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 31 Dec 2026 16:06:55 GMT"
+  },
   {
    "title": "Programme NBA : Hornets – Spurs (19h) pour préparer le Nouvel An",
    "url": "https://trashtalk.co/2026/12/31/programme-nba-hornets-spurs-19h-pour-preparer-le-nouvel-an/",
@@ -510,12 +516,6 @@
    "url": "https://trashtalk.co/2026/12/31/moussa-diabate-le-petit-move-qui-pourrait-apporter-le-titre-a-un-contender/",
    "text": "Moussa Diabaté bientôt tranféré ? Cet article \"Moussa Diabaté : le petit move qui pourrait apporter le titre à un contender\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 31 Dec 2026 09:40:23 GMT"
-  },
-  {
-   "title": "Gabby Williams a été élue JOUEUSE FIBA DE L’ANNÉE 2026 par les fans",
-   "url": "https://trashtalk.co/2026/12/31/gabby-williams-a-ete-elue-joueuse-fiba-de-lannee-2026-par-les-fans/",
-   "text": "Superbe récompense pour la reine Gabby !Cet article \"Gabby Williams a été élue JOUEUSE FIBA DE L’ANNÉE 2026 par les fans\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 31 Dec 2026 09:33:20 GMT"
   }
  ],
  "tonight": [
@@ -546,8 +546,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "SA -8.5",
-   "score": 4.83,
+   "spread": "SA -9.5",
+   "score": 4.63,
    "tags": [
     "Diffusé aux US"
    ],
@@ -745,12 +745,12 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "LAL -12.5",
-   "score": 4.47,
+   "spread": "LAL -11.5",
+   "score": 4.67,
    "tags": [
     "Mon équipe"
    ],
-   "level": 1
+   "level": 2
   },
   {
    "date": "2027-01-01T01:00Z",
