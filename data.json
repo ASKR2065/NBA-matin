@@ -1,6 +1,6 @@
 {
  "night": "2026-12-30",
- "built": "2026-12-31T15:14Z",
+ "built": "2026-12-31T17:29Z",
  "games": [
   {
    "id": "401910225",
@@ -396,6 +396,13 @@
  ],
  "espn": [
   {
+   "title": "Fantasy adds, NBA bets to make for Thursday: Magic supporting cast steps up",
+   "text": "Eric Moody breaks down Thursday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+   "date": "2026-12-31T15:53",
+   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50929463/fantasy-basketball-tips-nba-betting-picks-today",
+   "shams": false
+  },
+  {
    "title": "Mike Tomlin's Minecraft city, LeBron's hole-in-one and the top moments of 2026",
    "text": "We're revisiting the moments, milestones and trends that generated buzz across the sports world in 2026.",
    "date": "2026-12-31T14:14",
@@ -471,16 +478,15 @@
    "date": "2026-12-31T05:43",
    "url": "https://www.espn.com/video/clip/_/id/50927331/game-highlights",
    "shams": false
-  },
-  {
-   "title": "Brandin Podziemski scores 26 points as Warriors hold off Rockets 106-105",
-   "text": "— Brandin Podziemski scored 26 points with six 3-pointers before leaving with a left hip issue, Brandon Williams converted a go-ahead three-point play with 5:57 remaining and made a layup the next time down on the way to 18 points, and the Golden...",
-   "date": "2026-12-31T05:51",
-   "url": "http://www.espn.com/nba/recap?gameId=401910225",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Les 10 moments marquants de l’année basket 2026",
+   "url": "https://trashtalk.co/2026/12/31/les-10-moments-marquants-de-lannee-basket-2026/",
+   "text": "Et vous, quel est votre moment basket préféré de l’année 2026 ?Cet article \"Les 10 moments marquants de l’année basket 2026\" est apparu en premier sur TrashTalk.",
+   "date": "Thu, 31 Dec 2026 17:28:14 GMT"
+  },
   {
    "title": "Patrick Beverley et Boulazac, c’est (déjà) fini",
    "url": "https://trashtalk.co/2026/12/31/patrick-beverley-et-boulazac-cest-deja-fini/",
@@ -510,12 +516,6 @@
    "url": "https://trashtalk.co/2026/12/31/anthony-davis-devrait-faire-ses-grands-debuts-aux-warriors-ce-samedi/",
    "text": "Transféré mardi aux Warriors, Anthony Davis devrait jouer son premier match avec sa nouvelle équipe ce samedi, face aux Brooklyn Nets.Cet article \"Anthony Davis devrait faire ses grands débuts aux Warriors ce samedi\" est",
    "date": "Thu, 31 Dec 2026 09:52:38 GMT"
-  },
-  {
-   "title": "Moussa Diabaté : le petit move qui pourrait apporter le titre à un contender",
-   "url": "https://trashtalk.co/2026/12/31/moussa-diabate-le-petit-move-qui-pourrait-apporter-le-titre-a-un-contender/",
-   "text": "Moussa Diabaté bientôt tranféré ? Cet article \"Moussa Diabaté : le petit move qui pourrait apporter le titre à un contender\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 31 Dec 2026 09:40:23 GMT"
   }
  ],
  "tonight": [
@@ -546,8 +546,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "SA -9.5",
-   "score": 4.63,
+   "spread": "SA -8.5",
+   "score": 4.83,
    "tags": [
     "Diffusé aux US"
    ],
@@ -678,13 +678,13 @@
    "tv": [
     "Prime Video"
    ],
-   "spread": "DEN -2.5",
-   "score": 5.96,
+   "spread": "DEN -1.5",
+   "score": 6.16,
    "tags": [
     "Serré",
     "Diffusé aux US"
    ],
-   "level": 2
+   "level": 3
   },
   {
    "date": "2026-12-31T23:00Z",
@@ -745,8 +745,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "LAL -11.5",
-   "score": 4.67,
+   "spread": "LAL -10.5",
+   "score": 4.87,
    "tags": [
     "Mon équipe"
    ],
@@ -824,6 +824,14 @@
  ],
  "injuries": [
   {
+   "player": "Chris Manon",
+   "team": "Los Angeles Lakers",
+   "status": "Day-To-Day",
+   "text": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+   "date": "2026-12-31T17:08",
+   "ret": "2027-01-03"
+  },
+  {
    "player": "Gabe Vincent",
    "team": "Sacramento Kings",
    "status": "Out",
@@ -854,14 +862,6 @@
    "text": "Kuminga (right shoulder AC joint sprain) is expected to miss three to four weeks, per Shams Charania of ESPN.",
    "date": "2026-12-28T21:23",
    "ret": "2027-01-27"
-  },
-  {
-   "player": "Tyler Nickel",
-   "team": "New York Knicks",
-   "status": "Day-To-Day",
-   "text": "Nickel recorded 11 points (3-11 FG, 1-9 3Pt, 4-5 FT), two rebounds and two steals in 21 minutes during Tuesday's 148-98 preseason loss to the Raptors.",
-   "date": "2026-12-28T16:36",
-   "ret": "2027-01-01"
   }
  ],
  "fav": {
@@ -975,6 +975,14 @@
    }
   ],
   "injuries": [
+   {
+    "player": "Chris Manon",
+    "team": "Los Angeles Lakers",
+    "status": "Day-To-Day",
+    "text": "Manon recorded 12 points (2-3 FG, 8-10 FT), five rebounds, one assist, one steal and one block in 12 minutes during Monday's 127-103 preseason win over Sacramento.",
+    "date": "2026-12-31T17:08",
+    "ret": "2027-01-03"
+   },
    {
     "player": "Cameron Carr",
     "team": "Los Angeles Lakers",
