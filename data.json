@@ -1,6 +1,6 @@
 {
  "night": "2026-12-31",
- "built": "2027-01-01T13:54Z",
+ "built": "2027-01-01T15:46Z",
  "games": [
   {
    "id": "401910233",
@@ -206,7 +206,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/nyk-vs-phx-0022600485?watch",
    "replay_kind": "game",
-   "highlights": "https://www.espn.com/video/clip/_/id/50935493/game-highlights",
+   "highlights": null,
    "clips": [
     {
      "title": "Collin Gillespie hits the trey vs. New York Knicks",
@@ -646,6 +646,18 @@
  ],
  "trashtalk": [
   {
+   "title": "Programme NBA : six matchs pour se remettre tranquillement de votre 31",
+   "url": "https://trashtalk.co/2027/01/01/programme-nba-six-matchs-pour-se-remettre-tranquillement-de-votre-31/",
+   "text": "En mode cosy, petit plaid et féculents réconfortants.Cet article \"Programme NBA : six matchs pour se remettre tranquillement de votre 31\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 01 Jan 2027 16:25:54 GMT"
+  },
+  {
+   "title": "Kristaps Porzingis et les Wizards sur le point de finaliser un buy-out",
+   "url": "https://trashtalk.co/2027/01/01/kristaps-porzingis-et-les-wizards-sur-le-point-de-finaliser-un-buy-out/",
+   "text": "Impliqué dans l’échange XXL entre Draymond Green et Anthony Davis, Kristaps Porzingis va sans surprise quitter les Wizards.Cet article \"Kristaps Porzingis et les Wizards sur le point de finaliser un buy-out\" est apparu e",
+   "date": "Fri, 01 Jan 2027 14:56:30 GMT"
+  },
+  {
    "title": "Les Warriors l’annoncent : Draymond Green aura son maillot retiré à Golden State",
    "url": "https://trashtalk.co/2027/01/01/les-warriors-lannoncent-draymond-green-aura-son-numero-retire-a-golden-state/",
    "text": "Plus personne ne portera le numéro 23 à Golden State.Cet article \"Les Warriors l’annoncent : Draymond Green aura son maillot retiré à Golden State\" est apparu en premier sur TrashTalk.",
@@ -668,18 +680,6 @@
    "url": "https://trashtalk.co/2026/12/31/les-10-moments-marquants-de-lannee-basket-2026/",
    "text": "Et vous, quel est votre moment basket préféré de l’année 2026 ?Cet article \"Les 10 moments marquants de l’année basket 2026\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 31 Dec 2026 17:28:14 GMT"
-  },
-  {
-   "title": "Patrick Beverley et Boulazac, c’est (déjà) fini",
-   "url": "https://trashtalk.co/2026/12/31/patrick-beverley-et-boulazac-cest-deja-fini/",
-   "text": "Pat Bev n’aura joué que cinq matchs sous le maillot de Boulazac…Cet article \"Patrick Beverley et Boulazac, c’est (déjà) fini\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 31 Dec 2026 16:06:55 GMT"
-  },
-  {
-   "title": "Programme NBA : Hornets – Spurs (19h) pour préparer le Nouvel An",
-   "url": "https://trashtalk.co/2026/12/31/programme-nba-hornets-spurs-19h-pour-preparer-le-nouvel-an/",
-   "text": "L’année 2026 et l’année 2027 à minuitCet article \"Programme NBA : Hornets – Spurs (19h) pour préparer le Nouvel An\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 31 Dec 2026 12:20:18 GMT"
   }
  ],
  "tonight": [
@@ -774,8 +774,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "TOR -8.5",
-   "score": 2.51,
+   "spread": "TOR -9.5",
+   "score": 2.31,
    "tags": [],
    "level": 1
   },
@@ -806,8 +806,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "PHI -11.5",
-   "score": 2.28,
+   "spread": "PHI -12.5",
+   "score": 2.08,
    "tags": [],
    "level": 1
   },
@@ -838,8 +838,8 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "HOU -14.5",
-   "score": 3.72,
+   "spread": "HOU -13.5",
+   "score": 3.92,
    "tags": [
     "Choc",
     "Diffusé aux US"
