@@ -1,6 +1,6 @@
 {
  "night": "2026-12-31",
- "built": "2027-01-01T12:34Z",
+ "built": "2027-01-01T13:54Z",
  "games": [
   {
    "id": "401910233",
@@ -560,6 +560,13 @@
  ],
  "espn": [
   {
+   "title": "Seven big questions that will shape the NBA season in 2027",
+   "text": "Wemby's rise to the top of the NBA is nearly complete, but Cooper Flagg is coming up fast. And will the Celtics stand in the way?",
+   "date": "2027-01-01T12:38",
+   "url": "https://www.espn.com/nba/story/_/id/50920566/questions-wemby-flagg-76ers-celtics",
+   "shams": false
+  },
+  {
    "title": "Milwaukee plays Philadelphia on 4-game home skid",
    "text": "Philadelphia 76ers (22-12, second in the Eastern Conference) vs. Milwaukee Bucks (5-30, 15th in the Eastern Conference)",
    "date": "2027-01-01T07:04",
@@ -635,16 +642,15 @@
    "date": "2027-01-01T07:04",
    "url": "http://www.espn.com/nba/preview?gameId=401910242",
    "shams": false
-  },
-  {
-   "title": "New York Knicks vs. Phoenix Suns: Game Highlights",
-   "text": "New York Knicks vs. Phoenix Suns: Game Highlights",
-   "date": "2027-01-01T04:52",
-   "url": "https://www.espn.com/video/clip/_/id/50935493/game-highlights",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Les Warriors l’annoncent : Draymond Green aura son maillot retiré à Golden State",
+   "url": "https://trashtalk.co/2027/01/01/les-warriors-lannoncent-draymond-green-aura-son-numero-retire-a-golden-state/",
+   "text": "Plus personne ne portera le numéro 23 à Golden State.Cet article \"Les Warriors l’annoncent : Draymond Green aura son maillot retiré à Golden State\" est apparu en premier sur TrashTalk.",
+   "date": "Fri, 01 Jan 2027 14:13:25 GMT"
+  },
   {
    "title": "Le Week Pass (S02-E10) : nos trophées de 2026 !",
    "url": "https://trashtalk.co/2027/01/01/le-week-pass-s02-e10-nos-trophees-de-2026/",
@@ -674,12 +680,6 @@
    "url": "https://trashtalk.co/2026/12/31/programme-nba-hornets-spurs-19h-pour-preparer-le-nouvel-an/",
    "text": "L’année 2026 et l’année 2027 à minuitCet article \"Programme NBA : Hornets – Spurs (19h) pour préparer le Nouvel An\" est apparu en premier sur TrashTalk.",
    "date": "Thu, 31 Dec 2026 12:20:18 GMT"
-  },
-  {
-   "title": "Les Rockets mettent le frein : 6 défaites sur les 9 derniers matchs",
-   "url": "https://trashtalk.co/2026/12/31/les-rockets-mettent-le-frein-6-defaites-sur-les-9-derniers-matchs/",
-   "text": "Premier coup de moins bien dans le Texas !Cet article \"Les Rockets mettent le frein : 6 défaites sur les 9 derniers matchs\" est apparu en premier sur TrashTalk.",
-   "date": "Thu, 31 Dec 2026 11:51:25 GMT"
   }
  ],
  "tonight": [
