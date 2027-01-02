@@ -1,6 +1,6 @@
 {
  "night": "2027-01-01",
- "built": "2027-01-02T14:24Z",
+ "built": "2027-01-02T16:32Z",
  "games": [
   {
    "id": "401910239",
@@ -30,7 +30,7 @@
    "ot": 0,
    "replay": "https://www.nba.com/game/dal-vs-hou-0022600490?watch",
    "replay_kind": "game",
-   "highlights": null,
+   "highlights": "https://www.espn.com/video/clip/_/id/50942802/game-highlights",
    "clips": [
     {
      "title": "Alperen Sengun rocks the rim with slam dunk",
@@ -388,6 +388,13 @@
  ],
  "espn": [
   {
+   "title": "Fantasy basketball adds, NBA bets: How to bet Anthony Davis' debut with Warriors",
+   "text": "Jim McCormick breaks down Saturday's NBA slate, highlighting the fantasy streamers to add and bets to make.",
+   "date": "2027-01-02T16:22",
+   "url": "https://www.espn.com/fantasy/basketball/story/_/id/50945271/fantasy-basketball-tips-nba-betting-picks-today",
+   "shams": false
+  },
+  {
    "title": "KD sounds off on Rockets after 4-game losing streak",
    "text": "KD sounds off on Rockets after 4-game losing streak",
    "date": "2027-01-02T13:35",
@@ -463,16 +470,15 @@
    "date": "2027-01-02T05:03",
    "url": "https://www.espn.com/video/clip/_/id/50942945/game-highlights",
    "shams": false
-  },
-  {
-   "title": "76ers' LeBron James, two days after turning 42, bags second triple-double in row",
-   "text": "LeBron James, in his first game as a 42-year-old, broke his own record as the oldest player with a triple-double.",
-   "date": "2027-01-02T06:29",
-   "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
-   "shams": false
   }
  ],
  "trashtalk": [
+  {
+   "title": "Programme NBA : les grands débuts d’Anthony Davis avec les Warriors !",
+   "url": "https://trashtalk.co/2027/01/02/programme-nba-les-grands-debuts-danthony-davis-avec-les-warriors/",
+   "text": "Dix matchs sont au programme de la nuit NBA mais surtout un grand événement : Anthony Davis va faire ses grands débuts aux Warriors !Cet article \"Programme NBA : les grands débuts d’Anthony Davis avec les Warriors !\" est",
+   "date": "Sat, 02 Jan 2027 16:46:54 GMT"
+  },
   {
    "title": "En crise, Kevin Durant conseille aux Rockets… d’aller lire les critiques sur Twitter",
    "url": "https://trashtalk.co/2027/01/02/en-pleine-crise-kevin-durant-conseille-aux-rockets-daller-lire-les-critiques-sur-twitter/",
@@ -502,12 +508,6 @@
    "url": "https://trashtalk.co/2027/01/02/la-nuit-des-francais-en-nba-zaccharie-risacher-franchise-player-dun-soir-a-dallas/",
    "text": "Cette nuit, il a dominé sa match-up avec Kevin Durant !Cet article \"La nuit des Français en NBA : Zaccharie Risacher, franchise player d’un soir à Dallas\" est apparu en premier sur TrashTalk.",
    "date": "Sat, 02 Jan 2027 06:03:06 GMT"
-  },
-  {
-   "title": "Résumé NBA de la nuit : les Rockets honteux, Collin Murray-Boyles merveilleux",
-   "url": "https://trashtalk.co/2027/01/02/resume-nba-de-la-nuit-les-rockets-honteux-collin-murray-boyles-merveilleux/",
-   "text": "Il n’est définitivement pas comme les autres !Cet article \"Résumé NBA de la nuit : les Rockets honteux, Collin Murray-Boyles merveilleux\" est apparu en premier sur TrashTalk.",
-   "date": "Sat, 02 Jan 2027 06:00:47 GMT"
   }
  ],
  "tonight": [
@@ -538,8 +538,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "CLE -2.5",
-   "score": 4.29,
+   "spread": "CLE -1.5",
+   "score": 4.49,
    "tags": [
     "Serré"
    ],
@@ -572,9 +572,10 @@
    "tv": [
     "NBA TV"
    ],
-   "spread": "DEN -4.5",
-   "score": 5.29,
+   "spread": "DEN -3.5",
+   "score": 5.49,
    "tags": [
+    "Serré",
     "Diffusé aux US"
    ],
    "level": 2
