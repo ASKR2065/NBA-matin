@@ -1,6 +1,6 @@
 {
  "night": "2027-01-01",
- "built": "2027-01-02T12:35Z",
+ "built": "2027-01-02T14:24Z",
  "games": [
   {
    "id": "401910239",
@@ -388,6 +388,13 @@
  ],
  "espn": [
   {
+   "title": "KD sounds off on Rockets after 4-game losing streak",
+   "text": "KD sounds off on Rockets after 4-game losing streak",
+   "date": "2027-01-02T13:35",
+   "url": "https://www.espn.com/video/clip/_/id/50944636/kd-sounds-rockets-4-game-losing-streak",
+   "shams": false
+  },
+  {
    "title": "Orlando faces Memphis in non-conference matchup",
    "text": "Memphis Grizzlies (22-13, sixth in the Western Conference) vs. Orlando Magic (18-16, sixth in the Eastern Conference)",
    "date": "2027-01-02T07:04",
@@ -425,7 +432,7 @@
   {
    "title": "Rockets have fallen 'way below' standard, Durant says, as skid reaches four",
    "text": "After Houston dropped a 114-104 decision to depleted Dallas, Kevin Durant described the Rockets' next outing as their most important game of the season.",
-   "date": "2027-01-02T11:40",
+   "date": "2027-01-02T13:36",
    "url": "https://www.espn.com/nba/story/_/id/50943205/durant-stresses-urgency-next-game-rockets-skid-hits-4",
    "shams": false
   },
@@ -462,13 +469,6 @@
    "text": "LeBron James, in his first game as a 42-year-old, broke his own record as the oldest player with a triple-double.",
    "date": "2027-01-02T06:29",
    "url": "https://www.espn.com/nba/story/_/id/50942817/76ers-lebron-james-breaks-own-mark-oldest-triple-double",
-   "shams": false
-  },
-  {
-   "title": "Mavericks reserves notch a 114-104 win over the Rockets despite missing all 5 usual starters",
-   "text": "— Santi Aldama scored 23 points off the bench and the Dallas Mavericks got a 114-104 victory over the Houston Rockets on Friday night despite playing without their entire usual starting lineup.",
-   "date": "2027-01-02T04:07",
-   "url": "http://www.espn.com/nba/recap?gameId=401910239",
    "shams": false
   }
  ],
@@ -606,12 +606,12 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "MIN -3.5",
-   "score": 4.44,
+   "spread": "MIN -2.5",
+   "score": 4.64,
    "tags": [
     "Serré"
    ],
-   "level": 1
+   "level": 2
   },
   {
    "date": "2027-01-03T00:00Z",
@@ -741,8 +741,8 @@
    "tv": [
     "NBA League Pass"
    ],
-   "spread": "OKC -11.5",
-   "score": 2.39,
+   "spread": "OKC -12.5",
+   "score": 2.19,
    "tags": [],
    "level": 1
   },
